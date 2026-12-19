@@ -1,7 +1,7 @@
 From 92eb51501b89951eee0f26803ac469648077144d Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 13:47:58 +0700
-Subject: [PATCH 01/17] =?UTF-8?q?B=E1=BA=A3n=20c=C3=A1=20nh=C3=A2n=20ch?=
+Subject: [PATCH 01/18] =?UTF-8?q?B=E1=BA=A3n=20c=C3=A1=20nh=C3=A2n=20ch?=
  =?UTF-8?q?=E1=BA=A1y=20trong=20tr=C3=ACnh=20duy=E1=BB=87t:=20theme=20theo?=
  =?UTF-8?q?=20h=E1=BB=87=20th=E1=BB=91ng,=20m=C3=A0u=20nh=E1=BA=A5n=20?=
  =?UTF-8?q?=C4=91=E1=BB=8F=20neon,=20ti=E1=BA=BFng=20Vi=E1=BB=87t?=
@@ -431,7 +431,7 @@ index f939a8d4..baee96da 100644
 From 07671d6313a76dcadfa9c8fd9e94b13ac4068c43 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 14:42:40 +0700
-Subject: [PATCH 02/17] =?UTF-8?q?B=C3=A1nh=20xe=20m=C3=A0u,=20ki=E1=BB=83u?=
+Subject: [PATCH 02/18] =?UTF-8?q?B=C3=A1nh=20xe=20m=C3=A0u,=20ki=E1=BB=83u?=
  =?UTF-8?q?=20Neon,=20theme=20N=C4=83m=20m=E1=BB=9Bi,=20T=E1=BA=BFt=20v?=
  =?UTF-8?q?=C3=A0=20b=E1=BB=91n=20m=C3=B9a?=
 MIME-Version: 1.0
@@ -1691,7 +1691,7 @@ index baee96da..8dd5b26c 100644
 From 03e934711079e67d41144964c67405b93e353614 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 15:35:25 +0700
-Subject: [PATCH 03/17] =?UTF-8?q?wrupni.ls:=20t=C3=AAn=20v=C3=A0=20logo=20?=
+Subject: [PATCH 03/18] =?UTF-8?q?wrupni.ls:=20t=C3=AAn=20v=C3=A0=20logo=20?=
  =?UTF-8?q?m=E1=BB=9Bi,=20intro=20m=E1=BB=9F=20app=20v=C3=A0=20c=E1=BA=A3n?=
  =?UTF-8?q?h=20n=E1=BB=81n=20theo=20ng=C3=A0y=20l=E1=BB=85,=20m=C3=B9a?=
 MIME-Version: 1.0
@@ -6885,7 +6885,7 @@ index 8dd5b26c..bd94a417 100644
 From 645dcb05faa5eceb7189dbd4c8a3a744b5ef9fea Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 15:48:38 +0700
-Subject: [PATCH 04/17] =?UTF-8?q?V=E1=BA=BD=20l=E1=BA=A1i=208=20c=E1=BA=A3?=
+Subject: [PATCH 04/18] =?UTF-8?q?V=E1=BA=BD=20l=E1=BA=A1i=208=20c=E1=BA=A3?=
  =?UTF-8?q?nh=20theo=20=C3=BD=20t=C6=B0=E1=BB=9Fng=20ri=C3=AAng:=20v=C6=B0?=
  =?UTF-8?q?=E1=BB=9Dn=20th=C6=B0=E1=BB=A3ng,=20bi=E1=BB=83n=20Vi=E1=BB=87t?=
  =?UTF-8?q?,=20H=E1=BB=93=20T=C3=A2y,=20Sa=20Pa,=20dinh=20th=E1=BB=B1=20ma?=
@@ -7856,7 +7856,7 @@ index 547fa02c..31995f24 100644
 From 0e081f65c71e06b062b9bb311357c2f9b180c10f Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 15:51:19 +0700
-Subject: [PATCH 05/17] =?UTF-8?q?B=E1=BB=8F=20d=C3=B2ng=20ch=E1=BB=AF=20nh?=
+Subject: [PATCH 05/18] =?UTF-8?q?B=E1=BB=8F=20d=C3=B2ng=20ch=E1=BB=AF=20nh?=
  =?UTF-8?q?=E1=BB=8F=20d=C6=B0=E1=BB=9Bi=20logo=20trong=20intro?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -7894,7 +7894,7 @@ index 88c9c45c..18832c3b 100644
 From bdc482b908729d0a387390ee13da661ace4b4a2c Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 15:54:23 +0700
-Subject: [PATCH 06/17] =?UTF-8?q?Theme=2020/10=20Ng=C3=A0y=20Ph=E1=BB=A5?=
+Subject: [PATCH 06/18] =?UTF-8?q?Theme=2020/10=20Ng=C3=A0y=20Ph=E1=BB=A5?=
  =?UTF-8?q?=20n=E1=BB=AF=20Vi=E1=BB=87t=20Nam=20v=C3=A0=2020/11=20Ng=C3=A0?=
  =?UTF-8?q?y=20Nh=C3=A0=20gi=C3=A1o=20Vi=E1=BB=87t=20Nam?=
 MIME-Version: 1.0
@@ -8273,7 +8273,7 @@ index 00000000..87124076
 From 0e10045f28cba51426b6c7d8f9283b80eacd5a8e Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 15:59:34 +0700
-Subject: [PATCH 07/17] =?UTF-8?q?M=C3=B9a=20xu=C3=A2n=20d=C3=B9ng=20?=
+Subject: [PATCH 07/18] =?UTF-8?q?M=C3=B9a=20xu=C3=A2n=20d=C3=B9ng=20?=
  =?UTF-8?q?=E1=BA=A3nh=20Nano=20Banana=20v=E1=BB=9Bi=20l=E1=BB=9Bp=20neon:?=
  =?UTF-8?q?=20gi=C3=A0n=20t=E1=BA=A1,=20b=C3=A1nh=20t=E1=BA=A1,=20bi?=
  =?UTF-8?q?=E1=BB=83n=20hoa=20=C4=91=C3=A0o,=20di=E1=BB=81u,=20d=C3=A2y=20?=
@@ -11415,7 +11415,7 @@ index 3e042427..cd0ca707 100644
 From 5fe4e616197abbf19ccee5a40381886bf68adc2b Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:00:42 +0700
-Subject: [PATCH 08/17] =?UTF-8?q?Revert=20"M=C3=B9a=20xu=C3=A2n=20d=C3=B9n?=
+Subject: [PATCH 08/18] =?UTF-8?q?Revert=20"M=C3=B9a=20xu=C3=A2n=20d=C3=B9n?=
  =?UTF-8?q?g=20=E1=BA=A3nh=20Nano=20Banana=20v=E1=BB=9Bi=20l=E1=BB=9Bp=20n?=
  =?UTF-8?q?eon:=20gi=C3=A0n=20t=E1=BA=A1,=20b=C3=A1nh=20t=E1=BA=A1,=20bi?=
  =?UTF-8?q?=E1=BB=83n=20hoa=20=C4=91=C3=A0o,=20di=E1=BB=81u,=20d=C3=A2y=20?=
@@ -14559,7 +14559,7 @@ index cd0ca707..3e042427 100644
 From 9dca5dc3643fbff89be0869aa01d0385ce50b5fa Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:03:45 +0700
-Subject: [PATCH 09/17] =?UTF-8?q?Ph=C3=A1o=20hoa=20b=E1=BA=AFn=20t?=
+Subject: [PATCH 09/18] =?UTF-8?q?Ph=C3=A1o=20hoa=20b=E1=BA=AFn=20t?=
  =?UTF-8?q?=E1=BB=AB=20d=C6=B0=E1=BB=9Bi=20l=C3=AAn=20r=E1=BB=93i=20m?=
  =?UTF-8?q?=E1=BB=9Bi=20n=E1=BB=95,=20c=C3=B3=20ch=E1=BB=9Bp=20s=C3=A1ng?=
 MIME-Version: 1.0
@@ -14647,7 +14647,7 @@ index 3e042427..974eea86 100644
 From 2fb4dc0e555c2840cd6660511b77100a80849fe4 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:27:32 +0700
-Subject: [PATCH 10/17] =?UTF-8?q?C=E1=BA=A3nh=20s=E1=BB=91ng=20=C4=91?=
+Subject: [PATCH 10/18] =?UTF-8?q?C=E1=BA=A3nh=20s=E1=BB=91ng=20=C4=91?=
  =?UTF-8?q?=E1=BB=99ng:=20nh=C3=A2n=20v=E1=BA=ADt,=20th=C3=BA,=20gi=C3=B3,?=
  =?UTF-8?q?=20c=E1=BB=B1c=20quang,=20=C4=91=C3=B2=20s=C3=B4ng=20H=C6=B0?=
  =?UTF-8?q?=C6=A1ng,=20thu=20Hu=E1=BA=BF/H=C3=A0=20N=E1=BB=99i=20lu=C3=A2n?=
@@ -16175,7 +16175,7 @@ index 974eea86..43de8075 100644
 From 7e1b897a8c54c831f5a7d2ac04f719ee1dbfb194 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:40:20 +0700
-Subject: [PATCH 11/17] =?UTF-8?q?C=E1=BA=ADp=20nh=E1=BA=ADt=20ki=E1=BB=83m?=
+Subject: [PATCH 11/18] =?UTF-8?q?C=E1=BA=ADp=20nh=E1=BA=ADt=20ki=E1=BB=83m?=
  =?UTF-8?q?=20tra=20theo=20t=C3=AAn=20wrupni.ls?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -16237,7 +16237,7 @@ index af0385dd..1f0cb6f3 100644
 From e43c620445b336584841bfffb8180f4e63ac209a Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:41:55 +0700
-Subject: [PATCH 12/17] =?UTF-8?q?Halloween:=20ph=C3=B9=20th=E1=BB=A7y=20ba?=
+Subject: [PATCH 12/18] =?UTF-8?q?Halloween:=20ph=C3=B9=20th=E1=BB=A7y=20ba?=
  =?UTF-8?q?y=20=C4=91=C3=BAng=20chi=E1=BB=81u,=20v=E1=BB=87t=20kh=C3=B3i?=
  =?UTF-8?q?=20sau=20ch=E1=BB=95i,=20kh=C3=B3i=20m=E1=BB=8Fng=20tr=C3=B4i?=
  =?UTF-8?q?=20v=C3=A0=20cu=E1=BB=99n=20l=C3=AAn?=
@@ -16314,7 +16314,7 @@ index 43de8075..208b84ca 100644
 From 56d30504d4f4c73eae480eb2a230322fcb4146ed Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:42:29 +0700
-Subject: [PATCH 13/17] =?UTF-8?q?Ruy=20b=C4=83ng=20m=C3=B9a=20thu=20ch?=
+Subject: [PATCH 13/18] =?UTF-8?q?Ruy=20b=C4=83ng=20m=C3=B9a=20thu=20ch?=
  =?UTF-8?q?=E1=BB=89=20ghi=20M=C3=99A=20THU?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -16351,7 +16351,7 @@ index 6484295b..d8bad691 100644
 From 6eb1a9fd19248d855e355eef9dec0c7e332ff231 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:45:42 +0700
-Subject: [PATCH 14/17] =?UTF-8?q?Halloween:=20kh=C3=B3i=20xanh=20l=C3=A1,?=
+Subject: [PATCH 14/18] =?UTF-8?q?Halloween:=20kh=C3=B3i=20xanh=20l=C3=A1,?=
  =?UTF-8?q?=20d=C3=A0y,=20bay=20s=C3=A1t=20m=E1=BA=B7t=20=C4=91=E1=BA=A5t?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -16431,7 +16431,7 @@ index d0fd4bea..8b505ee7 100644
 From f8fcf9f48e5d8e690fd03dc1cf462fcf70a931cb Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:56:22 +0700
-Subject: [PATCH 15/17] =?UTF-8?q?20/11:=20l=E1=BB=9Bp=20h=E1=BB=8Dc=20nh?=
+Subject: [PATCH 15/18] =?UTF-8?q?20/11:=20l=E1=BB=9Bp=20h=E1=BB=8Dc=20nh?=
  =?UTF-8?q?=C3=ACn=20t=E1=BB=AB=20cu=E1=BB=91i=20l=E1=BB=9Bp,=20c=C3=B4=20?=
  =?UTF-8?q?gi=C3=A1o=20tr=C3=AAn=20b=E1=BB=A5c=20ch=E1=BB=89=20b=E1=BA=A3n?=
  =?UTF-8?q?g,=20h=E1=BB=8Dc=20sinh=20qu=C3=A0ng=20kh=C4=83n=20=C4=91?=
@@ -16623,7 +16623,7 @@ index 208b84ca..111da838 100644
 From 2485abf7c719398c37cf856103bd5a44545984e0 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 17:21:45 +0700
-Subject: [PATCH 16/17] =?UTF-8?q?Ng=C3=A0y=20l=E1=BB=85=20ch=E1=BB=89=20hi?=
+Subject: [PATCH 16/18] =?UTF-8?q?Ng=C3=A0y=20l=E1=BB=85=20ch=E1=BB=89=20hi?=
  =?UTF-8?q?=E1=BB=87n=20t=E1=BB=AB=201=20ng=C3=A0y=20tr=C6=B0=E1=BB=9Bc=20?=
  =?UTF-8?q?=C4=91=E1=BA=BFn=201=20ng=C3=A0y=20sau?=
 MIME-Version: 1.0
@@ -16755,7 +16755,7 @@ index 68e4c1fc..a50a2cae 100644
 From 76611528797b85ae0ef71eff6806eacc7e587cad Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 17:25:31 +0700
-Subject: [PATCH 17/17] =?UTF-8?q?T=E1=BB=B1=20t=E1=BA=A3i=20l=E1=BA=A1i=20?=
+Subject: [PATCH 17/18] =?UTF-8?q?T=E1=BB=B1=20t=E1=BA=A3i=20l=E1=BA=A1i=20?=
  =?UTF-8?q?m=E1=BB=99t=20l=E1=BA=A7n=20khi=20c=C3=B3=20b=E1=BA=A3n=20m?=
  =?UTF-8?q?=E1=BB=9Bi=20l=C3=BAc=20v=E1=BB=ABa=20m=E1=BB=9F=20app?=
 MIME-Version: 1.0
@@ -16793,6 +16793,130 @@ index 1f045141..75a41e50 100644
    navigator.serviceWorker.register('sw.js').catch(() => {})
    // The plan's exercise media, kept by the worker for a workout opened without a network (#281).
    // It only fetches ahead while the page runs as the installed app; a tab keeps what it has shown.
+-- 
+2.43.0
+
+
+From aadfbb251dba8580f1f866201db6261542ea3da0 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Sat, 19 Dec 2026 17:26:19 +0700
+Subject: [PATCH 18/18] =?UTF-8?q?Ng=C3=A0y=20l=E1=BB=85=20hi=E1=BB=87n=20t?=
+ =?UTF-8?q?=E1=BB=AB=203=20ng=C3=A0y=20tr=C6=B0=E1=BB=9Bc=20=C4=91?=
+ =?UTF-8?q?=E1=BA=BFn=203=20ng=C3=A0y=20sau?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+---
+ frontend/src/lib/seasonal.js               | 24 +++++++++++-----------
+ frontend/src/lib/seasonal.personal.test.js | 14 ++++++-------
+ 2 files changed, 19 insertions(+), 19 deletions(-)
+
+diff --git a/frontend/src/lib/seasonal.js b/frontend/src/lib/seasonal.js
+index 4ced7aa4..2a6be98d 100644
+--- a/frontend/src/lib/seasonal.js
++++ b/frontend/src/lib/seasonal.js
+@@ -28,22 +28,22 @@ import { seasonNow } from './season-clock.js'
+ import { tetDate } from './lunar-vn.js'
+ import { PERSONAL } from './demo.js'
+ 
+-// Tết Nguyên Đán, from giao thừa (the day before) to mùng 2, worked out on the Vietnamese lunar
++// Tết Nguyên Đán, from 27 tháng Chạp (three days before) to mùng 4, worked out on the Vietnamese lunar
+ // calendar for the year `now` is in.
+ const DAY = 86400000
+ function tetWindow(now) {
+   const tet = tetDate(now.getFullYear()).getTime()
+   const day = new Date(now.getFullYear(), now.getMonth(), now.getDate()).getTime()
+-  return day >= tet - DAY && day <= tet + DAY
++  return day >= tet - 3 * DAY && day <= tet + 3 * DAY
+ }
+ 
+ const ALL_THEMES = [
+   {
+     id: 'women', title: 'Ngày Phụ nữ Việt Nam', icon: 'blossom', tint: 'var(--pink)', holiday: true,
+-    from: [10, 19], to: [10, 21],
++    from: [10, 17], to: [10, 23],
+     colors: 'pink', colorsTitle: 'Màu 20/10', colorsNote: 'Màu nhấn hồng trong mấy ngày quanh 20/10. Hết dịp thì màu của bạn quay lại.',
+     workoutTitle: 'Cả khi đang tập', workoutNote: 'Một bông hồng nhỏ trên đầu màn hình tập. Không bao giờ che các set.',
+-    during: 'Hoa hồng, hoa sen, đôi tình nhân và những trái tim bay, từ 19/10 đến hết 21/10.',
++    during: 'Hoa hồng, hoa sen, đôi tình nhân và những trái tim bay, từ 17/10 đến hết 23/10.',
+     back: 'Hẹn gặp lại vào 20/10 năm sau.',
+   },
+   {
+@@ -57,18 +57,18 @@ const ALL_THEMES = [
+   },
+   {
+     id: 'teachers', title: 'Ngày Nhà giáo Việt Nam', icon: 'pencil', tint: 'var(--orange)', holiday: true,
+-    from: [11, 19], to: [11, 21],
++    from: [11, 17], to: [11, 23],
+     colors: 'orange', colorsTitle: 'Màu 20/11', colorsNote: 'Màu nhấn cam nắng chiều trong mấy ngày quanh 20/11. Hết dịp thì màu của bạn quay lại.',
+     workoutTitle: 'Cả khi đang tập', workoutNote: 'Một chiếc máy bay giấy trên đầu màn hình tập. Không bao giờ che các set.',
+-    during: 'Lớp học nắng chiều, bảng đen vẽ phấn, bó hoa trên bàn giáo viên và máy bay giấy, từ 19/11 đến hết 21/11.',
++    during: 'Lớp học nắng chiều, bảng đen vẽ phấn, bó hoa trên bàn giáo viên và máy bay giấy, từ 17/11 đến hết 23/11.',
+     back: 'Hẹn gặp lại vào 20/11 năm sau.',
+   },
+   {
+     id: 'newyear', title: 'Năm mới', icon: 'sparkles', tint: 'var(--yellow)', holiday: true,
+-    from: [12, 31], to: [1, 2],
++    from: [12, 29], to: [1, 4],
+     colors: 'gold', colorsTitle: 'Màu năm mới', colorsNote: 'Màu nhấn vàng ánh kim trong mấy ngày năm mới. Hết dịp thì màu của bạn quay lại.',
+     workoutTitle: 'Cả khi đang tập', workoutNote: 'Vài đốm pháo hoa trên đầu màn hình tập và khi hoàn thành buổi tập. Không bao giờ che các set.',
+-    during: 'Pháo hoa, kim tuyến và đồng hồ đếm ngược từ 31/12 đến hết 2/1.',
++    during: 'Pháo hoa, kim tuyến và đồng hồ đếm ngược từ 29/12 đến hết 4/1.',
+     back: 'Hẹn gặp lại vào đêm giao thừa năm sau.',
+   },
+   {
+@@ -89,7 +89,7 @@ const ALL_THEMES = [
+     from: [1, 14], to: [2, 26], window: tetWindow,
+     colors: 'red', colorsTitle: 'Màu Tết', colorsNote: 'Màu nhấn đỏ son suốt dịp Tết. Hết Tết thì màu của bạn quay lại.',
+     workoutTitle: 'Cả khi đang tập', workoutNote: 'Một chiếc đèn lồng trên đầu màn hình tập, bao lì xì khi hoàn thành. Không bao giờ che các set.',
+-    during: 'Giao thừa bên nồi bánh chưng, mai đào, pháo và pháo hoa, từ 30 Tết đến mùng 2 (theo âm lịch).',
++    during: 'Giao thừa bên nồi bánh chưng, mai đào, pháo và pháo hoa, từ 27 tháng Chạp đến mùng 4 Tết (theo âm lịch).',
+     back: 'Hẹn gặp lại vào Tết năm sau.',
+   },
+   {
+@@ -127,11 +127,11 @@ const ALL_THEMES = [
+ ]
+ // The upstream app has only Halloween and Christmas; the rest exist in the personal build alone.
+ const PERSONAL_ONLY = ['women', 'teachers', 'newyear', 'tet', 'spring', 'summer', 'autumn', 'winter']
+-// In the personal build every holiday shows from the day before to the day after; the rest of
++// In the personal build every holiday shows from three days before to three days after; the rest of
+ // the time belongs to the season. Halloween and Christmas keep their weeks-long windows upstream.
+ const PERSONAL_WINDOWS = {
+-  halloween: { from: [10, 30], to: [11, 1], during: 'Phù thủy, người sói, dơi và khói xanh, từ 30/10 đến hết 1/11.' },
+-  christmas: { from: [12, 24], to: [12, 26], during: 'Đêm Noel ấm cúng, xe tuần lộc bay qua cửa sổ, từ 24/12 đến hết 26/12.' },
++  halloween: { from: [10, 28], to: [11, 3], during: 'Phù thủy, người sói, dơi và khói xanh, từ 28/10 đến hết 3/11.' },
++  christmas: { from: [12, 22], to: [12, 28], during: 'Đêm Noel ấm cúng, xe tuần lộc bay qua cửa sổ, từ 22/12 đến hết 28/12.' },
+ }
+ export const THEMES = ALL_THEMES
+   .filter(th => PERSONAL || !PERSONAL_ONLY.includes(th.id))
+diff --git a/frontend/src/lib/seasonal.personal.test.js b/frontend/src/lib/seasonal.personal.test.js
+index a50a2cae..33aa673d 100644
+--- a/frontend/src/lib/seasonal.personal.test.js
++++ b/frontend/src/lib/seasonal.personal.test.js
+@@ -25,15 +25,15 @@ const at = (y, m, d) => new Date(y, m - 1, d, 12)
+ const S = { modules: {} }
+ 
+ describe('which theme shows', () => {
+-  it('each holiday shows from the day before to the day after', async () => {
++  it('each holiday shows from three days before to three days after', async () => {
+     const { activeSeason } = await personal()
+     const cases = [
+-      ['2026-12-19', 'winter'], ['2026-12-23', 'winter'], ['2026-12-24', 'christmas'], ['2026-12-25', 'christmas'], ['2026-12-26', 'christmas'], ['2026-12-27', 'winter'],
+-      ['2026-12-30', 'winter'], ['2026-12-31', 'newyear'], ['2027-01-02', 'newyear'], ['2027-01-03', 'winter'],
+-      ['2027-02-04', 'spring'], ['2027-02-05', 'tet'], ['2027-02-06', 'tet'], ['2027-02-07', 'tet'], ['2027-02-08', 'spring'],
+-      ['2027-10-18', 'autumn'], ['2027-10-19', 'women'], ['2027-10-21', 'women'], ['2027-10-22', 'autumn'],
+-      ['2027-10-29', 'autumn'], ['2027-10-30', 'halloween'], ['2027-10-31', 'halloween'], ['2027-11-01', 'halloween'], ['2027-11-02', 'winter'],
+-      ['2027-11-18', 'winter'], ['2027-11-19', 'teachers'], ['2027-11-21', 'teachers'], ['2027-11-22', 'winter'],
++      ['2026-12-19', 'winter'], ['2026-12-21', 'winter'], ['2026-12-22', 'christmas'], ['2026-12-25', 'christmas'], ['2026-12-28', 'christmas'],
++      ['2026-12-29', 'newyear'], ['2027-01-01', 'newyear'], ['2027-01-04', 'newyear'], ['2027-01-05', 'winter'],
++      ['2027-02-02', 'spring'], ['2027-02-03', 'tet'], ['2027-02-06', 'tet'], ['2027-02-09', 'tet'], ['2027-02-10', 'spring'],
++      ['2027-10-16', 'autumn'], ['2027-10-17', 'women'], ['2027-10-23', 'women'], ['2027-10-24', 'autumn'],
++      ['2027-10-27', 'autumn'], ['2027-10-28', 'halloween'], ['2027-10-31', 'halloween'], ['2027-11-03', 'halloween'], ['2027-11-04', 'winter'],
++      ['2027-11-16', 'winter'], ['2027-11-17', 'teachers'], ['2027-11-23', 'teachers'], ['2027-11-24', 'winter'],
+     ]
+     for (const [d, want] of cases) {
+       const [y, m, dd] = d.split('-').map(Number)
 -- 
 2.43.0
 
