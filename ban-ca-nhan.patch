@@ -1,7 +1,7 @@
 From 92eb51501b89951eee0f26803ac469648077144d Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 13:47:58 +0700
-Subject: [PATCH 01/19] =?UTF-8?q?B=E1=BA=A3n=20c=C3=A1=20nh=C3=A2n=20ch?=
+Subject: [PATCH 01/20] =?UTF-8?q?B=E1=BA=A3n=20c=C3=A1=20nh=C3=A2n=20ch?=
  =?UTF-8?q?=E1=BA=A1y=20trong=20tr=C3=ACnh=20duy=E1=BB=87t:=20theme=20theo?=
  =?UTF-8?q?=20h=E1=BB=87=20th=E1=BB=91ng,=20m=C3=A0u=20nh=E1=BA=A5n=20?=
  =?UTF-8?q?=C4=91=E1=BB=8F=20neon,=20ti=E1=BA=BFng=20Vi=E1=BB=87t?=
@@ -431,7 +431,7 @@ index f939a8d4..baee96da 100644
 From 07671d6313a76dcadfa9c8fd9e94b13ac4068c43 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 14:42:40 +0700
-Subject: [PATCH 02/19] =?UTF-8?q?B=C3=A1nh=20xe=20m=C3=A0u,=20ki=E1=BB=83u?=
+Subject: [PATCH 02/20] =?UTF-8?q?B=C3=A1nh=20xe=20m=C3=A0u,=20ki=E1=BB=83u?=
  =?UTF-8?q?=20Neon,=20theme=20N=C4=83m=20m=E1=BB=9Bi,=20T=E1=BA=BFt=20v?=
  =?UTF-8?q?=C3=A0=20b=E1=BB=91n=20m=C3=B9a?=
 MIME-Version: 1.0
@@ -1691,7 +1691,7 @@ index baee96da..8dd5b26c 100644
 From 03e934711079e67d41144964c67405b93e353614 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 15:35:25 +0700
-Subject: [PATCH 03/19] =?UTF-8?q?wrupni.ls:=20t=C3=AAn=20v=C3=A0=20logo=20?=
+Subject: [PATCH 03/20] =?UTF-8?q?wrupni.ls:=20t=C3=AAn=20v=C3=A0=20logo=20?=
  =?UTF-8?q?m=E1=BB=9Bi,=20intro=20m=E1=BB=9F=20app=20v=C3=A0=20c=E1=BA=A3n?=
  =?UTF-8?q?h=20n=E1=BB=81n=20theo=20ng=C3=A0y=20l=E1=BB=85,=20m=C3=B9a?=
 MIME-Version: 1.0
@@ -6885,7 +6885,7 @@ index 8dd5b26c..bd94a417 100644
 From 645dcb05faa5eceb7189dbd4c8a3a744b5ef9fea Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 15:48:38 +0700
-Subject: [PATCH 04/19] =?UTF-8?q?V=E1=BA=BD=20l=E1=BA=A1i=208=20c=E1=BA=A3?=
+Subject: [PATCH 04/20] =?UTF-8?q?V=E1=BA=BD=20l=E1=BA=A1i=208=20c=E1=BA=A3?=
  =?UTF-8?q?nh=20theo=20=C3=BD=20t=C6=B0=E1=BB=9Fng=20ri=C3=AAng:=20v=C6=B0?=
  =?UTF-8?q?=E1=BB=9Dn=20th=C6=B0=E1=BB=A3ng,=20bi=E1=BB=83n=20Vi=E1=BB=87t?=
  =?UTF-8?q?,=20H=E1=BB=93=20T=C3=A2y,=20Sa=20Pa,=20dinh=20th=E1=BB=B1=20ma?=
@@ -7856,7 +7856,7 @@ index 547fa02c..31995f24 100644
 From 0e081f65c71e06b062b9bb311357c2f9b180c10f Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 15:51:19 +0700
-Subject: [PATCH 05/19] =?UTF-8?q?B=E1=BB=8F=20d=C3=B2ng=20ch=E1=BB=AF=20nh?=
+Subject: [PATCH 05/20] =?UTF-8?q?B=E1=BB=8F=20d=C3=B2ng=20ch=E1=BB=AF=20nh?=
  =?UTF-8?q?=E1=BB=8F=20d=C6=B0=E1=BB=9Bi=20logo=20trong=20intro?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -7894,7 +7894,7 @@ index 88c9c45c..18832c3b 100644
 From bdc482b908729d0a387390ee13da661ace4b4a2c Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 15:54:23 +0700
-Subject: [PATCH 06/19] =?UTF-8?q?Theme=2020/10=20Ng=C3=A0y=20Ph=E1=BB=A5?=
+Subject: [PATCH 06/20] =?UTF-8?q?Theme=2020/10=20Ng=C3=A0y=20Ph=E1=BB=A5?=
  =?UTF-8?q?=20n=E1=BB=AF=20Vi=E1=BB=87t=20Nam=20v=C3=A0=2020/11=20Ng=C3=A0?=
  =?UTF-8?q?y=20Nh=C3=A0=20gi=C3=A1o=20Vi=E1=BB=87t=20Nam?=
 MIME-Version: 1.0
@@ -8273,7 +8273,7 @@ index 00000000..87124076
 From 0e10045f28cba51426b6c7d8f9283b80eacd5a8e Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 15:59:34 +0700
-Subject: [PATCH 07/19] =?UTF-8?q?M=C3=B9a=20xu=C3=A2n=20d=C3=B9ng=20?=
+Subject: [PATCH 07/20] =?UTF-8?q?M=C3=B9a=20xu=C3=A2n=20d=C3=B9ng=20?=
  =?UTF-8?q?=E1=BA=A3nh=20Nano=20Banana=20v=E1=BB=9Bi=20l=E1=BB=9Bp=20neon:?=
  =?UTF-8?q?=20gi=C3=A0n=20t=E1=BA=A1,=20b=C3=A1nh=20t=E1=BA=A1,=20bi?=
  =?UTF-8?q?=E1=BB=83n=20hoa=20=C4=91=C3=A0o,=20di=E1=BB=81u,=20d=C3=A2y=20?=
@@ -11415,7 +11415,7 @@ index 3e042427..cd0ca707 100644
 From 5fe4e616197abbf19ccee5a40381886bf68adc2b Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:00:42 +0700
-Subject: [PATCH 08/19] =?UTF-8?q?Revert=20"M=C3=B9a=20xu=C3=A2n=20d=C3=B9n?=
+Subject: [PATCH 08/20] =?UTF-8?q?Revert=20"M=C3=B9a=20xu=C3=A2n=20d=C3=B9n?=
  =?UTF-8?q?g=20=E1=BA=A3nh=20Nano=20Banana=20v=E1=BB=9Bi=20l=E1=BB=9Bp=20n?=
  =?UTF-8?q?eon:=20gi=C3=A0n=20t=E1=BA=A1,=20b=C3=A1nh=20t=E1=BA=A1,=20bi?=
  =?UTF-8?q?=E1=BB=83n=20hoa=20=C4=91=C3=A0o,=20di=E1=BB=81u,=20d=C3=A2y=20?=
@@ -14559,7 +14559,7 @@ index cd0ca707..3e042427 100644
 From 9dca5dc3643fbff89be0869aa01d0385ce50b5fa Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:03:45 +0700
-Subject: [PATCH 09/19] =?UTF-8?q?Ph=C3=A1o=20hoa=20b=E1=BA=AFn=20t?=
+Subject: [PATCH 09/20] =?UTF-8?q?Ph=C3=A1o=20hoa=20b=E1=BA=AFn=20t?=
  =?UTF-8?q?=E1=BB=AB=20d=C6=B0=E1=BB=9Bi=20l=C3=AAn=20r=E1=BB=93i=20m?=
  =?UTF-8?q?=E1=BB=9Bi=20n=E1=BB=95,=20c=C3=B3=20ch=E1=BB=9Bp=20s=C3=A1ng?=
 MIME-Version: 1.0
@@ -14647,7 +14647,7 @@ index 3e042427..974eea86 100644
 From 2fb4dc0e555c2840cd6660511b77100a80849fe4 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:27:32 +0700
-Subject: [PATCH 10/19] =?UTF-8?q?C=E1=BA=A3nh=20s=E1=BB=91ng=20=C4=91?=
+Subject: [PATCH 10/20] =?UTF-8?q?C=E1=BA=A3nh=20s=E1=BB=91ng=20=C4=91?=
  =?UTF-8?q?=E1=BB=99ng:=20nh=C3=A2n=20v=E1=BA=ADt,=20th=C3=BA,=20gi=C3=B3,?=
  =?UTF-8?q?=20c=E1=BB=B1c=20quang,=20=C4=91=C3=B2=20s=C3=B4ng=20H=C6=B0?=
  =?UTF-8?q?=C6=A1ng,=20thu=20Hu=E1=BA=BF/H=C3=A0=20N=E1=BB=99i=20lu=C3=A2n?=
@@ -16175,7 +16175,7 @@ index 974eea86..43de8075 100644
 From 7e1b897a8c54c831f5a7d2ac04f719ee1dbfb194 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:40:20 +0700
-Subject: [PATCH 11/19] =?UTF-8?q?C=E1=BA=ADp=20nh=E1=BA=ADt=20ki=E1=BB=83m?=
+Subject: [PATCH 11/20] =?UTF-8?q?C=E1=BA=ADp=20nh=E1=BA=ADt=20ki=E1=BB=83m?=
  =?UTF-8?q?=20tra=20theo=20t=C3=AAn=20wrupni.ls?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -16237,7 +16237,7 @@ index af0385dd..1f0cb6f3 100644
 From e43c620445b336584841bfffb8180f4e63ac209a Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:41:55 +0700
-Subject: [PATCH 12/19] =?UTF-8?q?Halloween:=20ph=C3=B9=20th=E1=BB=A7y=20ba?=
+Subject: [PATCH 12/20] =?UTF-8?q?Halloween:=20ph=C3=B9=20th=E1=BB=A7y=20ba?=
  =?UTF-8?q?y=20=C4=91=C3=BAng=20chi=E1=BB=81u,=20v=E1=BB=87t=20kh=C3=B3i?=
  =?UTF-8?q?=20sau=20ch=E1=BB=95i,=20kh=C3=B3i=20m=E1=BB=8Fng=20tr=C3=B4i?=
  =?UTF-8?q?=20v=C3=A0=20cu=E1=BB=99n=20l=C3=AAn?=
@@ -16314,7 +16314,7 @@ index 43de8075..208b84ca 100644
 From 56d30504d4f4c73eae480eb2a230322fcb4146ed Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:42:29 +0700
-Subject: [PATCH 13/19] =?UTF-8?q?Ruy=20b=C4=83ng=20m=C3=B9a=20thu=20ch?=
+Subject: [PATCH 13/20] =?UTF-8?q?Ruy=20b=C4=83ng=20m=C3=B9a=20thu=20ch?=
  =?UTF-8?q?=E1=BB=89=20ghi=20M=C3=99A=20THU?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -16351,7 +16351,7 @@ index 6484295b..d8bad691 100644
 From 6eb1a9fd19248d855e355eef9dec0c7e332ff231 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:45:42 +0700
-Subject: [PATCH 14/19] =?UTF-8?q?Halloween:=20kh=C3=B3i=20xanh=20l=C3=A1,?=
+Subject: [PATCH 14/20] =?UTF-8?q?Halloween:=20kh=C3=B3i=20xanh=20l=C3=A1,?=
  =?UTF-8?q?=20d=C3=A0y,=20bay=20s=C3=A1t=20m=E1=BA=B7t=20=C4=91=E1=BA=A5t?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -16431,7 +16431,7 @@ index d0fd4bea..8b505ee7 100644
 From f8fcf9f48e5d8e690fd03dc1cf462fcf70a931cb Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:56:22 +0700
-Subject: [PATCH 15/19] =?UTF-8?q?20/11:=20l=E1=BB=9Bp=20h=E1=BB=8Dc=20nh?=
+Subject: [PATCH 15/20] =?UTF-8?q?20/11:=20l=E1=BB=9Bp=20h=E1=BB=8Dc=20nh?=
  =?UTF-8?q?=C3=ACn=20t=E1=BB=AB=20cu=E1=BB=91i=20l=E1=BB=9Bp,=20c=C3=B4=20?=
  =?UTF-8?q?gi=C3=A1o=20tr=C3=AAn=20b=E1=BB=A5c=20ch=E1=BB=89=20b=E1=BA=A3n?=
  =?UTF-8?q?g,=20h=E1=BB=8Dc=20sinh=20qu=C3=A0ng=20kh=C4=83n=20=C4=91?=
@@ -16623,7 +16623,7 @@ index 208b84ca..111da838 100644
 From 2485abf7c719398c37cf856103bd5a44545984e0 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 17:21:45 +0700
-Subject: [PATCH 16/19] =?UTF-8?q?Ng=C3=A0y=20l=E1=BB=85=20ch=E1=BB=89=20hi?=
+Subject: [PATCH 16/20] =?UTF-8?q?Ng=C3=A0y=20l=E1=BB=85=20ch=E1=BB=89=20hi?=
  =?UTF-8?q?=E1=BB=87n=20t=E1=BB=AB=201=20ng=C3=A0y=20tr=C6=B0=E1=BB=9Bc=20?=
  =?UTF-8?q?=C4=91=E1=BA=BFn=201=20ng=C3=A0y=20sau?=
 MIME-Version: 1.0
@@ -16755,7 +16755,7 @@ index 68e4c1fc..a50a2cae 100644
 From 76611528797b85ae0ef71eff6806eacc7e587cad Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 17:25:31 +0700
-Subject: [PATCH 17/19] =?UTF-8?q?T=E1=BB=B1=20t=E1=BA=A3i=20l=E1=BA=A1i=20?=
+Subject: [PATCH 17/20] =?UTF-8?q?T=E1=BB=B1=20t=E1=BA=A3i=20l=E1=BA=A1i=20?=
  =?UTF-8?q?m=E1=BB=99t=20l=E1=BA=A7n=20khi=20c=C3=B3=20b=E1=BA=A3n=20m?=
  =?UTF-8?q?=E1=BB=9Bi=20l=C3=BAc=20v=E1=BB=ABa=20m=E1=BB=9F=20app?=
 MIME-Version: 1.0
@@ -16800,7 +16800,7 @@ index 1f045141..75a41e50 100644
 From aadfbb251dba8580f1f866201db6261542ea3da0 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 17:26:19 +0700
-Subject: [PATCH 18/19] =?UTF-8?q?Ng=C3=A0y=20l=E1=BB=85=20hi=E1=BB=87n=20t?=
+Subject: [PATCH 18/20] =?UTF-8?q?Ng=C3=A0y=20l=E1=BB=85=20hi=E1=BB=87n=20t?=
  =?UTF-8?q?=E1=BB=AB=203=20ng=C3=A0y=20tr=C6=B0=E1=BB=9Bc=20=C4=91?=
  =?UTF-8?q?=E1=BA=BFn=203=20ng=C3=A0y=20sau?=
 MIME-Version: 1.0
@@ -16924,7 +16924,7 @@ index a50a2cae..33aa673d 100644
 From 9d95e66d78fc54e7d7f8519877a95e64c4ac4f5a Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 18:28:41 +0700
-Subject: [PATCH 19/19] =?UTF-8?q?Dinh=20d=C6=B0=E1=BB=A1ng:=20kcal=20v?=
+Subject: [PATCH 19/20] =?UTF-8?q?Dinh=20d=C6=B0=E1=BB=A1ng:=20kcal=20v?=
  =?UTF-8?q?=C3=A0=20macro=20theo=20b=E1=BB=AFa,=20m=C3=B3n=20Vi=E1=BB=87t,?=
  =?UTF-8?q?=20m=C3=B3n=20c=E1=BB=A7a=20t=C3=B4i,=20m=E1=BB=A5c=20ti=C3=AAu?=
 MIME-Version: 1.0
@@ -17698,6 +17698,540 @@ index 00000000..adb2280d
 +  </>
 +}
 +export const goalSheet = () => ui().openSheet(close => <Goal close={close} />)
+-- 
+2.43.0
+
+
+From 159ffc19de269bb2e51ffdd7c72b0aafbebe6fde Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Sat, 19 Dec 2026 18:40:07 +0700
+Subject: [PATCH 20/20] =?UTF-8?q?T=C4=83ng=20ti=E1=BA=BFn=20k=C3=A9p=20?=
+ =?UTF-8?q?=C4=91=E1=BB=81u=20=C4=91=E1=BA=B7n:=20gi=E1=BB=AF=20m=E1=BB=97?=
+ =?UTF-8?q?i=20m=E1=BB=A9c=20N=20bu=E1=BB=95i?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+---
+ .../src/lib/progression.steady-hold.test.js   | 50 +++++++++++++++++++
+ frontend/src/lib/progression.ts               | 22 ++++++++
+ frontend/src/locales/ar.js                    |  1 +
+ frontend/src/locales/bn.js                    |  1 +
+ frontend/src/locales/ca.js                    |  1 +
+ frontend/src/locales/cs.js                    |  1 +
+ frontend/src/locales/da.js                    |  1 +
+ frontend/src/locales/de.js                    |  1 +
+ frontend/src/locales/es.js                    |  1 +
+ frontend/src/locales/fa.js                    |  1 +
+ frontend/src/locales/fi.js                    |  1 +
+ frontend/src/locales/fr.js                    |  1 +
+ frontend/src/locales/he.js                    |  1 +
+ frontend/src/locales/hi.js                    |  1 +
+ frontend/src/locales/hu.js                    |  1 +
+ frontend/src/locales/id.js                    |  1 +
+ frontend/src/locales/it.js                    |  1 +
+ frontend/src/locales/ja.js                    |  1 +
+ frontend/src/locales/ko.js                    |  1 +
+ frontend/src/locales/lt.js                    |  1 +
+ frontend/src/locales/pl.js                    |  1 +
+ frontend/src/locales/pt-BR.js                 |  1 +
+ frontend/src/locales/pt.js                    |  1 +
+ frontend/src/locales/ru.js                    |  1 +
+ frontend/src/locales/sv.js                    |  1 +
+ frontend/src/locales/th.js                    |  1 +
+ frontend/src/locales/tr.js                    |  1 +
+ frontend/src/locales/uk.js                    |  1 +
+ frontend/src/locales/vi.js                    |  1 +
+ frontend/src/locales/zh-TW.js                 |  1 +
+ frontend/src/locales/zh.js                    |  1 +
+ frontend/src/types/model.ts                   |  2 +
+ frontend/src/views/Settings.jsx               |  8 ++-
+ 33 files changed, 110 insertions(+), 1 deletion(-)
+ create mode 100644 frontend/src/lib/progression.steady-hold.test.js
+
+diff --git a/frontend/src/lib/progression.steady-hold.test.js b/frontend/src/lib/progression.steady-hold.test.js
+new file mode 100644
+index 00000000..464a89e4
+--- /dev/null
++++ b/frontend/src/lib/progression.steady-hold.test.js
+@@ -0,0 +1,50 @@
++// wrupni.ls: steady double progression held for N clean sessions at each level (S.steadyHold).
++import { describe, it, expect } from 'vitest'
++import { nextPrescription, steadyHoldOf } from './progression.ts'
++import { EXDB, isAssisted } from './exercises.ts'
++
++const LIFT = EXDB.find(e => e.bp !== 'cardio' && !['upper legs', 'lower legs', 'back', 'hips', 'glutes'].includes(e.bp) && !['body weight', 'band', 'resistance band'].includes(e.eq) && !isAssisted(e.id)).id
++const R = { id: 'r', ex: [] }
++const plan = { sets: 3, reps: 8, repsMin: 6, weight: 40 }
++const cfg = { id: LIFT, ...plan, prog: 'steady' }
++let day = 0
++const sess = (goal, w, reps) => ({
++  d: '2026-04-' + String(++day).padStart(2, '0'), routineIds: ['r'],
++  entries: [{ id: LIFT, planned: { ...plan }, target: { ...plan, reps: goal }, sets: reps.map(r => ({ w, r, done: true })) }],
++})
++const next = (hold, ...workouts) => nextPrescription({ unit: 'kg', steadyHold: hold, workouts }, cfg, R)
++
++describe('steady double progression, held N sessions per level', () => {
++  it('reads 1 when unset or out of range', () => {
++    expect(steadyHoldOf({})).toBe(1)
++    expect(steadyHoldOf({ steadyHold: 2 })).toBe(2)
++    expect(steadyHoldOf({ steadyHold: 0 })).toBe(1)
++    expect(steadyHoldOf({ steadyHold: 99 })).toBe(1)
++  })
++  it('with 1, moves a rep right after a clean session, as before', () => {
++    day = 0
++    expect(next(1, sess(6, 40, [6, 6, 6]))).toMatchObject({ kind: 'hold', weight: 40, reps: 7 })
++  })
++  it('with 2, holds the level once more, then adds a rep', () => {
++    day = 0
++    const a = sess(6, 40, [6, 6, 6])
++    const once = next(2, a)
++    expect(once).toMatchObject({ kind: 'hold', weight: 40, reps: 6 })
++    expect(once.why).toEqual(['Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.', 6, 1, 2])
++    expect(next(2, a, sess(6, 40, [6, 6, 7]))).toMatchObject({ kind: 'hold', weight: 40, reps: 7 })
++  })
++  it('a miss in between starts the count again', () => {
++    day = 0
++    expect(next(2, sess(7, 40, [7, 7, 7]), sess(7, 40, [7, 6, 6]), sess(7, 40, [7, 7, 7]))).toMatchObject({ kind: 'hold', weight: 40, reps: 7 })
++  })
++  it('at the top of the range, adds weight only after N clean sessions, back to the bottom', () => {
++    day = 0
++    expect(next(2, sess(8, 40, [8, 8, 8]))).toMatchObject({ kind: 'hold', weight: 40, reps: 8 })
++    expect(next(2, sess(8, 40, [8, 8, 8]), sess(8, 40, [8, 8, 8]))).toMatchObject({ kind: 'up', weight: 42.5, reps: 6 })
++  })
++  it('at a new weight the count starts over', () => {
++    day = 0
++    expect(next(2, sess(8, 40, [8, 8, 8]), sess(6, 42.5, [6, 6, 6]))).toMatchObject({ kind: 'hold', weight: 42.5, reps: 6 })
++    expect(next(3, sess(6, 42.5, [6, 6, 6]), sess(6, 42.5, [6, 6, 6]), sess(6, 42.5, [6, 6, 6]))).toMatchObject({ kind: 'hold', weight: 42.5, reps: 7 })
++  })
++})
+diff --git a/frontend/src/lib/progression.ts b/frontend/src/lib/progression.ts
+index 60fc5918..e07f31dc 100644
+--- a/frontend/src/lib/progression.ts
++++ b/frontend/src/lib/progression.ts
+@@ -117,6 +117,16 @@ export const MAX_BW_SETS = 6
+ // The profile's rule for a reps exercise whose routine sets none (Settings → Fine-tuning,
+ // `S.progDefault`): linear, the way the app always behaved, unless the lifter picked another.
+ // Someone who sets every weight by hand picks Off once instead of in every routine.
++/**
++ * Steady double progression's patience (wrupni.ls): how many clean sessions in a row at one weight
++ * and one rep target before it moves, a rep up or, at the top of the range, the weight. 1 is the
++ * rule as it always was; absent reads as 1.
++ */
++export const steadyHoldOf = (S: State | null | undefined): number => {
++  const n = Math.round(Number(S?.steadyHold))
++  return n >= 1 && n <= 6 ? n : 1
++}
++
+ export const profileRule = (S: State | null | undefined): string => (ROUTINE_POLICIES.includes(S?.progDefault!) ? S!.progDefault! : 'linear')
+ 
+ // The policy in force for one exercise: its own override, else the routine's default, else
+@@ -880,6 +890,18 @@ export function nextPrescription(S: State, cfg: ExerciseCfg, routine?: Routine |
+     // The target the last session was held to, inside today's range: a session from before the
+     // switch to this rule held to the top of the range starts where it stands.
+     const aim = Math.min(top, Math.max(bottom, snapReps(last.goal || bottom, step)))
++    // Held at a level for steadyHold sessions: the clean ones in a row, newest first, at this
++    // weight and this target. Short of it, the same weight and reps once more.
++    const hold = steadyHoldOf(S)
++    if (last.ok && hold > 1) {
++      let clean = 0
++      for (let i = sessions.length - 1; i >= 0; i--) {
++        const s = sessions[i]!
++        if (!s.ok || s.weight !== last.weight || Math.min(top, Math.max(bottom, snapReps(s.goal || bottom, step))) !== aim) break
++        clean++
++      }
++      if (clean < hold) return { policy, kind: 'hold', weight: w, reps: aim, why: ['Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.', aim, clean, hold] }
++    }
+     if (last.ok && aim >= top) {
+       if (topped(w)) return toppedOut(w, { reps: top })
+       const up = harder(w, inc)
+diff --git a/frontend/src/locales/ar.js b/frontend/src/locales/ar.js
+index ed00c37d..551ad1a9 100644
+--- a/frontend/src/locales/ar.js
++++ b/frontend/src/locales/ar.js
+@@ -5112,6 +5112,7 @@ export default {
+   "Each session rotates: a medium day at your reps, a heavy day with fewer, a light day with more. The weights come from your estimated max, so they climb as you get stronger.": "كل حصة تتبدّل: يوم متوسط بتكراراتك، ويوم ثقيل بعدد أقل، ويوم خفيف بعدد أكثر. الأوزان تأتي من أقصى وزن مقدَّر لك، فترتفع كلما صرت أقوى.",
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "الوزن نفسه، وراحة أقل قليلًا كلما كانت كل المجموعات نظيفة. عند أقصر راحة يزيد الوزن وتبدأ الراحة من جديد.",
+   "Every set hit {0}. Same weight, {1} reps this time.": "كل مجموعة وصلت إلى {0}. الوزن نفسه، {1} تكرارات هذه المرة.",
++  "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "وصلت كل المجموعات إلى {0}، {1} من {2} جلسات في هذا المستوى. نفس الوزن والتكرارات مرة أخرى.",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "لم تصل كل المجموعات إلى {0} بعد. الوزن والهدف نفسهما مرة أخرى (بقي {1} من {2}).",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "كل المجموعات نظيفة. الوزن نفسه مع راحة أقل بـ {0} ث: {1} ث.",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "نظيف عند أقصر راحة. مساعدة أقل بـ {0} {1}، والراحة تعود إلى {2} ث.",
+diff --git a/frontend/src/locales/bn.js b/frontend/src/locales/bn.js
+index cd705745..4b377675 100644
+--- a/frontend/src/locales/bn.js
++++ b/frontend/src/locales/bn.js
+@@ -5136,6 +5136,7 @@ export default {
+   "Each session rotates: a medium day at your reps, a heavy day with fewer, a light day with more. The weights come from your estimated max, so they climb as you get stronger.": "প্রতিটি সেশন বদলায়: আপনার রেপে মাঝারি দিন, কম রেপে ভারী দিন, বেশি রেপে হালকা দিন। ওজন আসে আপনার আনুমানিক সর্বোচ্চ থেকে, তাই শক্তি বাড়লে ওজনও বাড়ে।",
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "একই ওজন, প্রতিবার সব সেট পরিষ্কার হলে একটু কম বিরতি। সবচেয়ে ছোট বিরতিতে ওজন বাড়ে আর বিরতি আবার শুরু হয়।",
+   "Every set hit {0}. Same weight, {1} reps this time.": "প্রতিটি সেট {0} করেছে। একই ওজন, এবার {1} রেপ।",
++  "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "প্রতিটি সেটে {0} হয়েছে, এই স্তরে {2}টির মধ্যে {1}টি সেশন। আরও একবার একই ওজন ও রেপ।",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "এখনো সব সেট {0}-এ পৌঁছায়নি। একই ওজন ও লক্ষ্য আবার ({2}-এর মধ্যে {1} বাকি)।",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "সব সেট পরিষ্কার। একই ওজন, {0} সেকেন্ড কম বিরতি: {1} সেকেন্ড।",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "সবচেয়ে ছোট বিরতিতে পরিষ্কার। {0} {1} কম সহায়তা, বিরতি আবার {2} সেকেন্ড।",
+diff --git a/frontend/src/locales/ca.js b/frontend/src/locales/ca.js
+index a851ec44..ad16658b 100644
+--- a/frontend/src/locales/ca.js
++++ b/frontend/src/locales/ca.js
+@@ -4331,6 +4331,7 @@ export default {
+   "Each session rotates: a medium day at your reps, a heavy day with fewer, a light day with more. The weights come from your estimated max, so they climb as you get stronger.": "Cada sessió va rotant: un dia mitjà amb les teves repeticions, un dia pesant amb menys repeticions i un dia lleuger amb més. Els pesos es calculen a partir del màxim estimat, de manera que pugen a mesura que guanyes força.",
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "Mateix pes i una mica menys de descans cada cop que totes les sèries siguin netes. Quan arribis al descans mínim, puja el pes i es reinicia el temps de descans.",
+   "Every set hit {0}. Same weight, {1} reps this time.": "Totes les sèries han arribat a {0}. Mateix pes i {1} repeticions aquesta vegada.",
++  "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "Totes les sèries han arribat a {0}, {1} de {2} sessions en aquest nivell. Mateix pes i repeticions un cop més.",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "Encara no totes les sèries han assolit {0}. Es repeteix el mateix pes i objectiu (en falten {1} de {2}).",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "Totes les sèries netes. Mateix pes amb {0} s menys de descans: {1} s.",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "Net amb el descans mínim. {0} {1} menys d'ajuda i el descans torna a {2} s.",
+diff --git a/frontend/src/locales/cs.js b/frontend/src/locales/cs.js
+index a56ae716..b96785f8 100644
+--- a/frontend/src/locales/cs.js
++++ b/frontend/src/locales/cs.js
+@@ -5023,6 +5023,7 @@ export default {
+   "Each session rotates: a medium day at your reps, a heavy day with fewer, a light day with more. The weights come from your estimated max, so they climb as you get stronger.": "Každý trénink se střídá: střední den s tvými opakováními, těžký s méně, lehký s více. Váhy vycházejí z tvého odhadovaného maxima, takže rostou s tvou silou.",
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "Stejná váha, o něco kratší pauza pokaždé, když jsou všechny série čisté. U nejkratší pauzy jde váha nahoru a pauza začíná znovu.",
+   "Every set hit {0}. Same weight, {1} reps this time.": "Každá série dala {0}. Stejná váha, tentokrát {1} opakování.",
++  "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "Všechny série dosáhly {0}, {1} z {2} tréninků na této úrovni. Ještě jednou stejná váha i opakování.",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "Ještě ne každá série dala {0}. Stejná váha a cíl ještě jednou (zbývá {1} z {2}).",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "Všechny série čisté. Stejná váha s pauzou o {0} s kratší: {1} s.",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "Čistě při nejkratší pauze. O {0} {1} méně pomoci, pauza zpět na {2} s.",
+diff --git a/frontend/src/locales/da.js b/frontend/src/locales/da.js
+index 5d3fdb79..3a7e32eb 100644
+--- a/frontend/src/locales/da.js
++++ b/frontend/src/locales/da.js
+@@ -5009,6 +5009,7 @@ export default {
+   "Each session rotates: a medium day at your reps, a heavy day with fewer, a light day with more. The weights come from your estimated max, so they climb as you get stronger.": "Hver træning skifter: en mellemdag med dine reps, en tung dag med færre, en let dag med flere. Vægtene kommer fra dit estimerede max, så de stiger, når du bliver stærkere.",
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "Samme vægt, lidt kortere pause hver gang alle sæt er rene. Ved din korteste pause går vægten op, og pausen starter forfra.",
+   "Every set hit {0}. Same weight, {1} reps this time.": "Hvert sæt ramte {0}. Samme vægt, {1} reps denne gang.",
++  "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "Alle sæt nåede {0}, {1} af {2} træninger på dette niveau. Samme vægt og gentagelser én gang til.",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "Ikke alle sæt har nået {0} endnu. Samme vægt og mål igen ({1} af {2} tilbage).",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "Alle sæt rene. Samme vægt med {0} s kortere pause: {1} s.",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "Rent ved din korteste pause. {0} {1} mindre hjælp, pausen tilbage til {2} s.",
+diff --git a/frontend/src/locales/de.js b/frontend/src/locales/de.js
+index 1ad0df1e..a69cf35c 100644
+--- a/frontend/src/locales/de.js
++++ b/frontend/src/locales/de.js
+@@ -5077,6 +5077,7 @@ export default {
+   "Each session rotates: a medium day at your reps, a heavy day with fewer, a light day with more. The weights come from your estimated max, so they climb as you get stronger.": "Jede Einheit wechselt: ein mittlerer Tag mit deinen Wiederholungen, ein schwerer mit weniger, ein leichter mit mehr. Die Gewichte kommen aus deinem geschätzten Maximum und steigen, wenn du stärker wirst.",
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "Gleiches Gewicht, jedes Mal etwas weniger Pause, wenn jeder Satz sauber war. Bei der kürzesten Pause geht das Gewicht hoch und die Pause fängt von vorn an.",
+   "Every set hit {0}. Same weight, {1} reps this time.": "Jeder Satz hat {0} geschafft. Gleiches Gewicht, diesmal {1} Wiederholungen.",
++  "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "Jeder Satz hat {0} geschafft, {1} von {2} Einheiten auf dieser Stufe. Noch einmal gleiches Gewicht und gleiche Wiederholungen.",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "Noch nicht jeder Satz hat {0} erreicht. Gleiches Gewicht und Ziel noch einmal (noch {1} von {2}).",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "Jeder Satz sauber. Gleiches Gewicht mit {0} s weniger Pause: {1} s.",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "Sauber bei der kürzesten Pause. {0} {1} weniger Hilfe, Pause zurück auf {2} s.",
+diff --git a/frontend/src/locales/es.js b/frontend/src/locales/es.js
+index 64b123a2..03fd0b7d 100644
+--- a/frontend/src/locales/es.js
++++ b/frontend/src/locales/es.js
+@@ -5057,6 +5057,7 @@ export default {
+   "Each session rotates: a medium day at your reps, a heavy day with fewer, a light day with more. The weights come from your estimated max, so they climb as you get stronger.": "Cada sesión rota: un día medio con tus repeticiones, un día pesado con menos y uno ligero con más. Los pesos salen de tu máximo estimado, así que suben cuando te haces más fuerte.",
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "Mismo peso, un poco menos de descanso cada vez que todas las series salen limpias. En tu descanso más corto sube el peso y el descanso empieza de nuevo.",
+   "Every set hit {0}. Same weight, {1} reps this time.": "Todas las series llegaron a {0}. Mismo peso, {1} repeticiones esta vez.",
++  "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "Todas las series llegaron a {0}, {1} de {2} sesiones en este nivel. Mismo peso y repeticiones una vez más.",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "No todas las series llegaron a {0} todavía. Mismo peso y objetivo otra vez (quedan {1} de {2}).",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "Todas las series limpias. Mismo peso con {0} s menos de descanso: {1} s.",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "Limpio con tu descanso más corto. {0} {1} menos de ayuda, descanso de vuelta a {2} s.",
+diff --git a/frontend/src/locales/fa.js b/frontend/src/locales/fa.js
+index beb2e67b..17d8dad7 100644
+--- a/frontend/src/locales/fa.js
++++ b/frontend/src/locales/fa.js
+@@ -5023,6 +5023,7 @@ export default {
+   "Each session rotates: a medium day at your reps, a heavy day with fewer, a light day with more. The weights come from your estimated max, so they climb as you get stronger.": "هر جلسه عوض می‌شود: روز متوسط با تکرارهای خودت، روز سنگین با کمتر، روز سبک با بیشتر. وزنه‌ها از حداکثر تخمینی تو می‌آیند، پس با قوی‌تر شدنت بالا می‌روند.",
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "همان وزنه، هر بار که همه ست‌ها تمیز بودند کمی استراحت کمتر. در کوتاه‌ترین استراحت وزنه بیشتر می‌شود و استراحت از اول شروع می‌شود.",
+   "Every set hit {0}. Same weight, {1} reps this time.": "همه ست‌ها به {0} رسیدند. همان وزنه، این بار {1} تکرار.",
++  "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "همه ست‌ها به {0} رسیدند، {1} از {2} جلسه در این سطح. یک بار دیگر همان وزنه و تکرار.",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "هنوز همه ست‌ها به {0} نرسیده‌اند. همان وزنه و هدف دوباره ({1} از {2} مانده).",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "همه ست‌ها تمیز. همان وزنه با {0} ثانیه استراحت کمتر: {1} ثانیه.",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "تمیز در کوتاه‌ترین استراحت. {0} {1} کمک کمتر، استراحت دوباره {2} ثانیه.",
+diff --git a/frontend/src/locales/fi.js b/frontend/src/locales/fi.js
+index 417f7afd..a3dc9c39 100644
+--- a/frontend/src/locales/fi.js
++++ b/frontend/src/locales/fi.js
+@@ -4998,6 +4998,7 @@ export default {
+   "Each session rotates: a medium day at your reps, a heavy day with fewer, a light day with more. The weights come from your estimated max, so they climb as you get stronger.": "Treenikerrat kiertävät vuorotellen: keskiraskas päivä tavoitetoistoillasi, raskas päivä vähemmillä ja kevyt päivä useammilla. Painot lasketaan arvioidusta maksimistasi, joten ne nousevat vahvistuessasi.",
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "Sama paino, hieman lyhyempi tauko joka kerta, kun kaikki sarjat ovat puhtaita. Kun lyhin tauko saavutetaan, paino nousee ja tauon pituus palaa alkuun.",
+   "Every set hit {0}. Same weight, {1} reps this time.": "Jokainen sarja ylsi {0} toistoon. Sama paino, tällä kertaa {1} toistoa.",
++  "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "Jokainen sarja yltti {0}, {1}/{2} treeniä tällä tasolla. Sama paino ja toistot vielä kerran.",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "Kaikki sarjat eivät vielä yltäneet {0} toistoon. Sama paino ja tavoite uudelleen ({1}/{2} jäljellä).",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "Kaikki sarjat puhtaita. Sama paino, {0} s lyhyempi tauko: {1} s.",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "Puhtaasti lyhimmälläkin tauolla. {0} {1} vähemmän avustusta, tauko takaisin: {2} s.",
+diff --git a/frontend/src/locales/fr.js b/frontend/src/locales/fr.js
+index b236ec7b..96ac2866 100644
+--- a/frontend/src/locales/fr.js
++++ b/frontend/src/locales/fr.js
+@@ -5057,6 +5057,7 @@ export default {
+   "Each session rotates: a medium day at your reps, a heavy day with fewer, a light day with more. The weights come from your estimated max, so they climb as you get stronger.": "Chaque séance tourne : un jour moyen à tes répétitions, un jour lourd avec moins, un jour léger avec plus. Les charges viennent de ton max estimé, donc elles montent quand tu progresses.",
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "Même charge, un peu moins de repos chaque fois que toutes les séries sont propres. Au repos le plus court, la charge augmente et le repos repart de zéro.",
+   "Every set hit {0}. Same weight, {1} reps this time.": "Chaque série a fait {0}. Même charge, {1} répétitions cette fois.",
++  "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "Chaque série a atteint {0}, {1} séance(s) sur {2} à ce niveau. Même charge et mêmes répétitions une fois de plus.",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "Toutes les séries n’ont pas encore atteint {0}. Même charge et même objectif ({1} sur {2} restants).",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "Toutes les séries propres. Même charge avec {0} s de repos en moins : {1} s.",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "Propre au repos le plus court. {0} {1} d’aide en moins, repos de retour à {2} s.",
+diff --git a/frontend/src/locales/he.js b/frontend/src/locales/he.js
+index fcd93c9e..f9396662 100644
+--- a/frontend/src/locales/he.js
++++ b/frontend/src/locales/he.js
+@@ -4998,6 +4998,7 @@ export default {
+   "Each session rotates: a medium day at your reps, a heavy day with fewer, a light day with more. The weights come from your estimated max, so they climb as you get stronger.": "כל אימון מתחלף: יום בינוני בחזרות שלך, יום כבד עם פחות, יום קל עם יותר. המשקלים מחושבים מהמקסימום המשוער שלך, כך שהם עולים ככל שמתחזקים.",
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "אותו משקל, קצת פחות מנוחה בכל פעם שכל הסטים נקיים. במנוחה הקצרה ביותר המשקל עולה והמנוחה מתחילה מחדש.",
+   "Every set hit {0}. Same weight, {1} reps this time.": "כל הסטים הגיעו ל-{0}. אותו משקל, {1} חזרות הפעם.",
++  "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "כל הסטים הגיעו ל־{0}, {1} מתוך {2} אימונים ברמה הזו. אותו משקל ואותן חזרות פעם נוספת.",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "לא כל הסטים הגיעו עדיין ל-{0}. אותו משקל ואותו יעד שוב (נותרו {1} מתוך {2}).",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "כל הסטים נקיים. אותו משקל עם {0} שנ׳ פחות מנוחה: {1} שנ׳.",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "נקי במנוחה הקצרה ביותר. {0} {1} פחות עזרה, המנוחה חוזרת ל-{2} שנ׳.",
+diff --git a/frontend/src/locales/hi.js b/frontend/src/locales/hi.js
+index 1ab87824..3e0b2d10 100644
+--- a/frontend/src/locales/hi.js
++++ b/frontend/src/locales/hi.js
+@@ -5057,6 +5057,7 @@ export default {
+   "Each session rotates: a medium day at your reps, a heavy day with fewer, a light day with more. The weights come from your estimated max, so they climb as you get stronger.": "हर सेशन बदलता है: तुम्हारे रेप्स के साथ मध्यम दिन, कम रेप्स के साथ भारी दिन, ज़्यादा रेप्स के साथ हल्का दिन। वज़न तुम्हारे अनुमानित अधिकतम से आते हैं, इसलिए ताकत बढ़ने के साथ बढ़ते हैं।",
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "वही वज़न, हर बार सभी सेट साफ़ होने पर थोड़ा कम आराम। सबसे छोटे आराम पर वज़न बढ़ता है और आराम फिर से शुरू होता है।",
+   "Every set hit {0}. Same weight, {1} reps this time.": "हर सेट ने {0} किए। वही वज़न, इस बार {1} रेप्स।",
++  "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "हर सेट में {0} हुए, इस स्तर पर {2} में से {1} सेशन। एक बार और वही वज़न और रेप्स।",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "अभी हर सेट {0} तक नहीं पहुँचा। वही वज़न और लक्ष्य फिर से ({2} में से {1} बाकी)।",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "सभी सेट साफ़। वही वज़न, {0} सेकंड कम आराम: {1} सेकंड।",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "सबसे छोटे आराम पर साफ़। {0} {1} कम सहायता, आराम वापस {2} सेकंड।",
+diff --git a/frontend/src/locales/hu.js b/frontend/src/locales/hu.js
+index 0fab76c8..9ecd0a42 100644
+--- a/frontend/src/locales/hu.js
++++ b/frontend/src/locales/hu.js
+@@ -5060,6 +5060,7 @@ export default {
+   "Each session rotates: a medium day at your reps, a heavy day with fewer, a light day with more. The weights come from your estimated max, so they climb as you get stronger.": "Minden edzés vált: közepes nap a te ismétléseiddel, nehéz nap kevesebbel, könnyű nap többel. A súlyok a becsült maximumodból jönnek, így nőnek, ahogy erősödsz.",
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "Ugyanaz a súly, kicsit kevesebb pihenő minden alkalommal, ha minden sorozat tiszta. A legrövidebb pihenőnél nő a súly, és a pihenő újraindul.",
+   "Every set hit {0}. Same weight, {1} reps this time.": "Minden sorozat elérte a(z) {0}-t. Ugyanaz a súly, most {1} ismétlés.",
++  "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "Minden sorozat elérte a(z) {0} ismétlést, {1}/{2} edzés ezen a szinten. Még egyszer ugyanaz a súly és ismétlés.",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "Még nem minden sorozat érte el a(z) {0}-t. Ugyanaz a súly és cél még egyszer (még {1}/{2}).",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "Minden sorozat tiszta. Ugyanaz a súly {0} mp-cel kevesebb pihenővel: {1} mp.",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "Tiszta a legrövidebb pihenővel. {0} {1}-mal kevesebb segítség, pihenő vissza {2} mp-re.",
+diff --git a/frontend/src/locales/id.js b/frontend/src/locales/id.js
+index 9c4ff9ff..1499f5d0 100644
+--- a/frontend/src/locales/id.js
++++ b/frontend/src/locales/id.js
+@@ -5022,6 +5022,7 @@ export default {
+   "Each session rotates: a medium day at your reps, a heavy day with fewer, a light day with more. The weights come from your estimated max, so they climb as you get stronger.": "Setiap sesi bergantian: hari sedang dengan repetisimu, hari berat dengan lebih sedikit, hari ringan dengan lebih banyak. Beban diambil dari perkiraan maksimalmu, jadi ikut naik saat kamu makin kuat.",
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "Beban sama, istirahat sedikit lebih singkat setiap kali semua set bersih. Di istirahat tersingkat bebannya naik dan istirahat mulai lagi dari awal.",
+   "Every set hit {0}. Same weight, {1} reps this time.": "Setiap set mencapai {0}. Beban sama, {1} repetisi kali ini.",
++  "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "Semua set mencapai {0}, {1} dari {2} sesi di level ini. Beban dan repetisi yang sama sekali lagi.",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "Belum semua set mencapai {0}. Beban dan target sama lagi ({1} dari {2} tersisa).",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "Semua set bersih. Beban sama dengan istirahat {0} dtk lebih singkat: {1} dtk.",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "Bersih di istirahat tersingkat. Bantuan {0} {1} lebih sedikit, istirahat kembali ke {2} dtk.",
+diff --git a/frontend/src/locales/it.js b/frontend/src/locales/it.js
+index 97b3982b..28d99763 100644
+--- a/frontend/src/locales/it.js
++++ b/frontend/src/locales/it.js
+@@ -5067,6 +5067,7 @@ export default {
+   "Each session rotates: a medium day at your reps, a heavy day with fewer, a light day with more. The weights come from your estimated max, so they climb as you get stronger.": "Ogni seduta ruota: un giorno medio con le tue ripetizioni, uno pesante con meno, uno leggero con di più. I pesi vengono dal tuo massimale stimato, quindi salgono man mano che diventi più forte.",
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "Stesso peso, un po’ meno recupero ogni volta che tutte le serie sono pulite. Al recupero più breve il peso sale e il recupero ricomincia.",
+   "Every set hit {0}. Same weight, {1} reps this time.": "Ogni serie ha fatto {0}. Stesso peso, {1} ripetizioni questa volta.",
++  "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "Ogni serie ha raggiunto {0}, {1} di {2} sedute a questo livello. Stesso peso e ripetizioni ancora una volta.",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "Non tutte le serie hanno ancora fatto {0}. Stesso peso e stesso obiettivo (ne mancano {1} di {2}).",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "Tutte le serie pulite. Stesso peso con {0} s di recupero in meno: {1} s.",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "Pulito al recupero più breve. {0} {1} di aiuto in meno, recupero di nuovo a {2} s.",
+diff --git a/frontend/src/locales/ja.js b/frontend/src/locales/ja.js
+index 96af4967..36ece46a 100644
+--- a/frontend/src/locales/ja.js
++++ b/frontend/src/locales/ja.js
+@@ -5003,6 +5003,7 @@ export default {
+   "Each session rotates: a medium day at your reps, a heavy day with fewer, a light day with more. The weights come from your estimated max, so they climb as you get stronger.": "セッションごとに切り替わります。通常の回数の中強度の日、回数を減らす高強度の日、回数を増やす低強度の日です。重量は推定最大重量から算出されるので、強くなるにつれて上がります。",
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "すべてのセットを達成できたら、同じ重量で休憩を少しずつ短くします。最短の休憩に達したら重量を上げ、休憩は元に戻ります。",
+   "Every set hit {0}. Same weight, {1} reps this time.": "すべてのセットで{0}を達成しました。重量は同じまま、今回は{1}回です。",
++  "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "全セットで{0}回達成、このレベルで{2}回中{1}回目。もう一度同じ重量と回数で。",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "まだすべてのセットが{0}に届いていません。同じ重量と目標でもう一度行いましょう（あと{1}／{2}）。",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "すべてのセットを達成しました。同じ重量で休憩を{0}秒短縮し、{1}秒にします。",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "最短の休憩で達成しました。補助を{0} {1}減らし、休憩は{2}秒に戻します。",
+diff --git a/frontend/src/locales/ko.js b/frontend/src/locales/ko.js
+index 0ec2b8f4..efb2691c 100644
+--- a/frontend/src/locales/ko.js
++++ b/frontend/src/locales/ko.js
+@@ -5057,6 +5057,7 @@ export default {
+   "Each session rotates: a medium day at your reps, a heavy day with fewer, a light day with more. The weights come from your estimated max, so they climb as you get stronger.": "세션마다 바뀌어요: 내 반복수로 하는 보통 날, 더 적게 하는 무거운 날, 더 많이 하는 가벼운 날. 무게는 추정 최대치에서 나오니 강해질수록 올라가요.",
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "같은 무게로, 모든 세트가 깔끔할 때마다 휴식을 조금씩 줄여요. 가장 짧은 휴식에 닿으면 무게가 오르고 휴식은 처음부터 다시 시작해요.",
+   "Every set hit {0}. Same weight, {1} reps this time.": "모든 세트가 {0}회를 채웠어요. 같은 무게로 이번엔 {1}회.",
++  "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "모든 세트가 {0}회 달성, 이 단계에서 {2}회 중 {1}회째. 한 번 더 같은 무게와 횟수로.",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "아직 모든 세트가 {0}회를 채우지 못했어요. 같은 무게와 목표로 한 번 더 ({2}번 중 {1}번 남음).",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "모든 세트 깔끔. 같은 무게에 휴식 {0}초 줄여서: {1}초.",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "가장 짧은 휴식에서 깔끔. 보조 {0} {1} 줄이고 휴식은 다시 {2}초.",
+diff --git a/frontend/src/locales/lt.js b/frontend/src/locales/lt.js
+index cccb66fb..8c70d2c5 100644
+--- a/frontend/src/locales/lt.js
++++ b/frontend/src/locales/lt.js
+@@ -5053,6 +5053,7 @@ export default {
+   "Each session rotates: a medium day at your reps, a heavy day with fewer, a light day with more. The weights come from your estimated max, so they climb as you get stronger.": "Kiekviena treniruotė keičiasi: vidutinė diena su tavo kartojimais, sunki su mažiau, lengva su daugiau. Svoriai skaičiuojami iš tavo įvertinto maksimumo, tad auga kartu su jėga.",
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "Tas pats svoris, šiek tiek mažiau poilsio kaskart, kai visi priėjimai švarūs. Ties trumpiausiu poilsiu svoris didėja, o poilsis prasideda iš naujo.",
+   "Every set hit {0}. Same weight, {1} reps this time.": "Kiekvienas priėjimas pasiekė {0}. Tas pats svoris, šįkart {1} kartojimai.",
++  "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "Visi priėjimai pasiekė {0}, {1} iš {2} treniruočių šiame lygyje. Dar kartą tas pats svoris ir kartojimai.",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "Dar ne visi priėjimai pasiekė {0}. Tas pats svoris ir tikslas dar kartą (liko {1} iš {2}).",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "Visi priėjimai švarūs. Tas pats svoris ir {0} s trumpesnis poilsis: {1} s.",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "Švariai su trumpiausiu poilsiu. {0} {1} mažiau pagalbos, poilsis vėl {2} s.",
+diff --git a/frontend/src/locales/pl.js b/frontend/src/locales/pl.js
+index 7257aec4..f5f568b9 100644
+--- a/frontend/src/locales/pl.js
++++ b/frontend/src/locales/pl.js
+@@ -5057,6 +5057,7 @@ export default {
+   "Each session rotates: a medium day at your reps, a heavy day with fewer, a light day with more. The weights come from your estimated max, so they climb as you get stronger.": "Każdy trening się zmienia: średni dzień z twoimi powtórzeniami, ciężki z mniejszą liczbą, lekki z większą. Ciężary biorą się z twojego szacowanego maksa, więc rosną razem z siłą.",
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "Ten sam ciężar, trochę krótsza przerwa za każdym razem, gdy wszystkie serie są czyste. Przy najkrótszej przerwie ciężar rośnie, a przerwa zaczyna się od nowa.",
+   "Every set hit {0}. Same weight, {1} reps this time.": "Każda seria zrobiła {0}. Ten sam ciężar, tym razem {1} powtórzeń.",
++  "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "Każda seria osiągnęła {0}, {1} z {2} treningów na tym poziomie. Jeszcze raz ten sam ciężar i powtórzenia.",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "Jeszcze nie każda seria zrobiła {0}. Ten sam ciężar i cel jeszcze raz (zostało {1} z {2}).",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "Wszystkie serie czyste. Ten sam ciężar i {0} s krótsza przerwa: {1} s.",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "Czysto przy najkrótszej przerwie. {0} {1} mniej pomocy, przerwa wraca do {2} s.",
+diff --git a/frontend/src/locales/pt-BR.js b/frontend/src/locales/pt-BR.js
+index 5e6dff8d..e36b5203 100644
+--- a/frontend/src/locales/pt-BR.js
++++ b/frontend/src/locales/pt-BR.js
+@@ -3976,6 +3976,7 @@ export const PT_BR_OVERRIDES = {
+   "Each session rotates: a medium day at your reps, a heavy day with fewer, a light day with more. The weights come from your estimated max, so they climb as you get stronger.": "Cada sessão alterna: um dia médio com as suas repetições, um dia pesado com menos e um leve com mais. Os pesos vêm do seu máximo estimado, então sobem conforme você fica mais forte.",
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "Mesmo peso, um pouco menos de descanso toda vez que todas as séries saem limpas. No descanso mais curto o peso sobe e o descanso recomeça.",
+   "Every set hit {0}. Same weight, {1} reps this time.": "Todas as séries chegaram a {0}. Mesmo peso, {1} repetições desta vez.",
++  "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "Todas as séries chegaram a {0}, {1} de {2} sessões neste nível. Mesma carga e repetições mais uma vez.",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "Nem todas as séries chegaram a {0} ainda. Mesmo peso e objetivo de novo (faltam {1} de {2}).",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "Todas as séries limpas. Mesmo peso com {0} s a menos de descanso: {1} s.",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "Limpo no descanso mais curto. {0} {1} a menos de ajuda, descanso de volta a {2} s.",
+diff --git a/frontend/src/locales/pt.js b/frontend/src/locales/pt.js
+index 540a2983..5263c896 100644
+--- a/frontend/src/locales/pt.js
++++ b/frontend/src/locales/pt.js
+@@ -5057,6 +5057,7 @@ export default {
+   "Each session rotates: a medium day at your reps, a heavy day with fewer, a light day with more. The weights come from your estimated max, so they climb as you get stronger.": "Cada sessão roda: um dia médio com as tuas repetições, um dia pesado com menos e um leve com mais. Os pesos vêm do teu máximo estimado, por isso sobem à medida que ficas mais forte.",
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "Mesmo peso, um pouco menos de descanso sempre que todas as séries saem limpas. No descanso mais curto o peso sobe e o descanso recomeça.",
+   "Every set hit {0}. Same weight, {1} reps this time.": "Todas as séries chegaram a {0}. Mesmo peso, {1} repetições desta vez.",
++  "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "Todas as séries chegaram a {0}, {1} de {2} sessões neste nível. Mesma carga e repetições mais uma vez.",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "Nem todas as séries chegaram a {0} ainda. Mesmo peso e objetivo outra vez (faltam {1} de {2}).",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "Todas as séries limpas. Mesmo peso com menos {0} s de descanso: {1} s.",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "Limpo no descanso mais curto. Menos {0} {1} de ajuda, descanso de volta a {2} s.",
+diff --git a/frontend/src/locales/ru.js b/frontend/src/locales/ru.js
+index bce0cd71..cc6c371a 100644
+--- a/frontend/src/locales/ru.js
++++ b/frontend/src/locales/ru.js
+@@ -5061,6 +5061,7 @@ export default {
+   "Each session rotates: a medium day at your reps, a heavy day with fewer, a light day with more. The weights come from your estimated max, so they climb as you get stronger.": "Тренировки чередуются: средний день с твоими повторениями, тяжёлый с меньшим числом, лёгкий с большим. Веса берутся из твоего расчётного максимума, так что растут вместе с силой.",
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "Тот же вес, чуть меньше отдыха каждый раз, когда все подходы чистые. На самом коротком отдыхе вес растёт, а отдых начинается заново.",
+   "Every set hit {0}. Same weight, {1} reps this time.": "Каждый подход взял {0}. Тот же вес, в этот раз {1} повторений.",
++  "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "Все подходы дошли до {0}, {1} из {2} тренировок на этом уровне. Ещё раз тот же вес и повторения.",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "Ещё не каждый подход взял {0}. Тот же вес и цель ещё раз (осталось {1} из {2}).",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "Все подходы чистые. Тот же вес и на {0} с меньше отдыха: {1} с.",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "Чисто на самом коротком отдыхе. На {0} {1} меньше помощи, отдых снова {2} с.",
+diff --git a/frontend/src/locales/sv.js b/frontend/src/locales/sv.js
+index d2ccf422..ef8600ed 100644
+--- a/frontend/src/locales/sv.js
++++ b/frontend/src/locales/sv.js
+@@ -5104,6 +5104,7 @@ export default {
+   "Each session rotates: a medium day at your reps, a heavy day with fewer, a light day with more. The weights come from your estimated max, so they climb as you get stronger.": "Varje pass växlar: en medeldag med dina reps, en tung dag med färre, en lätt dag med fler. Vikterna kommer från ditt uppskattade max, så de stiger när du blir starkare.",
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "Samma vikt, lite mindre vila varje gång alla set är rena. Vid din kortaste vila ökar vikten och vilan börjar om.",
+   "Every set hit {0}. Same weight, {1} reps this time.": "Varje set klarade {0}. Samma vikt, {1} reps den här gången.",
++  "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "Alla set nådde {0}, {1} av {2} pass på den här nivån. Samma vikt och reps en gång till.",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "Inte alla set har nått {0} än. Samma vikt och mål igen ({1} av {2} kvar).",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "Alla set rena. Samma vikt med {0} s kortare vila: {1} s.",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "Rent på din kortaste vila. {0} {1} mindre hjälp, vilan tillbaka till {2} s.",
+diff --git a/frontend/src/locales/th.js b/frontend/src/locales/th.js
+index 33a3a456..588dd8af 100644
+--- a/frontend/src/locales/th.js
++++ b/frontend/src/locales/th.js
+@@ -5068,6 +5068,7 @@ export default {
+   "Each session rotates: a medium day at your reps, a heavy day with fewer, a light day with more. The weights come from your estimated max, so they climb as you get stronger.": "แต่ละครั้งจะสลับกัน: วันกลางด้วยจำนวนครั้งของคุณ วันหนักด้วยจำนวนที่น้อยกว่า วันเบาด้วยจำนวนที่มากกว่า น้ำหนักมาจากค่าสูงสุดโดยประมาณของคุณ จึงเพิ่มขึ้นตามที่คุณแข็งแรงขึ้น",
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "น้ำหนักเท่าเดิม พักน้อยลงนิดหน่อยทุกครั้งที่ทุกเซ็ตผ่านสะอาด เมื่อถึงเวลาพักสั้นที่สุด น้ำหนักจะเพิ่มและเวลาพักเริ่มใหม่",
+   "Every set hit {0}. Same weight, {1} reps this time.": "ทุกเซ็ตทำได้ {0} น้ำหนักเท่าเดิม ครั้งนี้ {1} ครั้ง",
++  "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "ทุกเซ็ตทำได้ {0} ครั้ง {1} จาก {2} เซสชันในระดับนี้ ใช้น้ำหนักและจำนวนครั้งเดิมอีกหนึ่งครั้ง",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "ยังไม่ใช่ทุกเซ็ตที่ถึง {0} น้ำหนักและเป้าเดิมอีกครั้ง (เหลือ {1} จาก {2})",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "ทุกเซ็ตสะอาด น้ำหนักเท่าเดิม พักน้อยลง {0} วินาที: {1} วินาที",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "สะอาดที่เวลาพักสั้นที่สุด ช่วยน้อยลง {0} {1} พักกลับเป็น {2} วินาที",
+diff --git a/frontend/src/locales/tr.js b/frontend/src/locales/tr.js
+index 7a2970ea..c3b265b0 100644
+--- a/frontend/src/locales/tr.js
++++ b/frontend/src/locales/tr.js
+@@ -5057,6 +5057,7 @@ export default {
+   "Each session rotates: a medium day at your reps, a heavy day with fewer, a light day with more. The weights come from your estimated max, so they climb as you get stronger.": "Her antrenman döner: senin tekrarlarınla orta gün, daha azıyla ağır gün, daha fazlasıyla hafif gün. Ağırlıklar tahmini maksimumundan gelir, güçlendikçe yükselir.",
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "Aynı ağırlık, her set temiz olduğunda biraz daha az dinlenme. En kısa dinlenmede ağırlık artar ve dinlenme baştan başlar.",
+   "Every set hit {0}. Same weight, {1} reps this time.": "Her set {0} yaptı. Aynı ağırlık, bu sefer {1} tekrar.",
++  "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "Her set {0} tekrara ulaştı, bu seviyede {2} antrenmandan {1}. Bir kez daha aynı ağırlık ve tekrar.",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "Henüz her set {0} yapmadı. Aynı ağırlık ve hedef yine ({2} seansın {1} tanesi kaldı).",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "Bütün setler temiz. Aynı ağırlık, {0} sn daha az dinlenme: {1} sn.",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "En kısa dinlenmede temiz. {0} {1} daha az destek, dinlenme yeniden {2} sn.",
+diff --git a/frontend/src/locales/uk.js b/frontend/src/locales/uk.js
+index 132bafe7..6e7724ea 100644
+--- a/frontend/src/locales/uk.js
++++ b/frontend/src/locales/uk.js
+@@ -5054,6 +5054,7 @@ export default {
+   "Each session rotates: a medium day at your reps, a heavy day with fewer, a light day with more. The weights come from your estimated max, so they climb as you get stronger.": "Тренування чергуються: середній день із твоїми повтореннями, важкий із меншою кількістю, легкий із більшою. Ваги беруться з твого розрахункового максимуму, тож ростуть разом із силою.",
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "Та сама вага, трохи менше відпочинку щоразу, коли всі підходи чисті. На найкоротшому відпочинку вага росте, а відпочинок починається знову.",
+   "Every set hit {0}. Same weight, {1} reps this time.": "Кожен підхід взяв {0}. Та сама вага, цього разу {1} повторень.",
++  "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "Усі підходи дійшли до {0}, {1} з {2} тренувань на цьому рівні. Ще раз та сама вага й повторення.",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "Ще не кожен підхід взяв {0}. Та сама вага й ціль ще раз (залишилось {1} з {2}).",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "Усі підходи чисті. Та сама вага й на {0} с менше відпочинку: {1} с.",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "Чисто на найкоротшому відпочинку. На {0} {1} менше допомоги, відпочинок знову {2} с.",
+diff --git a/frontend/src/locales/vi.js b/frontend/src/locales/vi.js
+index 8cd9c796..0d6d44d3 100644
+--- a/frontend/src/locales/vi.js
++++ b/frontend/src/locales/vi.js
+@@ -5023,6 +5023,7 @@ export default {
+   "Each session rotates: a medium day at your reps, a heavy day with fewer, a light day with more. The weights come from your estimated max, so they climb as you get stronger.": "Mỗi buổi luân phiên: ngày vừa với số rep của bạn, ngày nặng với ít hơn, ngày nhẹ với nhiều hơn. Mức tạ lấy từ mức tối đa ước tính, nên tăng theo khi bạn khỏe hơn.",
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "Cùng mức tạ, nghỉ ít hơn một chút mỗi khi mọi hiệp đều sạch. Ở mức nghỉ ngắn nhất thì tăng tạ và thời gian nghỉ bắt đầu lại.",
+   "Every set hit {0}. Same weight, {1} reps this time.": "Mọi hiệp đều đạt {0}. Cùng mức tạ, lần này {1} rep.",
++  "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "Mọi hiệp đều đạt {0}, đã {1}/{2} buổi ở mức này. Giữ nguyên tạ và rep thêm một buổi.",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "Chưa phải hiệp nào cũng đạt {0}. Cùng mức tạ và mục tiêu lần nữa (còn {1}/{2}).",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "Mọi hiệp đều sạch. Cùng mức tạ, nghỉ ít hơn {0} giây: {1} giây.",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "Sạch ở mức nghỉ ngắn nhất. Bớt {0} {1} trợ lực, nghỉ trở lại {2} giây.",
+diff --git a/frontend/src/locales/zh-TW.js b/frontend/src/locales/zh-TW.js
+index fd998c05..855a9127 100644
+--- a/frontend/src/locales/zh-TW.js
++++ b/frontend/src/locales/zh-TW.js
+@@ -5050,6 +5050,7 @@ export default {
+   "Each session rotates: a medium day at your reps, a heavy day with fewer, a light day with more. The weights come from your estimated max, so they climb as you get stronger.": "每次訓練輪換：中等日用你的次數，重日次數更少，輕日次數更多。重量來自你的預估最大值，所以會隨著你變強而上升。",
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "重量不變，每次所有組都完成乾淨時休息稍微縮短。到最短休息時加重量，休息重新開始。",
+   "Every set hit {0}. Same weight, {1} reps this time.": "每組都完成了 {0} 次。重量不變，這次 {1} 次。",
++  "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "每組都完成了 {0} 次，此水準已 {1}/{2} 次訓練。再維持一次相同重量和次數。",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "還不是每組都達到 {0} 次。重量和目標不變再來一次（還剩 {1}/{2}）。",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "所有組都乾淨。重量不變，休息少 {0} 秒：{1} 秒。",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "在最短休息下完成乾淨。輔助減少 {0} {1}，休息回到 {2} 秒。",
+diff --git a/frontend/src/locales/zh.js b/frontend/src/locales/zh.js
+index 9ebc20c1..f7a264cc 100644
+--- a/frontend/src/locales/zh.js
++++ b/frontend/src/locales/zh.js
+@@ -5057,6 +5057,7 @@ export default {
+   "Each session rotates: a medium day at your reps, a heavy day with fewer, a light day with more. The weights come from your estimated max, so they climb as you get stronger.": "每次训练轮换：中等日用你的次数，重日次数更少，轻日次数更多。重量来自你的预估最大值，所以会随着你变强而上升。",
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "重量不变，每次所有组都完成干净时休息稍微缩短。到最短休息时加重量，休息重新开始。",
+   "Every set hit {0}. Same weight, {1} reps this time.": "每组都完成了 {0} 次。重量不变，这次 {1} 次。",
++  "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "每组都完成了 {0} 次，此水平已 {1}/{2} 次训练。再保持一次相同重量和次数。",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "还不是每组都达到 {0} 次。重量和目标不变再来一次（还剩 {1}/{2}）。",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "所有组都干净。重量不变，休息少 {0} 秒：{1} 秒。",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "在最短休息下完成干净。辅助减少 {0} {1}，休息回到 {2} 秒。",
+diff --git a/frontend/src/types/model.ts b/frontend/src/types/model.ts
+index 48aa8f9c..8f2e18a9 100644
+--- a/frontend/src/types/model.ts
++++ b/frontend/src/types/model.ts
+@@ -165,6 +165,8 @@ export interface State {
+   oneRmFormula?: string
+   /** The progression rule for a reps exercise whose routine names none (lib/progression.ts profileRule). */
+   progDefault?: string
++  // wrupni.ls: sessions a steady double progression holds each level before it moves (lib/progression.ts steadyHoldOf).
++  steadyHold?: number
+   /** The default rest between sets, in seconds. */
+   restSec?: number | null
+   /** Your bar weight per exercise id; 0 is "no bar" (lib/bar.ts barWeightFor). */
+diff --git a/frontend/src/views/Settings.jsx b/frontend/src/views/Settings.jsx
+index bd94a417..487d0cb3 100644
+--- a/frontend/src/views/Settings.jsx
++++ b/frontend/src/views/Settings.jsx
+@@ -95,7 +95,7 @@ import { Section, Row, SelectRow, Switch, Segmented, Button, TextField, SearchFi
+ import LiveWidgetSettings, { LiveWidgetCustomise } from '../components/LiveWidgetSettings.jsx'
+ import { liveOff } from '../lib/live-activity.js'
+ import ForgottenRows from '../components/ForgottenRows.jsx'
+-import { ROUTINE_POLICIES, POLICY_NAME, POLICY_DESC, profileRule } from '../lib/progression.ts'
++import { ROUTINE_POLICIES, POLICY_NAME, POLICY_DESC, profileRule, steadyHoldOf } from '../lib/progression.ts'
+ import { STEPS, profileStep, stepOverrides, applyStepToAll, fmtStepLabel } from '../lib/weight-step.js'
+ import { PAGES, ROOT_GROUPS, WATCH_PAGES, pageVisible, onRoot, searchSettings, pageTrail } from './settings-pages.js'
+ import { platformNow } from '../lib/platform-now.js'
+@@ -798,6 +798,12 @@ export default function Settings({ page = null, find = null, via = null, entryKe
+           <SelectRow icon="chartLine" iconTint="var(--blue)" title={t('Default progression')}
+             value={profileRule(S)} onChange={v => update(s => { s.progDefault = v })}
+             options={ROUTINE_POLICIES.map(p => ({ value: p, label: t(POLICY_NAME[p]), subtitle: t(POLICY_DESC[p]) }))} />
++          {/* wrupni.ls: how long steady double progression holds each level (lib/progression.ts steadyHoldOf). */}
++          {PERSONAL && <SelectRow icon="repeat" iconTint="var(--teal)" title="Giữ mỗi mức (kép đều đặn)" sheetTitle="Giữ mỗi mức bao nhiêu buổi"
++            value={String(steadyHoldOf(S))} onChange={v => update(s => { s.steadyHold = Number(v) })}
++            options={[1, 2, 3, 4].map(n => ({ value: String(n), label: n === 1 ? '1 buổi (nhích ngay khi đạt)' : n + ' buổi',
++              subtitle: n === 1 ? 'Mọi hiệp đạt mục tiêu là buổi sau +1 rep, tới đỉnh khoảng thì tăng tạ.'
++                : 'Phải đạt mục tiêu ' + n + ' buổi liền ở cùng mức tạ và rep thì mới +1 rep; ở đỉnh khoảng thì mới tăng tạ. Áp dụng cho bài dùng "Tăng tiến kép đều đặn".' }))} />}
+           {/* A deload week every N weeks without a programme, and the suggestion (lib/deload-cycle.js). */}
+           <DeloadRows />
+           {/* Whose reps a planned session opens with (lib/session-start.js). The plan's by default:
 -- 
 2.43.0
 
