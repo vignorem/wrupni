@@ -1,7 +1,7 @@
 From 92eb51501b89951eee0f26803ac469648077144d Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 13:47:58 +0700
-Subject: [PATCH 01/18] =?UTF-8?q?B=E1=BA=A3n=20c=C3=A1=20nh=C3=A2n=20ch?=
+Subject: [PATCH 01/19] =?UTF-8?q?B=E1=BA=A3n=20c=C3=A1=20nh=C3=A2n=20ch?=
  =?UTF-8?q?=E1=BA=A1y=20trong=20tr=C3=ACnh=20duy=E1=BB=87t:=20theme=20theo?=
  =?UTF-8?q?=20h=E1=BB=87=20th=E1=BB=91ng,=20m=C3=A0u=20nh=E1=BA=A5n=20?=
  =?UTF-8?q?=C4=91=E1=BB=8F=20neon,=20ti=E1=BA=BFng=20Vi=E1=BB=87t?=
@@ -431,7 +431,7 @@ index f939a8d4..baee96da 100644
 From 07671d6313a76dcadfa9c8fd9e94b13ac4068c43 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 14:42:40 +0700
-Subject: [PATCH 02/18] =?UTF-8?q?B=C3=A1nh=20xe=20m=C3=A0u,=20ki=E1=BB=83u?=
+Subject: [PATCH 02/19] =?UTF-8?q?B=C3=A1nh=20xe=20m=C3=A0u,=20ki=E1=BB=83u?=
  =?UTF-8?q?=20Neon,=20theme=20N=C4=83m=20m=E1=BB=9Bi,=20T=E1=BA=BFt=20v?=
  =?UTF-8?q?=C3=A0=20b=E1=BB=91n=20m=C3=B9a?=
 MIME-Version: 1.0
@@ -1691,7 +1691,7 @@ index baee96da..8dd5b26c 100644
 From 03e934711079e67d41144964c67405b93e353614 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 15:35:25 +0700
-Subject: [PATCH 03/18] =?UTF-8?q?wrupni.ls:=20t=C3=AAn=20v=C3=A0=20logo=20?=
+Subject: [PATCH 03/19] =?UTF-8?q?wrupni.ls:=20t=C3=AAn=20v=C3=A0=20logo=20?=
  =?UTF-8?q?m=E1=BB=9Bi,=20intro=20m=E1=BB=9F=20app=20v=C3=A0=20c=E1=BA=A3n?=
  =?UTF-8?q?h=20n=E1=BB=81n=20theo=20ng=C3=A0y=20l=E1=BB=85,=20m=C3=B9a?=
 MIME-Version: 1.0
@@ -6885,7 +6885,7 @@ index 8dd5b26c..bd94a417 100644
 From 645dcb05faa5eceb7189dbd4c8a3a744b5ef9fea Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 15:48:38 +0700
-Subject: [PATCH 04/18] =?UTF-8?q?V=E1=BA=BD=20l=E1=BA=A1i=208=20c=E1=BA=A3?=
+Subject: [PATCH 04/19] =?UTF-8?q?V=E1=BA=BD=20l=E1=BA=A1i=208=20c=E1=BA=A3?=
  =?UTF-8?q?nh=20theo=20=C3=BD=20t=C6=B0=E1=BB=9Fng=20ri=C3=AAng:=20v=C6=B0?=
  =?UTF-8?q?=E1=BB=9Dn=20th=C6=B0=E1=BB=A3ng,=20bi=E1=BB=83n=20Vi=E1=BB=87t?=
  =?UTF-8?q?,=20H=E1=BB=93=20T=C3=A2y,=20Sa=20Pa,=20dinh=20th=E1=BB=B1=20ma?=
@@ -7856,7 +7856,7 @@ index 547fa02c..31995f24 100644
 From 0e081f65c71e06b062b9bb311357c2f9b180c10f Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 15:51:19 +0700
-Subject: [PATCH 05/18] =?UTF-8?q?B=E1=BB=8F=20d=C3=B2ng=20ch=E1=BB=AF=20nh?=
+Subject: [PATCH 05/19] =?UTF-8?q?B=E1=BB=8F=20d=C3=B2ng=20ch=E1=BB=AF=20nh?=
  =?UTF-8?q?=E1=BB=8F=20d=C6=B0=E1=BB=9Bi=20logo=20trong=20intro?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -7894,7 +7894,7 @@ index 88c9c45c..18832c3b 100644
 From bdc482b908729d0a387390ee13da661ace4b4a2c Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 15:54:23 +0700
-Subject: [PATCH 06/18] =?UTF-8?q?Theme=2020/10=20Ng=C3=A0y=20Ph=E1=BB=A5?=
+Subject: [PATCH 06/19] =?UTF-8?q?Theme=2020/10=20Ng=C3=A0y=20Ph=E1=BB=A5?=
  =?UTF-8?q?=20n=E1=BB=AF=20Vi=E1=BB=87t=20Nam=20v=C3=A0=2020/11=20Ng=C3=A0?=
  =?UTF-8?q?y=20Nh=C3=A0=20gi=C3=A1o=20Vi=E1=BB=87t=20Nam?=
 MIME-Version: 1.0
@@ -8273,7 +8273,7 @@ index 00000000..87124076
 From 0e10045f28cba51426b6c7d8f9283b80eacd5a8e Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 15:59:34 +0700
-Subject: [PATCH 07/18] =?UTF-8?q?M=C3=B9a=20xu=C3=A2n=20d=C3=B9ng=20?=
+Subject: [PATCH 07/19] =?UTF-8?q?M=C3=B9a=20xu=C3=A2n=20d=C3=B9ng=20?=
  =?UTF-8?q?=E1=BA=A3nh=20Nano=20Banana=20v=E1=BB=9Bi=20l=E1=BB=9Bp=20neon:?=
  =?UTF-8?q?=20gi=C3=A0n=20t=E1=BA=A1,=20b=C3=A1nh=20t=E1=BA=A1,=20bi?=
  =?UTF-8?q?=E1=BB=83n=20hoa=20=C4=91=C3=A0o,=20di=E1=BB=81u,=20d=C3=A2y=20?=
@@ -11415,7 +11415,7 @@ index 3e042427..cd0ca707 100644
 From 5fe4e616197abbf19ccee5a40381886bf68adc2b Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:00:42 +0700
-Subject: [PATCH 08/18] =?UTF-8?q?Revert=20"M=C3=B9a=20xu=C3=A2n=20d=C3=B9n?=
+Subject: [PATCH 08/19] =?UTF-8?q?Revert=20"M=C3=B9a=20xu=C3=A2n=20d=C3=B9n?=
  =?UTF-8?q?g=20=E1=BA=A3nh=20Nano=20Banana=20v=E1=BB=9Bi=20l=E1=BB=9Bp=20n?=
  =?UTF-8?q?eon:=20gi=C3=A0n=20t=E1=BA=A1,=20b=C3=A1nh=20t=E1=BA=A1,=20bi?=
  =?UTF-8?q?=E1=BB=83n=20hoa=20=C4=91=C3=A0o,=20di=E1=BB=81u,=20d=C3=A2y=20?=
@@ -14559,7 +14559,7 @@ index cd0ca707..3e042427 100644
 From 9dca5dc3643fbff89be0869aa01d0385ce50b5fa Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:03:45 +0700
-Subject: [PATCH 09/18] =?UTF-8?q?Ph=C3=A1o=20hoa=20b=E1=BA=AFn=20t?=
+Subject: [PATCH 09/19] =?UTF-8?q?Ph=C3=A1o=20hoa=20b=E1=BA=AFn=20t?=
  =?UTF-8?q?=E1=BB=AB=20d=C6=B0=E1=BB=9Bi=20l=C3=AAn=20r=E1=BB=93i=20m?=
  =?UTF-8?q?=E1=BB=9Bi=20n=E1=BB=95,=20c=C3=B3=20ch=E1=BB=9Bp=20s=C3=A1ng?=
 MIME-Version: 1.0
@@ -14647,7 +14647,7 @@ index 3e042427..974eea86 100644
 From 2fb4dc0e555c2840cd6660511b77100a80849fe4 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:27:32 +0700
-Subject: [PATCH 10/18] =?UTF-8?q?C=E1=BA=A3nh=20s=E1=BB=91ng=20=C4=91?=
+Subject: [PATCH 10/19] =?UTF-8?q?C=E1=BA=A3nh=20s=E1=BB=91ng=20=C4=91?=
  =?UTF-8?q?=E1=BB=99ng:=20nh=C3=A2n=20v=E1=BA=ADt,=20th=C3=BA,=20gi=C3=B3,?=
  =?UTF-8?q?=20c=E1=BB=B1c=20quang,=20=C4=91=C3=B2=20s=C3=B4ng=20H=C6=B0?=
  =?UTF-8?q?=C6=A1ng,=20thu=20Hu=E1=BA=BF/H=C3=A0=20N=E1=BB=99i=20lu=C3=A2n?=
@@ -16175,7 +16175,7 @@ index 974eea86..43de8075 100644
 From 7e1b897a8c54c831f5a7d2ac04f719ee1dbfb194 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:40:20 +0700
-Subject: [PATCH 11/18] =?UTF-8?q?C=E1=BA=ADp=20nh=E1=BA=ADt=20ki=E1=BB=83m?=
+Subject: [PATCH 11/19] =?UTF-8?q?C=E1=BA=ADp=20nh=E1=BA=ADt=20ki=E1=BB=83m?=
  =?UTF-8?q?=20tra=20theo=20t=C3=AAn=20wrupni.ls?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -16237,7 +16237,7 @@ index af0385dd..1f0cb6f3 100644
 From e43c620445b336584841bfffb8180f4e63ac209a Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:41:55 +0700
-Subject: [PATCH 12/18] =?UTF-8?q?Halloween:=20ph=C3=B9=20th=E1=BB=A7y=20ba?=
+Subject: [PATCH 12/19] =?UTF-8?q?Halloween:=20ph=C3=B9=20th=E1=BB=A7y=20ba?=
  =?UTF-8?q?y=20=C4=91=C3=BAng=20chi=E1=BB=81u,=20v=E1=BB=87t=20kh=C3=B3i?=
  =?UTF-8?q?=20sau=20ch=E1=BB=95i,=20kh=C3=B3i=20m=E1=BB=8Fng=20tr=C3=B4i?=
  =?UTF-8?q?=20v=C3=A0=20cu=E1=BB=99n=20l=C3=AAn?=
@@ -16314,7 +16314,7 @@ index 43de8075..208b84ca 100644
 From 56d30504d4f4c73eae480eb2a230322fcb4146ed Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:42:29 +0700
-Subject: [PATCH 13/18] =?UTF-8?q?Ruy=20b=C4=83ng=20m=C3=B9a=20thu=20ch?=
+Subject: [PATCH 13/19] =?UTF-8?q?Ruy=20b=C4=83ng=20m=C3=B9a=20thu=20ch?=
  =?UTF-8?q?=E1=BB=89=20ghi=20M=C3=99A=20THU?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -16351,7 +16351,7 @@ index 6484295b..d8bad691 100644
 From 6eb1a9fd19248d855e355eef9dec0c7e332ff231 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:45:42 +0700
-Subject: [PATCH 14/18] =?UTF-8?q?Halloween:=20kh=C3=B3i=20xanh=20l=C3=A1,?=
+Subject: [PATCH 14/19] =?UTF-8?q?Halloween:=20kh=C3=B3i=20xanh=20l=C3=A1,?=
  =?UTF-8?q?=20d=C3=A0y,=20bay=20s=C3=A1t=20m=E1=BA=B7t=20=C4=91=E1=BA=A5t?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -16431,7 +16431,7 @@ index d0fd4bea..8b505ee7 100644
 From f8fcf9f48e5d8e690fd03dc1cf462fcf70a931cb Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:56:22 +0700
-Subject: [PATCH 15/18] =?UTF-8?q?20/11:=20l=E1=BB=9Bp=20h=E1=BB=8Dc=20nh?=
+Subject: [PATCH 15/19] =?UTF-8?q?20/11:=20l=E1=BB=9Bp=20h=E1=BB=8Dc=20nh?=
  =?UTF-8?q?=C3=ACn=20t=E1=BB=AB=20cu=E1=BB=91i=20l=E1=BB=9Bp,=20c=C3=B4=20?=
  =?UTF-8?q?gi=C3=A1o=20tr=C3=AAn=20b=E1=BB=A5c=20ch=E1=BB=89=20b=E1=BA=A3n?=
  =?UTF-8?q?g,=20h=E1=BB=8Dc=20sinh=20qu=C3=A0ng=20kh=C4=83n=20=C4=91?=
@@ -16623,7 +16623,7 @@ index 208b84ca..111da838 100644
 From 2485abf7c719398c37cf856103bd5a44545984e0 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 17:21:45 +0700
-Subject: [PATCH 16/18] =?UTF-8?q?Ng=C3=A0y=20l=E1=BB=85=20ch=E1=BB=89=20hi?=
+Subject: [PATCH 16/19] =?UTF-8?q?Ng=C3=A0y=20l=E1=BB=85=20ch=E1=BB=89=20hi?=
  =?UTF-8?q?=E1=BB=87n=20t=E1=BB=AB=201=20ng=C3=A0y=20tr=C6=B0=E1=BB=9Bc=20?=
  =?UTF-8?q?=C4=91=E1=BA=BFn=201=20ng=C3=A0y=20sau?=
 MIME-Version: 1.0
@@ -16755,7 +16755,7 @@ index 68e4c1fc..a50a2cae 100644
 From 76611528797b85ae0ef71eff6806eacc7e587cad Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 17:25:31 +0700
-Subject: [PATCH 17/18] =?UTF-8?q?T=E1=BB=B1=20t=E1=BA=A3i=20l=E1=BA=A1i=20?=
+Subject: [PATCH 17/19] =?UTF-8?q?T=E1=BB=B1=20t=E1=BA=A3i=20l=E1=BA=A1i=20?=
  =?UTF-8?q?m=E1=BB=99t=20l=E1=BA=A7n=20khi=20c=C3=B3=20b=E1=BA=A3n=20m?=
  =?UTF-8?q?=E1=BB=9Bi=20l=C3=BAc=20v=E1=BB=ABa=20m=E1=BB=9F=20app?=
 MIME-Version: 1.0
@@ -16800,7 +16800,7 @@ index 1f045141..75a41e50 100644
 From aadfbb251dba8580f1f866201db6261542ea3da0 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 17:26:19 +0700
-Subject: [PATCH 18/18] =?UTF-8?q?Ng=C3=A0y=20l=E1=BB=85=20hi=E1=BB=87n=20t?=
+Subject: [PATCH 18/19] =?UTF-8?q?Ng=C3=A0y=20l=E1=BB=85=20hi=E1=BB=87n=20t?=
  =?UTF-8?q?=E1=BB=AB=203=20ng=C3=A0y=20tr=C6=B0=E1=BB=9Bc=20=C4=91?=
  =?UTF-8?q?=E1=BA=BFn=203=20ng=C3=A0y=20sau?=
 MIME-Version: 1.0
@@ -16917,6 +16917,787 @@ index a50a2cae..33aa673d 100644
      ]
      for (const [d, want] of cases) {
        const [y, m, dd] = d.split('-').map(Number)
+-- 
+2.43.0
+
+
+From 9d95e66d78fc54e7d7f8519877a95e64c4ac4f5a Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Sat, 19 Dec 2026 18:28:41 +0700
+Subject: [PATCH 19/19] =?UTF-8?q?Dinh=20d=C6=B0=E1=BB=A1ng:=20kcal=20v?=
+ =?UTF-8?q?=C3=A0=20macro=20theo=20b=E1=BB=AFa,=20m=C3=B3n=20Vi=E1=BB=87t,?=
+ =?UTF-8?q?=20m=C3=B3n=20c=E1=BB=A7a=20t=C3=B4i,=20m=E1=BB=A5c=20ti=C3=AAu?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+---
+ frontend/src/App.jsx                      |   4 +-
+ frontend/src/components/NutritionCard.jsx |  31 ++
+ frontend/src/components/TabBar.jsx        |   2 +-
+ frontend/src/index.css                    |   8 +
+ frontend/src/lib/nutrition.js             | 170 +++++++++++
+ frontend/src/lib/nutrition.test.js        |  44 +++
+ frontend/src/lib/page-layout.js           |   3 +
+ frontend/src/views/Home.jsx               |   2 +
+ frontend/src/views/Nutrition.css          |  42 +++
+ frontend/src/views/Nutrition.jsx          | 339 ++++++++++++++++++++++
+ 10 files changed, 643 insertions(+), 2 deletions(-)
+ create mode 100644 frontend/src/components/NutritionCard.jsx
+ create mode 100644 frontend/src/lib/nutrition.js
+ create mode 100644 frontend/src/lib/nutrition.test.js
+ create mode 100644 frontend/src/views/Nutrition.css
+ create mode 100644 frontend/src/views/Nutrition.jsx
+
+diff --git a/frontend/src/App.jsx b/frontend/src/App.jsx
+index b5de64b9..eb3a5266 100644
+--- a/frontend/src/App.jsx
++++ b/frontend/src/App.jsx
+@@ -1,5 +1,5 @@
+ import { Suspense, lazy, useEffect, useLayoutEffect, useRef, useState } from 'react'
+-import { DEMO } from './lib/demo.js'
++import { DEMO, PERSONAL } from './lib/demo.js'
+ import { useDailyWebdav } from './lib/use-daily-webdav.js'
+ import { offlineBuild } from './lib/build-caps.js'
+ import { hideBoot } from './lib/boot.js'
+@@ -90,6 +90,7 @@ import { lazyView as lazyViewOf } from './components/LazyView.jsx'
+ const views = []
+ const lazyView = load => lazyViewOf(load, views)
+ const Admin = lazyView(() => import('./views/Admin.jsx'))
++const Nutrition = lazyView(() => import('./views/Nutrition.jsx'))
+ const CoachChat = lazyView(() => import('./views/CoachChat.jsx'))
+ const Connect = lazyView(() => import('./views/Connect.jsx'))
+ const Measurements = lazyView(() => import('./views/Measurements.jsx'))
+@@ -420,6 +421,7 @@ function Shell() {
+       {isOn(S, 'community') && <Route path="/community" element={<Community />} />}
+       <Route path="/structural-balance" element={<StructuralBalance />} />
+       <Route path="/tools" element={<Tools />} />
++      {PERSONAL && <Route path="/nutrition" element={<Nutrition />} />}
+       <Route path="/journal" element={<Journal />} />
+       {isOn(S, 'body') && <Route path="/progress-photos" element={<ProgressPhotos />} />}
+       {isOn(S, 'body') && <Route path="/measurements" element={<Measurements />} />}
+diff --git a/frontend/src/components/NutritionCard.jsx b/frontend/src/components/NutritionCard.jsx
+new file mode 100644
+index 00000000..b105c055
+--- /dev/null
++++ b/frontend/src/components/NutritionCard.jsx
+@@ -0,0 +1,31 @@
++// Today's food on Home (wrupni.ls, personal build): kcal and macros against the goal; a tap opens
++// the Nutrition screen, Thêm adds to the meal of the hour (views/Nutrition.jsx).
++import { useNavigate } from 'react-router-dom'
++import { todayISO } from '../lib/format.ts'
++import { dayLog, goalOf, totals } from '../lib/nutrition.js'
++import CardHead from './CardHead.jsx'
++import { Button } from './ui.jsx'
++
++const load = () => import('../views/Nutrition.jsx')
++
++export function NutritionCard({ S }) {
++  const nav = useNavigate()
++  const sum = totals(dayLog(S, todayISO()))
++  const goal = goalOf(S)
++  const pct = (v, g) => (g > 0 ? Math.min(100, v / g * 100) : 0)
++  const n1 = v => String(Math.round((+v || 0) * 10) / 10).replace('.', ',')
++  const left = goal?.kcal ? goal.kcal - sum.kcal : null
++  return <div className="card tap-host nutri-home">
++    <CardHead icon="apple" tint="var(--orange)" title="Dinh dưỡng hôm nay"
++      sub={left === null ? sum.kcal + ' kcal' : left >= 0 ? sum.kcal + ' / ' + goal.kcal + ' kcal · còn ' + left : sum.kcal + ' / ' + goal.kcal + ' kcal · vượt ' + (-left)}
++      open={{ onClick: () => nav('/nutrition') }}
++      action={<Button size="sm" icon="plus" onClick={() => load().then(m => m.addFoodSheet())}>Thêm</Button>} />
++    <div className="nutri-home-bars">
++      {[['Đạm', 'p', 'var(--nutri-p)'], ['Tinh bột', 'c', 'var(--nutri-c)'], ['Béo', 'f', 'var(--nutri-f)']].map(([label, k, col]) =>
++        <div key={k}>
++          <div className="nutri-home-t"><span>{label}</span><b>{n1(sum[k])}{goal?.[k] ? '/' + goal[k] : ''}g</b></div>
++          <div className="nutri-home-track"><div style={{ width: (goal?.[k] ? pct(sum[k], goal[k]) : 0) + '%', background: col }} /></div>
++        </div>)}
++    </div>
++  </div>
++}
+diff --git a/frontend/src/components/TabBar.jsx b/frontend/src/components/TabBar.jsx
+index 3e65a7bc..85d90338 100644
+--- a/frontend/src/components/TabBar.jsx
++++ b/frontend/src/components/TabBar.jsx
+@@ -39,7 +39,7 @@ export default function TabBar({ onStart, onPick }) {
+   if (!user && !isGuest) return null
+   const cur = loc.pathname.split('/')[1] || 'home'
+   // A screen without a tab of its own lights the tab it is opened from (Muscles from both).
+-  const PARENT = { history: 'stats', 'structural-balance': 'stats', tools: 'stats', 'progress-photos': 'stats', measurements: 'stats', settings: 'home', checkin: 'home', muscles: 'library', trainer: 'home' }
++  const PARENT = { history: 'stats', 'structural-balance': 'stats', tools: 'stats', 'progress-photos': 'stats', measurements: 'stats', settings: 'home', checkin: 'home', muscles: 'library', trainer: 'home', nutrition: 'home' }
+   const parent = cur === 'muscles' && loc.state?.from === '/stats' ? 'stats' : PARENT[cur]
+   const on = k => cur === k || parent === k
+ 
+diff --git a/frontend/src/index.css b/frontend/src/index.css
+index a2f59ac7..b614e526 100644
+--- a/frontend/src/index.css
++++ b/frontend/src/index.css
+@@ -5029,3 +5029,11 @@ button.wl-summary{width:100%;padding:0 0 10px;text-align:start;border-radius:var
+ .wr-h1{display:inline-flex;align-items:center;gap:9px}
+ .wr-h1 svg{filter:drop-shadow(0 0 8px rgba(255,45,85,.45))}
+ .wr-lockup{display:inline-flex;align-items:center;gap:.28em}
++
++/* Nutrition on Home (components/NutritionCard.jsx, personal build). */
++:root { --nutri-p: #ff5c7a; --nutri-c: #ffb02e; --nutri-f: #4cc9f0 }
++.nutri-home-bars { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 10px }
++.nutri-home-t { display: flex; justify-content: space-between; gap: 4px; font-size: var(--fs-caption, 12px); color: var(--label-2); margin-bottom: 5px }
++.nutri-home-t b { color: var(--label); font-variant-numeric: tabular-nums }
++.nutri-home-track { height: 6px; border-radius: 3px; background: rgba(127,127,127,.2); overflow: hidden }
++.nutri-home-track div { height: 100%; border-radius: 3px; transition: width .5s ease }
+diff --git a/frontend/src/lib/nutrition.js b/frontend/src/lib/nutrition.js
+new file mode 100644
+index 00000000..d76ad86a
+--- /dev/null
++++ b/frontend/src/lib/nutrition.js
+@@ -0,0 +1,170 @@
++// Nutrition (wrupni.ls, personal build): what was eaten each day, in kcal and grams of protein,
++// carbs and fat, against a daily goal. Everything lives in S.nutri:
++//   S.nutri = {
++//     goal:  { kcal, p, c, f } | null,
++//     log:   { [iso]: [{ id, food, name, meal, qty, by, kcal, p, c, f }] },
++//     foods: [{ id, name, by: 'g' | 'serving', unit?, unitG?, kcal, p, c, f }],   // the person's own
++//     recent: [foodId],
++//     prof:  { age, activity, aim, proteinPerKg },                                 // the goal helper
++//   }
++// An entry keeps its own numbers, worked out when it was added: changing a food later leaves the
++// days already logged as they were.
++//
++// Built-in numbers: staples per 100 g (Bảng thành phần thực phẩm Việt Nam, Viện Dinh dưỡng, where
++// it has them; USDA FoodData Central otherwise); dishes per usual street portion, an estimate —
++// a bowl differs from one stall to the next.
++
++export const MEALS = [
++  { id: 'sang', label: 'Bữa sáng' },
++  { id: 'trua', label: 'Bữa trưa' },
++  { id: 'toi', label: 'Bữa tối' },
++  { id: 'phu', label: 'Ăn vặt / bữa phụ' },
++]
++
++// by 'g': numbers per 100 g, `unit`/`unitG` an everyday measure (1 quả = 50 g).
++// by 'serving': numbers per portion, named in `unit`.
++const g = (id, name, kcal, p, c, f, unit, unitG, cat = 'staple') => ({ id, name, by: 'g', kcal, p, c, f, unit, unitG, cat })
++const sv = (id, name, kcal, p, c, f, unit = 'suất', cat = 'dish') => ({ id, name, by: 'serving', kcal, p, c, f, unit, cat })
++
++export const FOODS = [
++  // Món Việt, một suất thường gặp
++  sv('d-pho-bo', 'Phở bò', 450, 25, 55, 13, 'tô'),
++  sv('d-pho-ga', 'Phở gà', 410, 28, 52, 9, 'tô'),
++  sv('d-bun-bo', 'Bún bò Huế', 550, 28, 60, 20, 'tô'),
++  sv('d-bun-cha', 'Bún chả', 450, 22, 55, 15),
++  sv('d-bun-thit-nuong', 'Bún thịt nướng', 500, 22, 62, 17, 'tô'),
++  sv('d-bun-rieu', 'Bún riêu cua', 420, 20, 55, 13, 'tô'),
++  sv('d-bun-dau', 'Bún đậu mắm tôm', 575, 25, 55, 28),
++  sv('d-hu-tieu', 'Hủ tiếu Nam Vang', 450, 22, 58, 14, 'tô'),
++  sv('d-mi-quang', 'Mì Quảng', 500, 25, 60, 17, 'tô'),
++  sv('d-com-tam-bi-cha', 'Cơm tấm bì chả', 600, 22, 82, 20, 'đĩa'),
++  sv('d-com-tam-suon', 'Cơm tấm sườn bì chả', 750, 35, 85, 29, 'đĩa'),
++  sv('d-com-ga', 'Cơm gà', 600, 32, 75, 18, 'đĩa'),
++  sv('d-com-binh-dan', 'Cơm bình dân (cơm + 1 món mặn + rau)', 650, 28, 85, 20, 'đĩa'),
++  sv('d-com-rang', 'Cơm rang / cơm chiên', 650, 20, 85, 25, 'đĩa'),
++  sv('d-banh-mi-thit', 'Bánh mì thịt', 400, 18, 45, 16, 'ổ'),
++  sv('d-banh-mi-trung', 'Bánh mì ốp la (2 trứng)', 420, 17, 45, 19, 'ổ'),
++  sv('d-xoi-ga', 'Xôi gà', 550, 22, 80, 15, 'gói'),
++  sv('d-xoi-dau', 'Xôi lạc / xôi đậu', 400, 10, 75, 7, 'gói'),
++  sv('d-banh-cuon', 'Bánh cuốn', 350, 12, 55, 9, 'đĩa'),
++  sv('d-chao-ga', 'Cháo gà / cháo thịt', 300, 15, 40, 8, 'bát'),
++  sv('d-banh-xeo', 'Bánh xèo', 300, 10, 30, 15, 'cái'),
++  sv('d-goi-cuon', 'Gỏi cuốn', 65, 4, 9, 1.3, 'cuốn'),
++  sv('d-cha-gio', 'Chả giò / nem rán', 90, 3, 7, 5.5, 'cái'),
++  sv('d-mi-goi', 'Mì gói (1 gói 75 g)', 350, 7, 50, 14, 'gói'),
++  sv('d-cafe-sua', 'Cà phê sữa đá', 130, 2, 22, 4, 'ly', 'drink'),
++  sv('d-tra-sua', 'Trà sữa trân châu (ly M)', 350, 3, 60, 11, 'ly', 'drink'),
++  sv('d-whey', 'Whey protein (1 muỗng 30 g)', 120, 24, 3, 1.5, 'muỗng', 'drink'),
++
++  // Thực phẩm cơ bản, mỗi 100 g
++  g('s-com', 'Cơm trắng (chín)', 130, 2.7, 28.2, 0.3, 'bát', 150),
++  g('s-gao', 'Gạo tẻ (sống)', 344, 7.9, 75.9, 1),
++  g('s-nep', 'Gạo nếp (sống)', 346, 8.6, 74.9, 1.5),
++  g('s-pho', 'Bánh phở tươi', 141, 3.2, 32.1, 0),
++  g('s-bun', 'Bún tươi', 110, 1.7, 25.7, 0),
++  g('s-banh-mi', 'Bánh mì trắng', 249, 7.9, 52.6, 0.8, 'ổ', 80),
++  g('s-yen-mach', 'Yến mạch', 389, 16.9, 66.3, 6.9, 'chén', 40),
++  g('s-khoai-lang', 'Khoai lang (luộc)', 119, 0.8, 28.5, 0.2, 'củ', 150),
++  g('s-khoai-tay', 'Khoai tây (luộc)', 87, 1.9, 20, 0.1, 'củ', 150),
++  g('s-uc-ga-song', 'Ức gà bỏ da (sống)', 120, 22.5, 0, 2.6),
++  g('s-uc-ga-chin', 'Ức gà bỏ da (chín)', 165, 31, 0, 3.6),
++  g('s-dui-ga', 'Đùi gà bỏ da (sống)', 121, 19.7, 0, 4.1),
++  g('s-bo', 'Thịt bò nạc (sống)', 118, 21, 0, 3.8),
++  g('s-heo-nac', 'Thịt lợn nạc (sống)', 139, 19, 0, 7),
++  g('s-ba-chi', 'Thịt ba chỉ (sống)', 260, 16.5, 0, 21.5),
++  g('s-ca-hoi', 'Cá hồi (sống)', 208, 20, 0, 13),
++  g('s-ca-ngu', 'Cá ngừ hộp ngâm nước', 116, 25.5, 0, 0.8, 'hộp', 120),
++  g('s-tom', 'Tôm (sống)', 82, 17.6, 0.9, 0.9),
++  g('s-trung', 'Trứng gà', 166, 14.8, 0.5, 11.6, 'quả', 50),
++  g('s-long-trang', 'Lòng trắng trứng', 52, 11, 0.7, 0.2, 'quả', 33),
++  g('s-dau-phu', 'Đậu phụ', 95, 10.9, 0.7, 5.4, 'bìa', 100),
++  g('s-sua', 'Sữa tươi không đường', 63, 3.2, 4.8, 3.5, 'hộp 180 ml', 180),
++  g('s-sua-chua', 'Sữa chua có đường', 95, 3.3, 13.5, 3.2, 'hộp', 100),
++  g('s-chuoi', 'Chuối', 89, 1.1, 22.8, 0.3, 'quả', 100),
++  g('s-tao', 'Táo', 52, 0.3, 13.8, 0.2, 'quả', 180),
++  g('s-bo-qua', 'Bơ (quả)', 160, 2, 8.5, 14.7, 'quả', 200),
++  g('s-lac', 'Lạc (đậu phộng) rang', 573, 27.5, 15.5, 44.5, 'nắm', 30),
++  g('s-dau', 'Dầu ăn', 900, 0, 0, 100, 'muỗng canh', 10),
++  g('s-rau', 'Rau xanh (luộc, trung bình)', 25, 2.5, 3.5, 0.3, 'đĩa', 150),
++  g('s-bong-cai', 'Bông cải xanh', 34, 2.8, 6.6, 0.4),
++]
++
++export const nutriOf = S => S?.nutri || {}
++export const goalOf = S => nutriOf(S).goal || null
++export const dayLog = (S, iso) => nutriOf(S).log?.[iso] || []
++export const myFoods = S => nutriOf(S).foods || []
++
++/** Every food to pick from: the person's own first, then the built-in ones. */
++export const allFoods = S => [...myFoods(S).map(f => ({ ...f, cat: 'mine' })), ...FOODS]
++export const foodById = (S, id) => allFoods(S).find(f => f.id === id) || null
++
++const r1 = v => Math.round(v * 10) / 10
++
++/** kcal from macros (4/4/9), for a food typed in without its kcal. */
++export const kcalFromMacros = (p, c, f) => Math.round((+p || 0) * 4 + (+c || 0) * 4 + (+f || 0) * 9)
++
++/** The numbers for `qty` of a food: grams for one counted by weight, portions otherwise. */
++export function macrosFor(food, qty) {
++  const k = food.by === 'g' ? (+qty || 0) / 100 : (+qty || 0)
++  return { kcal: Math.round(food.kcal * k), p: r1(food.p * k), c: r1(food.c * k), f: r1(food.f * k) }
++}
++
++/** A log entry for `qty` of `food` at `meal`. */
++export function entryFor(food, qty, meal, id) {
++  return { id, food: food.id, name: food.name, meal, qty: +qty, by: food.by, unit: food.unit || null, ...macrosFor(food, qty) }
++}
++
++export function totals(entries) {
++  const t = { kcal: 0, p: 0, c: 0, f: 0 }
++  for (const e of entries || []) { t.kcal += +e.kcal || 0; t.p += +e.p || 0; t.c += +e.c || 0; t.f += +e.f || 0 }
++  return { kcal: Math.round(t.kcal), p: r1(t.p), c: r1(t.c), f: r1(t.f) }
++}
++
++/** How an entry's amount reads: "250 g", "1 tô", "2 quả (100 g)". */
++export function qtyText(e, food) {
++  const n = v => String(r1(v)).replace('.', ',')
++  if (e.by === 'g') {
++    const unitG = food?.unitG
++    if (unitG && food.unit && Math.abs(e.qty / unitG - Math.round(e.qty / unitG * 2) / 2) < 1e-6 && e.qty >= unitG / 2) return n(e.qty / unitG) + ' ' + food.unit + ' (' + n(e.qty) + ' g)'
++    return n(e.qty) + ' g'
++  }
++  return n(e.qty) + ' ' + (e.unit || 'suất')
++}
++
++// ---- the goal helper ----
++// Resting energy by Mifflin–St Jeor, times an activity factor; then a change for the aim. Protein
++// per kg of body weight; fat a quarter of the energy; carbs the rest.
++export const ACTIVITY = [
++  { id: 1.375, label: 'Tập 1–3 buổi/tuần' },
++  { id: 1.55, label: 'Tập 3–5 buổi/tuần' },
++  { id: 1.725, label: 'Tập 6–7 buổi/tuần' },
++]
++export const AIMS = [
++  { id: 'cut', label: 'Giảm mỡ', delta: -0.2 },
++  { id: 'keep', label: 'Giữ cân', delta: 0 },
++  { id: 'bulk', label: 'Tăng cơ', delta: 0.1 },
++]
++
++export function bmr({ sex, kg, cm, age }) {
++  const base = 10 * kg + 6.25 * cm - 5 * age
++  return sex === 'female' ? base - 161 : base + 5
++}
++
++export function suggestGoal({ sex = 'male', kg, cm, age, activity = 1.55, aim = 'keep', proteinPerKg = 2 }) {
++  if (!(kg > 0 && cm > 0 && age > 0)) return null
++  const tdee = bmr({ sex, kg, cm, age }) * activity
++  const delta = (AIMS.find(a => a.id === aim) || AIMS[1]).delta
++  const kcal = Math.round(tdee * (1 + delta) / 10) * 10
++  const p = Math.round(kg * proteinPerKg)
++  const f = Math.round(kcal * 0.25 / 9)
++  const c = Math.max(0, Math.round((kcal - p * 4 - f * 9) / 4))
++  return { kcal, p, c, f, tdee: Math.round(tdee) }
++}
++
++/** Foods matching a search, accents and case ignored. */
++export const fold = s => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'd').toLowerCase()
++export function searchFoods(list, q) {
++  const words = fold(q).split(/\s+/).filter(Boolean)
++  if (!words.length) return list
++  return list.filter(f => { const n = fold(f.name); return words.every(w => n.includes(w)) })
++}
+diff --git a/frontend/src/lib/nutrition.test.js b/frontend/src/lib/nutrition.test.js
+new file mode 100644
+index 00000000..87fed677
+--- /dev/null
++++ b/frontend/src/lib/nutrition.test.js
+@@ -0,0 +1,44 @@
++import { describe, it, expect } from 'vitest'
++import { FOODS, macrosFor, entryFor, totals, kcalFromMacros, suggestGoal, searchFoods, qtyText } from './nutrition.js'
++
++describe('nutrition', () => {
++  it('every built-in food has sane numbers that roughly add up', () => {
++    const ids = new Set()
++    for (const f of FOODS) {
++      expect(ids.has(f.id), f.id).toBe(false); ids.add(f.id)
++      expect(f.kcal > 0 || f.id === 's-rau', f.name).toBe(true)
++      for (const k of ['p', 'c', 'f']) expect(f[k] >= 0, f.name + k).toBe(true)
++      // 4/4/9 within 15% (fibre and alcohol aside)
++      const est = kcalFromMacros(f.p, f.c, f.f)
++      expect(Math.abs(est - f.kcal), f.name + ' ' + est + ' vs ' + f.kcal).toBeLessThanOrEqual(Math.max(f.kcal * 0.15, 8))
++    }
++  })
++  it('scales by grams or by portions', () => {
++    const rice = FOODS.find(f => f.id === 's-com')
++    expect(macrosFor(rice, 150)).toEqual({ kcal: 195, p: 4.1, c: 42.3, f: 0.5 })
++    const pho = FOODS.find(f => f.id === 'd-pho-bo')
++    expect(macrosFor(pho, 1.5).kcal).toBe(675)
++  })
++  it('sums a day', () => {
++    const egg = FOODS.find(f => f.id === 's-trung')
++    const a = entryFor(egg, 100, 'sang', 'a'), b = entryFor(egg, 50, 'sang', 'b')
++    expect(totals([a, b])).toEqual({ kcal: 249, p: 22.2, c: 0.8, f: 17.4 })
++    expect(qtyText(a, egg)).toBe('2 quả (100 g)')
++    expect(qtyText({ by: 'g', qty: 73 }, egg)).toBe('73 g')
++  })
++  it('suggests a goal from body and aim', () => {
++    const g = suggestGoal({ sex: 'male', kg: 70, cm: 175, age: 20, activity: 1.55, aim: 'keep', proteinPerKg: 2 })
++    // BMR 10*70 + 6.25*175 - 5*20 + 5 = 1698.75; × 1.55 = 2633
++    expect(g.tdee).toBe(2633)
++    expect(g.kcal).toBe(2630)
++    expect(g.p).toBe(140)
++    expect(g.p * 4 + g.c * 4 + g.f * 9).toBeGreaterThan(2600)
++    expect(suggestGoal({ kg: 70, cm: 0, age: 20 })).toBe(null)
++    expect(suggestGoal({ kg: 70, cm: 175, age: 20, aim: 'cut' }).kcal).toBeLessThan(g.kcal)
++  })
++  it('finds foods without accents', () => {
++    expect(searchFoods(FOODS, 'pho bo').map(f => f.id)).toContain('d-pho-bo')
++    expect(searchFoods(FOODS, 'ức gà').length).toBeGreaterThanOrEqual(2)
++    expect(searchFoods(FOODS, 'dau phu').map(f => f.id)).toContain('s-dau-phu')
++  })
++})
+diff --git a/frontend/src/lib/page-layout.js b/frontend/src/lib/page-layout.js
+index 3a59c14e..ce5d65eb 100644
+--- a/frontend/src/lib/page-layout.js
++++ b/frontend/src/lib/page-layout.js
+@@ -18,9 +18,12 @@
+ 
+ import { recapPeriod } from './recap-period.ts'
+ import { isOn } from './modules.js'
++import { PERSONAL } from './demo.js'
+ 
+ export const PAGES = {
+   home: [
++    // wrupni.ls: today's food (components/NutritionCard.jsx), the personal build only.
++    ...(PERSONAL ? [{ id: 'nutrition', label: 'Dinh dưỡng hôm nay' }] : []),
+     { id: 'recap', label: 'Your week' },
+     { id: 'recovery', label: 'Recovery tips', needs: 'health' },
+     { id: 'deload', label: 'Deload week' },
+diff --git a/frontend/src/views/Home.jsx b/frontend/src/views/Home.jsx
+index 421717be..b6d3ee29 100644
+--- a/frontend/src/views/Home.jsx
++++ b/frontend/src/views/Home.jsx
+@@ -42,6 +42,7 @@ import RecoveryHint from '../components/RecoveryHint.jsx'
+ import { FastingLine } from '../components/SisterApps.jsx'
+ import { ChallengesCard } from '../components/Challenges.jsx'
+ import { MeasurementsCard } from '../components/MeasurementsCard.jsx'
++import { NutritionCard } from '../components/NutritionCard.jsx'
+ import { isOn } from '../lib/modules.js'
+ import { Arranged, CustomizeLink } from '../components/PageLayout.jsx'
+ 
+@@ -340,6 +341,7 @@ export default function Home() {
+     </div> },
+       // The measurements you track, last reading and a small line each (components/MeasurementsCard.jsx).
+       { id: 'measurements', node: on('body') && <MeasurementsCard S={S} /> },
++      { id: 'nutrition', node: PERSONAL_BUILD && <NutritionCard S={S} /> },
+       { id: 'streak', node: on('motivation') ? <div className="card tap-host streak-card">
+       <SeasonDeco spot="home-streak" />
+       {/* in season, a Santa hat on the flame (components/Seasonal.jsx) */}
+diff --git a/frontend/src/views/Nutrition.css b/frontend/src/views/Nutrition.css
+new file mode 100644
+index 00000000..72861f47
+--- /dev/null
++++ b/frontend/src/views/Nutrition.css
+@@ -0,0 +1,42 @@
++/* Nutrition (views/Nutrition.jsx, personal build). */
++:root { --nutri-p: #ff5c7a; --nutri-c: #ffb02e; --nutri-f: #4cc9f0 }
++.nutri-days { display: flex; align-items: center; justify-content: space-between; margin: -6px 0 12px }
++.nutri-day { flex: 1; font-weight: 600; font-size: var(--fs-headline); padding: 8px; background: none; color: var(--label) }
++.nutri-sum { display: flex; flex-direction: column; gap: 14px }
++.nutri-kcal { display: flex; align-items: center; gap: 14px }
++.nutri-ring { width: 64px; height: 64px; flex: none }
++.nutri-ring circle { fill: none; stroke-width: 7 }
++.nutri-ring-bg { stroke: rgba(127,127,127,.2) }
++.nutri-ring-fg { stroke: var(--acc); stroke-linecap: round; transition: stroke-dashoffset .5s ease }
++.nutri-kcal-n { font-size: var(--fs-title2, 22px); font-weight: 700; font-variant-numeric: tabular-nums }
++.nutri-kcal-n span { font-size: var(--fs-subhead); font-weight: 500; color: var(--label-2) }
++.nutri-bars { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px }
++.nutri-bar-t { display: flex; flex-direction: column; font-size: var(--fs-caption, 12px); color: var(--label-2); margin-bottom: 5px }
++.nutri-bar-t span:last-child { color: var(--label); font-weight: 600; font-variant-numeric: tabular-nums }
++.nutri-bar-track { height: 6px; border-radius: 3px; background: rgba(127,127,127,.2); overflow: hidden }
++.nutri-bar-fill { height: 100%; border-radius: 3px; transition: width .5s ease }
++.nutri-sum.compact .nutri-ring { width: 54px; height: 54px }
++.nutri-meal-head { display: flex; align-items: center; justify-content: space-between; gap: 10px }
++.nutri-meal-t { font-weight: 600; font-size: var(--fs-headline) }
++.nutri-entry, .nutri-food { display: flex; align-items: center; gap: 10px; width: 100%; text-align: start; background: none; color: inherit; padding: 10px 0; border-top: 0.5px solid var(--sep) }
++.nutri-entry:first-of-type { margin-top: 8px }
++.nutri-entry-m { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px }
++.nutri-entry-n { font-weight: 500 }
++.nutri-entry-k { flex: none; font-weight: 600; font-variant-numeric: tabular-nums }
++.nutri-entry-k small { font-weight: 400; color: var(--label-2) }
++.nutri-foot { display: flex; justify-content: space-between; gap: 8px; margin-top: 4px }
++.nutri-note { margin: 10px 4px 24px }
++.nutri-recent { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 }
++.nutri-list { max-height: 46vh; overflow-y: auto; margin: 10px 0 14px; -webkit-overflow-scrolling: touch }
++.nutri-food-row { display: flex; align-items: center; gap: 4px }
++.nutri-food-row .nutri-food { flex: 1 }
++.nutri-edit { flex: none }
++.nutri-empty { padding: 16px 0 }
++.nutri-preview { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin: 14px 0; text-align: center }
++.nutri-preview div { display: flex; flex-direction: column; padding: 8px 2px; border-radius: 12px; background: rgba(127,127,127,.12) }
++.nutri-preview b { font-size: var(--fs-headline); font-variant-numeric: tabular-nums }
++.nutri-preview span { font-size: var(--fs-caption, 12px); color: var(--label-2) }
++.nutri-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 12px 0 }
++.nutri-field { display: flex; flex-direction: column; gap: 4px; font-size: var(--fs-footnote, 13px); color: var(--label-2) }
++.nutri-field input { width: 100% }
++.nutri-sug { margin: 12px 0 6px; padding: 10px 12px; border-radius: 12px; background: rgba(127,127,127,.12); border-inline-start: 3px solid var(--acc) }
+diff --git a/frontend/src/views/Nutrition.jsx b/frontend/src/views/Nutrition.jsx
+new file mode 100644
+index 00000000..adb2280d
+--- /dev/null
++++ b/frontend/src/views/Nutrition.jsx
+@@ -0,0 +1,339 @@
++// Nutrition (wrupni.ls, personal build): the day's food against a kcal and macro goal, meal by
++// meal. Numbers and food list in lib/nutrition.js. Written in Vietnamese directly: this screen
++// only exists in the personal build, which is Vietnamese.
++import { useMemo, useState } from 'react'
++import { useNavigate } from 'react-router-dom'
++import { useStore } from '../store/useStore.js'
++import { useUI } from '../store/useUI.js'
++import { todayISO, isoOf, uid, fmtDate } from '../lib/format.ts'
++import { lastBW } from '../lib/history.ts'
++import { sexOf, ageOf } from '../lib/strength-level.js'
++import Icon from '../components/Icon.jsx'
++import { Button, NumberField, Segmented, Stepper, TextField } from '../components/ui.jsx'
++import {
++  MEALS, ACTIVITY, AIMS, allFoods, foodById, dayLog, goalOf, nutriOf, macrosFor, entryFor, totals, qtyText,
++  kcalFromMacros, suggestGoal, searchFoods,
++} from '../lib/nutrition.js'
++import './Nutrition.css'
++
++const ui = () => useUI.getState()
++const S = () => useStore.getState().S
++const update = (fn) => useStore.getState().update(fn)
++const toast = m => ui().toast(m)
++const myFoodsOf = id => (nutriOf(S()).foods || []).find(x => x.id === id)
++const n1 = v => String(Math.round((+v || 0) * 10) / 10).replace('.', ',')
++
++const shiftISO = (iso, days) => { const d = new Date(iso + 'T12:00:00'); d.setDate(d.getDate() + days); return isoOf(d) }
++const dayLabel = iso => {
++  const today = todayISO()
++  if (iso === today) return 'Hôm nay'
++  if (iso === shiftISO(today, -1)) return 'Hôm qua'
++  if (iso === shiftISO(today, 1)) return 'Ngày mai'
++  return fmtDate(iso, true)
++}
++
++function withNutri(s) {
++  s.nutri = { goal: null, log: {}, foods: [], recent: [], ...(s.nutri || {}) }
++  s.nutri.log = { ...(s.nutri.log || {}) }
++  return s.nutri
++}
++
++export default function Nutrition() {
++  const nav = useNavigate()
++  const st = useStore(s => s.S)
++  const [day, setDay] = useState(todayISO())
++  const entries = dayLog(st, day)
++  const goal = goalOf(st)
++  const sum = totals(entries)
++
++  return <div className="nutri">
++    <div className="hdr"><button className="iconbtn" data-back="/home" onClick={() => nav('/home')} aria-label="Trang chủ"><Icon name="chevronLeft" /></button>
++      <div style={{ flex: 1, marginInlineStart: 12 }}><h1>Dinh dưỡng</h1>
++        <div className="sub">kcal và macro theo từng bữa</div></div></div>
++
++    <div className="nutri-days">
++      <button className="iconbtn" onClick={() => setDay(shiftISO(day, -1))} aria-label="Ngày trước"><Icon name="chevronLeft" /></button>
++      <button className="nutri-day" onClick={() => setDay(todayISO())}>{dayLabel(day)}</button>
++      <button className="iconbtn" onClick={() => setDay(shiftISO(day, 1))} aria-label="Ngày sau"><Icon name="chevronRight" /></button>
++    </div>
++
++    <SummaryCard sum={sum} goal={goal} />
++
++    {MEALS.map(m => {
++      const list = entries.filter(e => e.meal === m.id)
++      const t = totals(list)
++      return <div className="card nutri-meal" key={m.id}>
++        <div className="nutri-meal-head">
++          <div><div className="nutri-meal-t">{m.label}</div>
++            {list.length > 0 && <div className="small dim">{t.kcal} kcal · Đ {n1(t.p)} · TB {n1(t.c)} · B {n1(t.f)}</div>}</div>
++          <Button size="sm" icon="plus" onClick={() => addFoodSheet(day, m.id)}>Thêm</Button>
++        </div>
++        {list.map(e => <button key={e.id} className="nutri-entry" onClick={() => entrySheet(day, e)}>
++          <span className="nutri-entry-m"><span className="nutri-entry-n">{e.name}</span>
++            <span className="small dim">{qtyText(e, foodById(st, e.food))} · Đ {n1(e.p)} · TB {n1(e.c)} · B {n1(e.f)}</span></span>
++          <span className="nutri-entry-k">{e.kcal}<small> kcal</small></span>
++        </button>)}
++      </div>
++    })}
++
++    <div className="nutri-foot">
++      <Button variant="ghost" icon="target" onClick={goalSheet}>{goal ? 'Sửa mục tiêu' : 'Đặt mục tiêu'}</Button>
++      <Button variant="ghost" icon="plus" onClick={() => customFoodSheet()}>Món của tôi</Button>
++    </div>
++    <div className="small dim nutri-note">Số liệu món ăn là ước tính cho một suất thường gặp, mỗi quán một khác. Thực phẩm cơ bản theo Bảng thành phần thực phẩm Việt Nam và USDA.</div>
++  </div>
++}
++
++export function SummaryCard({ sum, goal, compact = false, onOpen }) {
++  const pct = (v, g) => (g > 0 ? Math.min(100, v / g * 100) : 0)
++  const left = goal?.kcal ? goal.kcal - sum.kcal : null
++  return <div className={'card nutri-sum' + (compact ? ' compact' : '') + (onOpen ? ' tap-host' : '')} onClick={onOpen} role={onOpen ? 'button' : undefined}>
++    <div className="nutri-kcal">
++      <Ring value={pct(sum.kcal, goal?.kcal)} over={left !== null && left < 0} />
++      <div className="nutri-kcal-m">
++        <div className="nutri-kcal-n">{sum.kcal}<span> {goal?.kcal ? '/ ' + goal.kcal : ''} kcal</span></div>
++        <div className="small dim">{left === null ? 'Chưa có mục tiêu' : left >= 0 ? 'Còn ' + left + ' kcal' : 'Vượt ' + (-left) + ' kcal'}</div>
++      </div>
++    </div>
++    <div className="nutri-bars">
++      {[['Đạm', 'p', 'var(--nutri-p)'], ['Tinh bột', 'c', 'var(--nutri-c)'], ['Chất béo', 'f', 'var(--nutri-f)']].map(([label, k, col]) =>
++        <div className="nutri-bar" key={k}>
++          <div className="nutri-bar-t"><span>{label}</span><span>{n1(sum[k])}{goal?.[k] ? ' / ' + goal[k] : ''} g</span></div>
++          <div className="nutri-bar-track"><div className="nutri-bar-fill" style={{ width: (goal?.[k] ? pct(sum[k], goal[k]) : 0) + '%', background: col }} /></div>
++        </div>)}
++    </div>
++  </div>
++}
++
++function Ring({ value, over }) {
++  const r = 26, c = 2 * Math.PI * r
++  return <svg className="nutri-ring" viewBox="0 0 64 64" aria-hidden="true">
++    <circle cx="32" cy="32" r={r} className="nutri-ring-bg" />
++    <circle cx="32" cy="32" r={r} className="nutri-ring-fg" style={over ? { stroke: 'var(--red)' } : undefined}
++      strokeDasharray={c} strokeDashoffset={c * (1 - value / 100)} transform="rotate(-90 32 32)" />
++  </svg>
++}
++
++/* ---------------- adding food ---------------- */
++
++const TABS = [{ value: 'dish', label: 'Món Việt' }, { value: 'staple', label: 'Thực phẩm' }, { value: 'mine', label: 'Của tôi' }]
++
++function AddFood({ day, meal, close }) {
++  const st = useStore(s => s.S)
++  const [q, setQ] = useState('')
++  const [tab, setTab] = useState('dish')
++  const foods = allFoods(st)
++  const recent = (nutriOf(st).recent || []).map(id => foods.find(f => f.id === id)).filter(Boolean).slice(0, 6)
++  const list = useMemo(() => {
++    if (q.trim()) return searchFoods(foods, q)
++    return foods.filter(f => (tab === 'dish' ? f.cat === 'dish' || f.cat === 'drink' : f.cat === tab))
++  }, [q, tab, foods])
++  const pick = f => { close(); qtySheet(day, meal, f) }
++  return <>
++    <h3>Thêm vào {MEALS.find(m => m.id === meal)?.label.toLowerCase()}</h3>
++    <TextField value={q} onChange={e => setQ(e.target.value)} placeholder="Tìm món: phở, ức gà, trứng…" enterKeyHint="search" />
++    {!q.trim() && <>
++      {recent.length > 0 && <div className="nutri-recent">{recent.map(f => <button key={f.id} className="chip nocap" onClick={() => pick(f)}>{f.name}</button>)}</div>}
++      <Segmented options={TABS} value={tab} onChange={setTab} />
++    </>}
++    <div className="nutri-list">
++      {list.map(f => <div key={f.id} className="nutri-food-row">
++        <button className="nutri-food" onClick={() => pick(f)}>
++          <span className="nutri-entry-m"><span className="nutri-entry-n">{f.name}</span>
++            <span className="small dim">{f.by === 'g' ? '100 g' : '1 ' + (f.unit || 'suất')} · Đ {n1(f.p)} · TB {n1(f.c)} · B {n1(f.f)}</span></span>
++          <span className="nutri-entry-k">{f.kcal}<small> kcal</small></span>
++        </button>
++        {f.cat === 'mine' && <button className="iconbtn nutri-edit" aria-label={'Sửa ' + f.name}
++          onClick={() => { close(); customFoodSheet(myFoodsOf(f.id)) }}><Icon name="pencil" /></button>}
++      </div>)}
++      {!list.length && <div className="small dim nutri-empty">{tab === 'mine' && !q.trim() ? 'Chưa có món nào của bạn.' : 'Không thấy món này.'}</div>}
++    </div>
++    <Button variant="primary" icon="plus" onClick={() => { close(); customFoodSheet(null, f => qtySheet(day, meal, f), q.trim()) }}>Tạo món mới</Button>
++  </>
++}
++export const addFoodSheet = (day = todayISO(), meal = defaultMeal()) => ui().openSheet(close => <AddFood day={day} meal={meal} close={close} />)
++
++export function defaultMeal(h = new Date().getHours()) {
++  if (h < 10) return 'sang'
++  if (h < 15) return 'trua'
++  if (h >= 17 && h < 22) return 'toi'
++  return 'phu'
++}
++
++function Qty({ day, meal, food, entry, close }) {
++  const byG = food.by === 'g'
++  const [useUnit, setUseUnit] = useState(byG && !!food.unitG && (!entry || entry.qty % food.unitG === 0))
++  const [qty, setQty] = useState(entry ? entry.qty : byG ? (food.unitG || 100) : 1)
++  const [m, setM] = useState(entry?.meal || meal)
++  const shown = useUnit ? qty / food.unitG : qty
++  const setShown = v => setQty(useUnit ? Math.round(v * food.unitG * 10) / 10 : v)
++  const mac = macrosFor(food, qty)
++  const save = () => {
++    if (!(qty > 0)) { toast('Nhập lượng lớn hơn 0'); return }
++    update(s => {
++      const nu = withNutri(s)
++      const list = [...(nu.log[day] || [])]
++      const e = entryFor(food, qty, m, entry?.id || uid())
++      const i = entry ? list.findIndex(x => x.id === entry.id) : -1
++      if (i >= 0) list[i] = e; else list.push(e)
++      nu.log[day] = list
++      nu.recent = [food.id, ...(nu.recent || []).filter(id => id !== food.id)].slice(0, 12)
++    })
++    close()
++    if (!entry) toast('Đã thêm ' + food.name)
++  }
++  return <>
++    <h3>{food.name}</h3>
++    <div className="muted small">{byG ? 'Mỗi 100 g' : 'Mỗi ' + (food.unit || 'suất')}: {food.kcal} kcal · Đạm {n1(food.p)} g · Tinh bột {n1(food.c)} g · Béo {n1(food.f)} g</div>
++    {byG && food.unitG && <div style={{ marginTop: 12 }}><Segmented options={[{ value: 'u', label: 'Theo ' + food.unit }, { value: 'g', label: 'Theo gram' }]}
++      value={useUnit ? 'u' : 'g'} onChange={v => setUseUnit(v === 'u')} /></div>}
++    <div style={{ marginTop: 12 }}>
++      <Stepper label={useUnit ? 'Số ' + food.unit + ' (' + food.unitG + ' g)' : byG ? 'Lượng (g)' : 'Số ' + (food.unit || 'suất')}
++        value={shown} step={useUnit || !byG ? 0.5 : 10} min={0} onChange={setShown} />
++    </div>
++    <div style={{ marginTop: 12 }}><Segmented options={MEALS.map(x => ({ value: x.id, label: { sang: 'Sáng', trua: 'Trưa', toi: 'Tối', phu: 'Phụ' }[x.id] }))} value={m} onChange={setM} /></div>
++    <div className="nutri-preview">
++      <div><b>{mac.kcal}</b><span>kcal</span></div><div><b>{n1(mac.p)}</b><span>Đạm</span></div>
++      <div><b>{n1(mac.c)}</b><span>Tinh bột</span></div><div><b>{n1(mac.f)}</b><span>Béo</span></div>
++    </div>
++    <Button variant="primary" onClick={save}>{entry ? 'Lưu' : 'Thêm'}</Button>
++  </>
++}
++const qtySheet = (day, meal, food, entry) => ui().openSheet(close => <Qty day={day} meal={meal} food={food} entry={entry} close={close} />)
++
++function entrySheet(day, e) {
++  const food = foodById(S(), e.food)
++  ui().openSheet(close => <>
++    <h3>{e.name}</h3>
++    <div className="muted small">{qtyText(e, food)} · {e.kcal} kcal · Đạm {n1(e.p)} g · Tinh bột {n1(e.c)} g · Béo {n1(e.f)} g</div>
++    <div style={{ height: 14 }} />
++    {food && <><Button variant="primary" onClick={() => { close(); qtySheet(day, e.meal, food, e) }}>Sửa lượng hoặc bữa</Button><div style={{ height: 8 }} /></>}
++    <Button variant="danger" onClick={() => {
++      update(s => { const nu = withNutri(s); nu.log[day] = (nu.log[day] || []).filter(x => x.id !== e.id); if (!nu.log[day].length) delete nu.log[day] })
++      close(); toast('Đã xoá ' + e.name)
++    }}>Xoá khỏi ngày này</Button>
++  </>)
++}
++
++/* ---------------- my own foods ---------------- */
++
++function CustomFood({ existing, onDone, name0, close }) {
++  const [name, setName] = useState(existing?.name || name0 || '')
++  const [by, setBy] = useState(existing?.by || 'serving')
++  const [unit, setUnit] = useState(existing?.unit || (existing ? '' : 'suất'))
++  const [kcal, setKcal] = useState(existing?.kcal ?? null)
++  const [p, setP] = useState(existing?.p ?? null)
++  const [c, setC] = useState(existing?.c ?? null)
++  const [f, setF] = useState(existing?.f ?? null)
++  const auto = kcalFromMacros(p, c, f)
++  const save = () => {
++    const nm = name.trim()
++    if (!nm) { toast('Đặt tên cho món'); return }
++    const k = kcal > 0 ? Math.round(kcal) : auto
++    if (!(k > 0)) { toast('Nhập kcal hoặc ít nhất một macro'); return }
++    const food = { id: existing?.id || 'u-' + uid(), name: nm, by, unit: by === 'serving' ? (unit.trim() || 'suất') : null, kcal: k, p: +p || 0, c: +c || 0, f: +f || 0 }
++    update(s => {
++      const nu = withNutri(s)
++      const list = [...(nu.foods || [])]
++      const i = list.findIndex(x => x.id === food.id)
++      if (i >= 0) list[i] = food; else list.unshift(food)
++      nu.foods = list
++    })
++    close(); toast(existing ? 'Đã lưu ' + nm : 'Đã lưu món ' + nm)
++    onDone?.(food)
++  }
++  const num = (label, v, set, ph) => <label className="nutri-field"><span>{label}</span>
++    <NumberField className="field" value={v} onChange={set} nullable placeholder={ph} inputMode="decimal" /></label>
++  return <>
++    <h3>{existing ? 'Sửa món' : 'Món mới'}</h3>
++    <div className="muted small">Lưu lại để lần sau chọn nhanh trong mục "Của tôi". Xem số trên bao bì, hoặc theo giáo án của PT.</div>
++    <div style={{ height: 12 }} />
++    <TextField value={name} onChange={e => setName(e.target.value)} placeholder="Tên món, ví dụ: Cơm gà nhà làm" />
++    <div style={{ marginTop: 12 }}><Segmented options={[{ value: 'serving', label: 'Theo suất / phần' }, { value: 'g', label: 'Theo 100 g' }]} value={by} onChange={setBy} /></div>
++    {by === 'serving' && <div style={{ marginTop: 12 }}><TextField value={unit} onChange={e => setUnit(e.target.value)} placeholder="Đơn vị: suất, hộp, thanh…" /></div>}
++    <div className="nutri-grid">
++      {num('kcal', kcal, setKcal, auto > 0 ? String(auto) : 'tự tính')}
++      {num('Đạm (g)', p, setP, '0')}
++      {num('Tinh bột (g)', c, setC, '0')}
++      {num('Béo (g)', f, setF, '0')}
++    </div>
++    <div className="small dim">Để trống kcal thì app tự tính từ macro (đạm và tinh bột 4 kcal/g, béo 9 kcal/g).</div>
++    <div style={{ height: 14 }} />
++    <Button variant="primary" onClick={save}>Lưu món</Button>
++    {existing && <><div style={{ height: 8 }} /><Button variant="danger" onClick={() => {
++      update(s => { const nu = withNutri(s); nu.foods = (nu.foods || []).filter(x => x.id !== existing.id); nu.recent = (nu.recent || []).filter(id => id !== existing.id) })
++      close(); toast('Đã xoá món ' + existing.name)
++    }}>Xoá món</Button></>}
++  </>
++}
++export const customFoodSheet = (existing, onDone, name0) => ui().openSheet(close => <CustomFood existing={existing} onDone={onDone} name0={name0} close={close} />)
++
++/* ---------------- the goal ---------------- */
++
++function Goal({ close }) {
++  const st = S()
++  const g0 = goalOf(st) || {}
++  const prof0 = nutriOf(st).prof || {}
++  const [kcal, setKcal] = useState(g0.kcal ?? null)
++  const [p, setP] = useState(g0.p ?? null)
++  const [c, setC] = useState(g0.c ?? null)
++  const [f, setF] = useState(g0.f ?? null)
++  const bw = lastBW(st)
++  const kg = bw ? (st.unit === 'lb' ? bw.w / 2.20462 : +bw.w) : null
++  const [w, setW] = useState(kg ? Math.round(kg * 10) / 10 : null)
++  const [cm, setCm] = useState(Number(st.heightCm) > 0 ? Number(st.heightCm) : null)
++  const [age, setAge] = useState(prof0.age || ageOf(st) || null)
++  const [sex, setSex] = useState(sexOf(st) || prof0.sex || 'male')
++  const [act, setAct] = useState(prof0.activity || 1.55)
++  const [aim, setAim] = useState(prof0.aim || 'keep')
++  const [ppk, setPpk] = useState(prof0.proteinPerKg || 2)
++  const sug = suggestGoal({ sex, kg: w, cm, age, activity: act, aim, proteinPerKg: ppk })
++  const fromMacros = kcalFromMacros(p, c, f)
++  const apply = () => { if (!sug) { toast('Nhập cân nặng, chiều cao và tuổi'); return } setKcal(sug.kcal); setP(sug.p); setC(sug.c); setF(sug.f) }
++  const save = () => {
++    const k = kcal > 0 ? Math.round(kcal) : fromMacros
++    if (!(k > 0)) { toast('Nhập kcal mục tiêu'); return }
++    update(s => {
++      const nu = withNutri(s)
++      nu.goal = { kcal: k, p: Math.round(+p || 0), c: Math.round(+c || 0), f: Math.round(+f || 0) }
++      nu.prof = { age, sex, activity: act, aim, proteinPerKg: ppk }
++      if (cm > 0) s.heightCm = cm
++    })
++    close(); toast('Đã lưu mục tiêu')
++  }
++  const num = (label, v, set, ph) => <label className="nutri-field"><span>{label}</span>
++    <NumberField className="field" value={v} onChange={set} nullable placeholder={ph} inputMode="decimal" /></label>
++  return <>
++    <h3>Mục tiêu mỗi ngày</h3>
++    <div className="muted small">Nhập theo giáo án của PT, hoặc để app ước tính bên dưới.</div>
++    <div className="nutri-grid">
++      {num('kcal', kcal, setKcal, fromMacros > 0 ? String(fromMacros) : '')}
++      {num('Đạm (g)', p, setP, '')}
++      {num('Tinh bột (g)', c, setC, '')}
++      {num('Béo (g)', f, setF, '')}
++    </div>
++    {fromMacros > 0 && kcal > 0 && Math.abs(fromMacros - kcal) > 50 && <div className="small" style={{ color: 'var(--orange)' }}>Macro bạn nhập cộng lại {fromMacros} kcal, khác mục tiêu {kcal} kcal.</div>}
++
++    <h4 className="sec" style={{ marginTop: 18 }}>Ước tính giúp tôi</h4>
++    <div className="nutri-grid">
++      {num('Cân nặng (kg)', w, setW, '')}
++      {num('Chiều cao (cm)', cm, setCm, '')}
++      {num('Tuổi', age, setAge, '')}
++      {num('Đạm (g/kg)', ppk, setPpk, '2')}
++    </div>
++    <Segmented options={[{ value: 'male', label: 'Nam' }, { value: 'female', label: 'Nữ' }]} value={sex} onChange={setSex} />
++    <div style={{ height: 8 }} />
++    <Segmented options={ACTIVITY.map(a => ({ value: a.id, label: a.label.replace('Tập ', '').replace(' buổi/tuần', ' buổi') }))} value={act} onChange={setAct} />
++    <div style={{ height: 8 }} />
++    <Segmented options={AIMS.map(a => ({ value: a.id, label: a.label }))} value={aim} onChange={setAim} />
++    {sug && <div className="nutri-sug small">
++      Tiêu hao ước tính khoảng <b>{sug.tdee} kcal</b>/ngày. Gợi ý: <b>{sug.kcal} kcal</b>, đạm {sug.p} g, tinh bột {sug.c} g, béo {sug.f} g.
++    </div>}
++    <Button variant="ghost" icon="target" onClick={apply}>Dùng số gợi ý</Button>
++    <div className="small dim" style={{ marginTop: 6 }}>Công thức Mifflin-St Jeor nhân hệ số vận động; giảm mỡ bớt 20%, tăng cơ thêm 10%; chất béo 25% năng lượng; còn lại là tinh bột. Chỉ là điểm xuất phát: theo dõi cân nặng 2–3 tuần rồi chỉnh.</div>
++    <div style={{ height: 14 }} />
++    <Button variant="primary" onClick={save}>Lưu mục tiêu</Button>
++    {goalOf(st) && <><div style={{ height: 8 }} /><Button variant="danger" onClick={() => { update(s => { withNutri(s).goal = null }); close(); toast('Đã bỏ mục tiêu') }}>Bỏ mục tiêu</Button></>}
++  </>
++}
++export const goalSheet = () => ui().openSheet(close => <Goal close={close} />)
 -- 
 2.43.0
 
