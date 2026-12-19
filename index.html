@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<script>
+  // Set direction before first paint so an RTL profile never flashes as LTR.
+  // The app re-applies this on every language change (lib/i18n.js setLang).
+  // i18n-core RTL_LANGS is the runtime source of truth — keep this list in sync.
+  try {
+    var s = JSON.parse(localStorage.getItem('gym_state_v1') || '{}');
+    var browserLang = (navigator.language || '').slice(0, 2).toLowerCase().replace('iw', 'he');
+    var l = s.lang || (browserLang === 'ar' || browserLang === 'fa' || browserLang === 'he' ? browserLang : 'en');
+    document.documentElement.lang = l;
+    document.documentElement.dir = l === 'ar' || l === 'fa' || l === 'he' ? 'rtl' : 'ltr';
+  } catch (e) {}
+  // Boot watchdog. A chunk this browser cannot parse (1.4.2's regex lookbehind on iOS 15.5 to
+  // 16.3) kills the module graph before any of the app runs, and the logo lifted forever. Here,
+  // outside the bundle and in plain old syntax, so it still runs then: a script that fails to
+  // load or parse, or no app after 10 s, puts the reason and a Reload button where the logo was.
+  // English only, as the packs are in the bundle that did not load. lib/boot.js removes #boot
+  // (message included) once the app draws, so a slow start that gets there still gets there.
+  (function () {
+    var shown = false, last = '';
+    function fail(title, detail) {
+      var b = document.getElementById('boot');
+      // Too early for the boot screen (a script in <head>): say it once the page is there.
+      if (!b && document.readyState === 'loading') return document.addEventListener('DOMContentLoaded', function () { fail(title, detail); });
+      if (shown || !b || b.getAttribute('data-leaving')) return;
+      shown = true;
+      b.className = 'fail';
+      b.removeAttribute('aria-hidden');
+      b.setAttribute('role', 'alert');
+      b.setAttribute('dir', 'ltr');
+      b.innerHTML = '';
+      var box = document.createElement('div'), h = document.createElement('p'), p = document.createElement('p');
+      h.className = 'h';
+      h.textContent = title;
+      p.textContent = 'Reloading often helps. If it keeps happening, please send us this:';
+      var c = document.createElement('code');
+      c.textContent = (detail || 'No error, it just never finished loading.') + ' (' + navigator.userAgent + ')';
+      var r = document.createElement('button');
+      r.type = 'button';
+      r.textContent = 'Reload';
+      r.onclick = function () { location.reload(); };
+      box.appendChild(h); box.appendChild(p); box.appendChild(c); box.appendChild(r);
+      b.appendChild(box);
+    }
+    window.addEventListener('error', function (e) {
+      var t = e && e.target;
+      if (t && t.tagName === 'SCRIPT') return fail('wrupni.ls could not start on this browser.', 'Could not load ' + (t.src || 'a script'));
+      if (!e || !e.message) return;
+      last = e.message + (e.filename ? ' at ' + e.filename.split('/').pop() + ':' + e.lineno : '');
+      if (/SyntaxError|Unexpected|Invalid regular expression/i.test(e.message)) fail('wrupni.ls could not start on this browser.', last);
+    }, true);
+    window.addEventListener('unhandledrejection', function (e) {
+      var r = e && e.reason;
+      if (r) last = String((r && r.message) || r);
+    });
+    setTimeout(function () {
+      fail(last ? 'wrupni.ls could not start on this browser.' : 'wrupni.ls is taking too long to start.', last);
+    }, 10000);
+  })();
+</script>
+<title>wrupni.ls</title>
+<meta name="description" content="Personal gym & body weight tracker">
+<meta name="theme-color" content="#0c0e12">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="wrupni.ls">
+<!-- use-credentials: browsers fetch the manifest without cookies, even same-origin; behind an auth
+     proxy (Authelia, Cloudflare Access, Teleport…) that fetch is a login redirect and the Home Screen
+     icon comes out generic. iOS 26 reads the icon from the manifest, so this is where it shows. -->
+<link rel="manifest" href="manifest.json" crossorigin="use-credentials">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" type="image/png" href="icon-180.png">
+  <script type="module" crossorigin src="./assets/index-BARvE1BG.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-XKyaHtl9.js">
+  <link rel="modulepreload" crossorigin href="./assets/react-DlmbjZJV.js">
+  <link rel="modulepreload" crossorigin href="./assets/modules-Drk1e8cz.js">
+  <link rel="modulepreload" crossorigin href="./assets/seasonal-DdrdPc5P.js">
+  <link rel="modulepreload" crossorigin href="./assets/preload-helper-CRzLMJPS.js">
+  <link rel="modulepreload" crossorigin href="./assets/net-log-dUhEOmtE.js">
+  <link rel="modulepreload" crossorigin href="./assets/capacitor-fetch-8Ug35XRd.js">
+  <link rel="modulepreload" crossorigin href="./assets/coach-secrets-C61VZHON.js">
+  <link rel="modulepreload" crossorigin href="./assets/build-caps-DO2sXE7s.js">
+  <link rel="modulepreload" crossorigin href="./assets/i18n-core-D6iEk2wo.js">
+  <link rel="modulepreload" crossorigin href="./assets/format-j9kf9jy_.js">
+  <link rel="modulepreload" crossorigin href="./assets/exercises-t766Wxix.js">
+  <link rel="modulepreload" crossorigin href="./assets/measurements-CK0nUVwu.js">
+  <link rel="modulepreload" crossorigin href="./assets/media-refs-DxhNxIu_.js">
+  <link rel="modulepreload" crossorigin href="./assets/mobile-CuuepV9k.js">
+  <link rel="modulepreload" crossorigin href="./assets/api-2sFP6Cz8.js">
+  <link rel="modulepreload" crossorigin href="./assets/onerm-dtzyiRbB.js">
+  <link rel="modulepreload" crossorigin href="./assets/plates-1vKKdYEX.js">
+  <link rel="modulepreload" crossorigin href="./assets/ex-unit-Cxs1WBn9.js">
+  <link rel="modulepreload" crossorigin href="./assets/accent-DYi3N_UB.js">
+  <link rel="modulepreload" crossorigin href="./assets/sync-merge-DdL5r64i.js">
+  <link rel="modulepreload" crossorigin href="./assets/health-connect-Ck1v_eMZ.js">
+  <link rel="modulepreload" crossorigin href="./assets/vitals-Iykaa5T7.js">
+  <link rel="modulepreload" crossorigin href="./assets/health-sync-B2On_sk2.js">
+  <link rel="modulepreload" crossorigin href="./assets/media-store-fs-BmlzpXPq.js">
+  <link rel="modulepreload" crossorigin href="./assets/media-store-BofVT4GO.js">
+  <link rel="modulepreload" crossorigin href="./assets/media-owed-BaHSDY8x.js">
+  <link rel="modulepreload" crossorigin href="./assets/finish-workout-DCfqnf-5.js">
+  <link rel="modulepreload" crossorigin href="./assets/backfill-BDGYKfKx.js">
+  <link rel="modulepreload" crossorigin href="./assets/workout-date-BpsVBOmc.js">
+  <link rel="modulepreload" crossorigin href="./assets/oidc-app-BEBER_4f.js">
+  <link rel="modulepreload" crossorigin href="./assets/remote-CoqAlzJy.js">
+  <link rel="modulepreload" crossorigin href="./assets/coach-device-BjnN2xRC.js">
+  <link rel="modulepreload" crossorigin href="./assets/useStore-BYLO9-da.js">
+  <link rel="modulepreload" crossorigin href="./assets/chunk-OB3PAWPO-CsoVfYpX.js">
+  <link rel="modulepreload" crossorigin href="./assets/rest-sounds-DpCh4DrF.js">
+  <link rel="modulepreload" crossorigin href="./assets/sound-B5iSmXvW.js">
+  <link rel="modulepreload" crossorigin href="./assets/rest-alert-CqIDXDCQ.js">
+  <link rel="modulepreload" crossorigin href="./assets/user-sounds-DHLL8UMv.js">
+  <link rel="modulepreload" crossorigin href="./assets/supersetFlow-CXgNwGXY.js">
+  <link rel="modulepreload" crossorigin href="./assets/voice-clips-Yj1lNDnk.js">
+  <link rel="modulepreload" crossorigin href="./assets/useUI-zvG5gXj0.js">
+  <link rel="modulepreload" crossorigin href="./assets/jsx-runtime-LKYXHABd.js">
+  <link rel="modulepreload" crossorigin href="./assets/ui-B4RDPT7w.js">
+  <link rel="modulepreload" crossorigin href="./assets/session-start-DQRtdr6J.js">
+  <link rel="modulepreload" crossorigin href="./assets/session-noprog-DuO9P8EC.js">
+  <link rel="modulepreload" crossorigin href="./assets/forgotten-workout-BZjL7H9a.js">
+  <link rel="modulepreload" crossorigin href="./assets/anim-quality-QOlb9S8q.js">
+  <link rel="modulepreload" crossorigin href="./assets/circuit-CpOZ1trn.js">
+  <link rel="modulepreload" crossorigin href="./assets/watch-sync-BqQ_ntN6.js">
+  <link rel="modulepreload" crossorigin href="./assets/streak-icons-CEEi22MW.js">
+  <link rel="modulepreload" crossorigin href="./assets/gym-reminder-CR5bFSW4.js">
+  <link rel="modulepreload" crossorigin href="./assets/platform-now-CIGTrnA-.js">
+  <link rel="modulepreload" crossorigin href="./assets/media-prefetch-B--87ZS_.js">
+  <link rel="modulepreload" crossorigin href="./assets/media-limits-CZ5qdjbz.js">
+  <link rel="modulepreload" crossorigin href="./assets/media-sync-Bgx_kUU7.js">
+  <link rel="modulepreload" crossorigin href="./assets/day-photos-DbDyXwuR.js">
+  <link rel="modulepreload" crossorigin href="./assets/channel-C7SbNNld.js">
+  <link rel="modulepreload" crossorigin href="./assets/plan-share-B6dUiskj.js">
+  <link rel="modulepreload" crossorigin href="./assets/equipment-DfJceGPs.js">
+  <link rel="modulepreload" crossorigin href="./assets/starter-plans-BH2OJd49.js">
+  <link rel="modulepreload" crossorigin href="./assets/starter-HauKk9qN.js">
+  <link rel="modulepreload" crossorigin href="./assets/set-videos-xKnDhSPr.js">
+  <link rel="modulepreload" crossorigin href="./assets/DurationWheel-BrzhP_S7.js">
+  <link rel="modulepreload" crossorigin href="./assets/routine-library-BVePVAL3.js">
+  <link rel="modulepreload" crossorigin href="./assets/share-image-BMNPq_p7.js">
+  <link rel="modulepreload" crossorigin href="./assets/sheets-CHzUwIW3.js">
+  <link rel="modulepreload" crossorigin href="./assets/WrupniMark-i-3LBB0_.js">
+  <link rel="modulepreload" crossorigin href="./assets/qr-DLI9hK_A.js">
+  <link rel="modulepreload" crossorigin href="./assets/QrCanvas-BSpFr4Gp.js">
+  <link rel="modulepreload" crossorigin href="./assets/MobileOnboarding-CH4oH1R2.js">
+  <link rel="modulepreload" crossorigin href="./assets/categories-BNTX23tR.js">
+  <link rel="modulepreload" crossorigin href="./assets/coach-api-BV-tlCKJ.js">
+  <link rel="stylesheet" crossorigin href="./assets/sheets-CWCHTjCW.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-BWc_SRhf.css">
+</head>
+<body>
+<!-- The boot screen: painted with the HTML, before any script runs, so the gap between the
+     native splash and the first real screen is the logo loading its plates instead of a black
+     page. Same dark and lime as the native splash. lib/boot.js takes it away the moment the
+     app can draw, so it never adds a wait. -->
+<style>#boot{z-index:2147483000;background:#0c0e12;place-items:center;transition:opacity .22s ease-out;display:grid;position:fixed;inset:0}#boot.out{opacity:0;pointer-events:none}#boot svg{width:112px;height:auto;overflow:visible}#boot{background:#0c0610}#boot .wr-line{stroke-dasharray:100;animation:.7s cubic-bezier(.5,0,.3,1) both wr-draw}#boot .wr-glow{opacity:0;animation:1.4s ease-in-out .6s infinite alternate wr-glow}#boot .wr-dot{transform-box:fill-box;transform-origin:50%;animation:.3s cubic-bezier(.3,1.6,.5,1) .65s both wr-dot}@keyframes wr-draw{0%{stroke-dashoffset:100px}to{stroke-dashoffset:0}}@keyframes wr-glow{0%{opacity:.35}to{opacity:.95}}@keyframes wr-dot{0%{transform:scale(0)}}#boot rect,#boot ellipse{transform-box:fill-box;transform-origin:50%}#boot .bar{animation:.32s cubic-bezier(.3,.7,.4,1) both boot-bar}#boot .pl{animation:.28s cubic-bezier(.3,.7,.4,1.3) both boot-plate}#boot .pr{animation:.28s cubic-bezier(.3,.7,.4,1.3) both boot-plate-r}#boot .in{animation-delay:.22s}#boot .outer{animation-delay:.36s}#boot .db{animation:1.25s ease-in-out .75s infinite boot-rep}#boot ellipse{fill:#a3e635;opacity:.12;animation:1.25s ease-in-out .75s infinite boot-shadow}@keyframes boot-bar{0%{transform:scaleX(0)}}@keyframes boot-plate{0%{opacity:0;transform:translate(-40px)}}@keyframes boot-plate-r{0%{opacity:0;transform:translate(40px)}}@keyframes boot-rep{50%{transform:translateY(-26px)}}@keyframes boot-shadow{50%{opacity:.05;transform:scaleX(.72)}}#boot.fail{place-items:center;padding:24px}#boot.fail div{color:#e6e8ec;text-align:center;max-width:340px;font:15px/1.4 -apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif}#boot.fail .h{margin:0 0 8px;font-size:19px;font-weight:600}#boot.fail code{color:#a9b0bc;text-align:left;word-break:break-word;-webkit-user-select:text;user-select:text;background:#1a1d24;border-radius:10px;margin:14px 0 18px;padding:10px;font-size:12px;display:block}#boot.fail button{font:inherit;color:#0c0e12;background:#a3e635;border:0;border-radius:12px;min-height:44px;padding:0 28px;font-weight:600}@media (prefers-reduced-motion:reduce){#boot .bar,#boot .pl,#boot .pr,#boot ellipse{animation:none}#boot .db{animation:1.6s ease-in-out infinite boot-breathe}@keyframes boot-breathe{50%{opacity:.55}}}</style>
+<div id="boot" aria-hidden="true">
+  <svg viewBox="0 0 100 100" class="wr-boot">
+    <defs>
+      <linearGradient id="bw" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff2d55"/><stop offset="1" stop-color="#ff4fd8"/></linearGradient>
+      <filter id="bb" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="4"/></filter>
+    </defs>
+    <path class="wr-glow" d="M23 33 L36.5 69 L50 45 L63.5 69 L77 33" fill="none" stroke="url(#bw)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" filter="url(#bb)"/>
+    <path class="wr-line" d="M23 33 L36.5 69 L50 45 L63.5 69 L77 33" fill="none" stroke="url(#bw)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" pathLength="100"/>
+    <circle class="wr-dot" cx="84" cy="68" r="7.5" fill="#ff4fd8"/>
+  </svg>
+</div>
+<div id="root"></div>
+</body>
+</html>
