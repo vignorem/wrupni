@@ -1,7 +1,7 @@
 From 92eb51501b89951eee0f26803ac469648077144d Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 13:47:58 +0700
-Subject: [PATCH 01/20] =?UTF-8?q?B=E1=BA=A3n=20c=C3=A1=20nh=C3=A2n=20ch?=
+Subject: [PATCH 01/21] =?UTF-8?q?B=E1=BA=A3n=20c=C3=A1=20nh=C3=A2n=20ch?=
  =?UTF-8?q?=E1=BA=A1y=20trong=20tr=C3=ACnh=20duy=E1=BB=87t:=20theme=20theo?=
  =?UTF-8?q?=20h=E1=BB=87=20th=E1=BB=91ng,=20m=C3=A0u=20nh=E1=BA=A5n=20?=
  =?UTF-8?q?=C4=91=E1=BB=8F=20neon,=20ti=E1=BA=BFng=20Vi=E1=BB=87t?=
@@ -431,7 +431,7 @@ index f939a8d4..baee96da 100644
 From 07671d6313a76dcadfa9c8fd9e94b13ac4068c43 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 14:42:40 +0700
-Subject: [PATCH 02/20] =?UTF-8?q?B=C3=A1nh=20xe=20m=C3=A0u,=20ki=E1=BB=83u?=
+Subject: [PATCH 02/21] =?UTF-8?q?B=C3=A1nh=20xe=20m=C3=A0u,=20ki=E1=BB=83u?=
  =?UTF-8?q?=20Neon,=20theme=20N=C4=83m=20m=E1=BB=9Bi,=20T=E1=BA=BFt=20v?=
  =?UTF-8?q?=C3=A0=20b=E1=BB=91n=20m=C3=B9a?=
 MIME-Version: 1.0
@@ -1691,7 +1691,7 @@ index baee96da..8dd5b26c 100644
 From 03e934711079e67d41144964c67405b93e353614 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 15:35:25 +0700
-Subject: [PATCH 03/20] =?UTF-8?q?wrupni.ls:=20t=C3=AAn=20v=C3=A0=20logo=20?=
+Subject: [PATCH 03/21] =?UTF-8?q?wrupni.ls:=20t=C3=AAn=20v=C3=A0=20logo=20?=
  =?UTF-8?q?m=E1=BB=9Bi,=20intro=20m=E1=BB=9F=20app=20v=C3=A0=20c=E1=BA=A3n?=
  =?UTF-8?q?h=20n=E1=BB=81n=20theo=20ng=C3=A0y=20l=E1=BB=85,=20m=C3=B9a?=
 MIME-Version: 1.0
@@ -6885,7 +6885,7 @@ index 8dd5b26c..bd94a417 100644
 From 645dcb05faa5eceb7189dbd4c8a3a744b5ef9fea Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 15:48:38 +0700
-Subject: [PATCH 04/20] =?UTF-8?q?V=E1=BA=BD=20l=E1=BA=A1i=208=20c=E1=BA=A3?=
+Subject: [PATCH 04/21] =?UTF-8?q?V=E1=BA=BD=20l=E1=BA=A1i=208=20c=E1=BA=A3?=
  =?UTF-8?q?nh=20theo=20=C3=BD=20t=C6=B0=E1=BB=9Fng=20ri=C3=AAng:=20v=C6=B0?=
  =?UTF-8?q?=E1=BB=9Dn=20th=C6=B0=E1=BB=A3ng,=20bi=E1=BB=83n=20Vi=E1=BB=87t?=
  =?UTF-8?q?,=20H=E1=BB=93=20T=C3=A2y,=20Sa=20Pa,=20dinh=20th=E1=BB=B1=20ma?=
@@ -7856,7 +7856,7 @@ index 547fa02c..31995f24 100644
 From 0e081f65c71e06b062b9bb311357c2f9b180c10f Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 15:51:19 +0700
-Subject: [PATCH 05/20] =?UTF-8?q?B=E1=BB=8F=20d=C3=B2ng=20ch=E1=BB=AF=20nh?=
+Subject: [PATCH 05/21] =?UTF-8?q?B=E1=BB=8F=20d=C3=B2ng=20ch=E1=BB=AF=20nh?=
  =?UTF-8?q?=E1=BB=8F=20d=C6=B0=E1=BB=9Bi=20logo=20trong=20intro?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -7894,7 +7894,7 @@ index 88c9c45c..18832c3b 100644
 From bdc482b908729d0a387390ee13da661ace4b4a2c Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 15:54:23 +0700
-Subject: [PATCH 06/20] =?UTF-8?q?Theme=2020/10=20Ng=C3=A0y=20Ph=E1=BB=A5?=
+Subject: [PATCH 06/21] =?UTF-8?q?Theme=2020/10=20Ng=C3=A0y=20Ph=E1=BB=A5?=
  =?UTF-8?q?=20n=E1=BB=AF=20Vi=E1=BB=87t=20Nam=20v=C3=A0=2020/11=20Ng=C3=A0?=
  =?UTF-8?q?y=20Nh=C3=A0=20gi=C3=A1o=20Vi=E1=BB=87t=20Nam?=
 MIME-Version: 1.0
@@ -8273,7 +8273,7 @@ index 00000000..87124076
 From 0e10045f28cba51426b6c7d8f9283b80eacd5a8e Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 15:59:34 +0700
-Subject: [PATCH 07/20] =?UTF-8?q?M=C3=B9a=20xu=C3=A2n=20d=C3=B9ng=20?=
+Subject: [PATCH 07/21] =?UTF-8?q?M=C3=B9a=20xu=C3=A2n=20d=C3=B9ng=20?=
  =?UTF-8?q?=E1=BA=A3nh=20Nano=20Banana=20v=E1=BB=9Bi=20l=E1=BB=9Bp=20neon:?=
  =?UTF-8?q?=20gi=C3=A0n=20t=E1=BA=A1,=20b=C3=A1nh=20t=E1=BA=A1,=20bi?=
  =?UTF-8?q?=E1=BB=83n=20hoa=20=C4=91=C3=A0o,=20di=E1=BB=81u,=20d=C3=A2y=20?=
@@ -11415,7 +11415,7 @@ index 3e042427..cd0ca707 100644
 From 5fe4e616197abbf19ccee5a40381886bf68adc2b Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:00:42 +0700
-Subject: [PATCH 08/20] =?UTF-8?q?Revert=20"M=C3=B9a=20xu=C3=A2n=20d=C3=B9n?=
+Subject: [PATCH 08/21] =?UTF-8?q?Revert=20"M=C3=B9a=20xu=C3=A2n=20d=C3=B9n?=
  =?UTF-8?q?g=20=E1=BA=A3nh=20Nano=20Banana=20v=E1=BB=9Bi=20l=E1=BB=9Bp=20n?=
  =?UTF-8?q?eon:=20gi=C3=A0n=20t=E1=BA=A1,=20b=C3=A1nh=20t=E1=BA=A1,=20bi?=
  =?UTF-8?q?=E1=BB=83n=20hoa=20=C4=91=C3=A0o,=20di=E1=BB=81u,=20d=C3=A2y=20?=
@@ -14559,7 +14559,7 @@ index cd0ca707..3e042427 100644
 From 9dca5dc3643fbff89be0869aa01d0385ce50b5fa Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:03:45 +0700
-Subject: [PATCH 09/20] =?UTF-8?q?Ph=C3=A1o=20hoa=20b=E1=BA=AFn=20t?=
+Subject: [PATCH 09/21] =?UTF-8?q?Ph=C3=A1o=20hoa=20b=E1=BA=AFn=20t?=
  =?UTF-8?q?=E1=BB=AB=20d=C6=B0=E1=BB=9Bi=20l=C3=AAn=20r=E1=BB=93i=20m?=
  =?UTF-8?q?=E1=BB=9Bi=20n=E1=BB=95,=20c=C3=B3=20ch=E1=BB=9Bp=20s=C3=A1ng?=
 MIME-Version: 1.0
@@ -14647,7 +14647,7 @@ index 3e042427..974eea86 100644
 From 2fb4dc0e555c2840cd6660511b77100a80849fe4 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:27:32 +0700
-Subject: [PATCH 10/20] =?UTF-8?q?C=E1=BA=A3nh=20s=E1=BB=91ng=20=C4=91?=
+Subject: [PATCH 10/21] =?UTF-8?q?C=E1=BA=A3nh=20s=E1=BB=91ng=20=C4=91?=
  =?UTF-8?q?=E1=BB=99ng:=20nh=C3=A2n=20v=E1=BA=ADt,=20th=C3=BA,=20gi=C3=B3,?=
  =?UTF-8?q?=20c=E1=BB=B1c=20quang,=20=C4=91=C3=B2=20s=C3=B4ng=20H=C6=B0?=
  =?UTF-8?q?=C6=A1ng,=20thu=20Hu=E1=BA=BF/H=C3=A0=20N=E1=BB=99i=20lu=C3=A2n?=
@@ -16175,7 +16175,7 @@ index 974eea86..43de8075 100644
 From 7e1b897a8c54c831f5a7d2ac04f719ee1dbfb194 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:40:20 +0700
-Subject: [PATCH 11/20] =?UTF-8?q?C=E1=BA=ADp=20nh=E1=BA=ADt=20ki=E1=BB=83m?=
+Subject: [PATCH 11/21] =?UTF-8?q?C=E1=BA=ADp=20nh=E1=BA=ADt=20ki=E1=BB=83m?=
  =?UTF-8?q?=20tra=20theo=20t=C3=AAn=20wrupni.ls?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -16237,7 +16237,7 @@ index af0385dd..1f0cb6f3 100644
 From e43c620445b336584841bfffb8180f4e63ac209a Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:41:55 +0700
-Subject: [PATCH 12/20] =?UTF-8?q?Halloween:=20ph=C3=B9=20th=E1=BB=A7y=20ba?=
+Subject: [PATCH 12/21] =?UTF-8?q?Halloween:=20ph=C3=B9=20th=E1=BB=A7y=20ba?=
  =?UTF-8?q?y=20=C4=91=C3=BAng=20chi=E1=BB=81u,=20v=E1=BB=87t=20kh=C3=B3i?=
  =?UTF-8?q?=20sau=20ch=E1=BB=95i,=20kh=C3=B3i=20m=E1=BB=8Fng=20tr=C3=B4i?=
  =?UTF-8?q?=20v=C3=A0=20cu=E1=BB=99n=20l=C3=AAn?=
@@ -16314,7 +16314,7 @@ index 43de8075..208b84ca 100644
 From 56d30504d4f4c73eae480eb2a230322fcb4146ed Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:42:29 +0700
-Subject: [PATCH 13/20] =?UTF-8?q?Ruy=20b=C4=83ng=20m=C3=B9a=20thu=20ch?=
+Subject: [PATCH 13/21] =?UTF-8?q?Ruy=20b=C4=83ng=20m=C3=B9a=20thu=20ch?=
  =?UTF-8?q?=E1=BB=89=20ghi=20M=C3=99A=20THU?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -16351,7 +16351,7 @@ index 6484295b..d8bad691 100644
 From 6eb1a9fd19248d855e355eef9dec0c7e332ff231 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:45:42 +0700
-Subject: [PATCH 14/20] =?UTF-8?q?Halloween:=20kh=C3=B3i=20xanh=20l=C3=A1,?=
+Subject: [PATCH 14/21] =?UTF-8?q?Halloween:=20kh=C3=B3i=20xanh=20l=C3=A1,?=
  =?UTF-8?q?=20d=C3=A0y,=20bay=20s=C3=A1t=20m=E1=BA=B7t=20=C4=91=E1=BA=A5t?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -16431,7 +16431,7 @@ index d0fd4bea..8b505ee7 100644
 From f8fcf9f48e5d8e690fd03dc1cf462fcf70a931cb Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:56:22 +0700
-Subject: [PATCH 15/20] =?UTF-8?q?20/11:=20l=E1=BB=9Bp=20h=E1=BB=8Dc=20nh?=
+Subject: [PATCH 15/21] =?UTF-8?q?20/11:=20l=E1=BB=9Bp=20h=E1=BB=8Dc=20nh?=
  =?UTF-8?q?=C3=ACn=20t=E1=BB=AB=20cu=E1=BB=91i=20l=E1=BB=9Bp,=20c=C3=B4=20?=
  =?UTF-8?q?gi=C3=A1o=20tr=C3=AAn=20b=E1=BB=A5c=20ch=E1=BB=89=20b=E1=BA=A3n?=
  =?UTF-8?q?g,=20h=E1=BB=8Dc=20sinh=20qu=C3=A0ng=20kh=C4=83n=20=C4=91?=
@@ -16623,7 +16623,7 @@ index 208b84ca..111da838 100644
 From 2485abf7c719398c37cf856103bd5a44545984e0 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 17:21:45 +0700
-Subject: [PATCH 16/20] =?UTF-8?q?Ng=C3=A0y=20l=E1=BB=85=20ch=E1=BB=89=20hi?=
+Subject: [PATCH 16/21] =?UTF-8?q?Ng=C3=A0y=20l=E1=BB=85=20ch=E1=BB=89=20hi?=
  =?UTF-8?q?=E1=BB=87n=20t=E1=BB=AB=201=20ng=C3=A0y=20tr=C6=B0=E1=BB=9Bc=20?=
  =?UTF-8?q?=C4=91=E1=BA=BFn=201=20ng=C3=A0y=20sau?=
 MIME-Version: 1.0
@@ -16755,7 +16755,7 @@ index 68e4c1fc..a50a2cae 100644
 From 76611528797b85ae0ef71eff6806eacc7e587cad Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 17:25:31 +0700
-Subject: [PATCH 17/20] =?UTF-8?q?T=E1=BB=B1=20t=E1=BA=A3i=20l=E1=BA=A1i=20?=
+Subject: [PATCH 17/21] =?UTF-8?q?T=E1=BB=B1=20t=E1=BA=A3i=20l=E1=BA=A1i=20?=
  =?UTF-8?q?m=E1=BB=99t=20l=E1=BA=A7n=20khi=20c=C3=B3=20b=E1=BA=A3n=20m?=
  =?UTF-8?q?=E1=BB=9Bi=20l=C3=BAc=20v=E1=BB=ABa=20m=E1=BB=9F=20app?=
 MIME-Version: 1.0
@@ -16800,7 +16800,7 @@ index 1f045141..75a41e50 100644
 From aadfbb251dba8580f1f866201db6261542ea3da0 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 17:26:19 +0700
-Subject: [PATCH 18/20] =?UTF-8?q?Ng=C3=A0y=20l=E1=BB=85=20hi=E1=BB=87n=20t?=
+Subject: [PATCH 18/21] =?UTF-8?q?Ng=C3=A0y=20l=E1=BB=85=20hi=E1=BB=87n=20t?=
  =?UTF-8?q?=E1=BB=AB=203=20ng=C3=A0y=20tr=C6=B0=E1=BB=9Bc=20=C4=91?=
  =?UTF-8?q?=E1=BA=BFn=203=20ng=C3=A0y=20sau?=
 MIME-Version: 1.0
@@ -16924,7 +16924,7 @@ index a50a2cae..33aa673d 100644
 From 9d95e66d78fc54e7d7f8519877a95e64c4ac4f5a Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 18:28:41 +0700
-Subject: [PATCH 19/20] =?UTF-8?q?Dinh=20d=C6=B0=E1=BB=A1ng:=20kcal=20v?=
+Subject: [PATCH 19/21] =?UTF-8?q?Dinh=20d=C6=B0=E1=BB=A1ng:=20kcal=20v?=
  =?UTF-8?q?=C3=A0=20macro=20theo=20b=E1=BB=AFa,=20m=C3=B3n=20Vi=E1=BB=87t,?=
  =?UTF-8?q?=20m=C3=B3n=20c=E1=BB=A7a=20t=C3=B4i,=20m=E1=BB=A5c=20ti=C3=AAu?=
 MIME-Version: 1.0
@@ -17705,7 +17705,7 @@ index 00000000..adb2280d
 From 159ffc19de269bb2e51ffdd7c72b0aafbebe6fde Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 18:40:07 +0700
-Subject: [PATCH 20/20] =?UTF-8?q?T=C4=83ng=20ti=E1=BA=BFn=20k=C3=A9p=20?=
+Subject: [PATCH 20/21] =?UTF-8?q?T=C4=83ng=20ti=E1=BA=BFn=20k=C3=A9p=20?=
  =?UTF-8?q?=C4=91=E1=BB=81u=20=C4=91=E1=BA=B7n:=20gi=E1=BB=AF=20m=E1=BB=97?=
  =?UTF-8?q?i=20m=E1=BB=A9c=20N=20bu=E1=BB=95i?=
 MIME-Version: 1.0
@@ -18232,6 +18232,464 @@ index bd94a417..487d0cb3 100644
            {/* A deload week every N weeks without a programme, and the suggestion (lib/deload-cycle.js). */}
            <DeloadRows />
            {/* Whose reps a planned session opens with (lib/session-start.js). The plan's by default:
+-- 
+2.43.0
+
+
+From 440df77de547010a451be6599fecf0421c64e23d Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Sat, 19 Dec 2026 19:34:48 +0700
+Subject: [PATCH 21/21] =?UTF-8?q?Dinh=20d=C6=B0=E1=BB=A1ng:=20ch=E1=BB=A5p?=
+ =?UTF-8?q?=20b=E1=BA=A3ng=20dinh=20d=C6=B0=E1=BB=A1ng,=20AI=20=C4=91?=
+ =?UTF-8?q?=E1=BB=8Dc=20nh=C3=A3n=20(Gemini=20ho=E1=BA=B7c=20Claude,=20kh?=
+ =?UTF-8?q?=C3=B3a=20c=E1=BB=A7a=20ng=C6=B0=E1=BB=9Di=20d=C3=B9ng)?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+---
+ frontend/src/lib/label-scan.js      | 169 ++++++++++++++++++++++++++++
+ frontend/src/lib/label-scan.test.js |  71 ++++++++++++
+ frontend/src/views/Nutrition.css    |   7 ++
+ frontend/src/views/Nutrition.jsx    | 113 ++++++++++++++++---
+ 4 files changed, 345 insertions(+), 15 deletions(-)
+ create mode 100644 frontend/src/lib/label-scan.js
+ create mode 100644 frontend/src/lib/label-scan.test.js
+
+diff --git a/frontend/src/lib/label-scan.js b/frontend/src/lib/label-scan.js
+new file mode 100644
+index 00000000..bf25239f
+--- /dev/null
++++ b/frontend/src/lib/label-scan.js
+@@ -0,0 +1,169 @@
++// Reading a nutrition label from a photo (wrupni.ls, personal build). The photo goes straight from
++// the phone to the AI the person picked (Google Gemini or Anthropic's Claude), with their own key;
++// nothing passes through any server of ours. The key lives in this browser's storage only, apart
++// from the profile, so a backup file never carries it.
++//
++// parseLabel() is pure and tested; the calls below it only move bytes.
++
++const KEY = 'wr_ai_v1'
++
++export const AI_PROVIDERS = {
++  gemini: {
++    label: 'Google Gemini', model: 'gemini-3.8-flash', keyUrl: 'https://aistudio.google.com/apikey',
++    keyPattern: /^(?:AIza[0-9A-Za-z_-]{30,}|AQ\.[0-9A-Za-z_.-]{20,})$/, placeholder: 'AIza…',
++  },
++  anthropic: {
++    label: 'Claude (Anthropic)', model: 'claude-haiku-5-5', keyUrl: 'https://platform.claude.com/settings/keys',
++    keyPattern: /^sk-ant-[A-Za-z0-9_-]{20,}$/, placeholder: 'sk-ant-…',
++  },
++}
++
++export function aiConfig(store = globalThis.localStorage) {
++  try {
++    const c = JSON.parse(store?.getItem(KEY) || 'null')
++    if (c && AI_PROVIDERS[c.provider] && typeof c.key === 'string' && c.key) return c
++  } catch { /* nothing saved */ }
++  return null
++}
++export function saveAiConfig(c, store = globalThis.localStorage) {
++  try { if (c) store.setItem(KEY, JSON.stringify(c)); else store.removeItem(KEY) } catch { /* private mode */ }
++}
++
++export const LABEL_PROMPT = `Ảnh chụp bảng thành phần dinh dưỡng (nutrition facts) trên bao bì thực phẩm, có thể bị xoay, cong hoặc nghiêng.
++Đọc đúng các con số in trên nhãn, không đoán. Trả về DUY NHẤT một đối tượng JSON:
++{
++  "name": "tên sản phẩm nếu thấy trên ảnh, ngắn gọn, tiếng Việt, không có thì null",
++  "basis": "serving" nếu bảng ghi theo một khẩu phần / một hộp / một lon / một gói, "100" nếu ghi theo 100 g hoặc 100 ml,
++  "serving_label": "khẩu phần như in trên nhãn, ví dụ \\"lon 320 ml\\", \\"gói 30 g\\", \\"1 hũ\\"; null nếu basis là 100",
++  "serving_grams": số gram hoặc ml của một khẩu phần nếu có, không thì null,
++  "kcal": năng lượng tính bằng kcal (nếu nhãn chỉ ghi kJ thì để null và điền "kj"),
++  "kj": năng lượng kJ nếu có, không thì null,
++  "protein": gram chất đạm, "carbs": gram carbohydrate tổng, "fat": gram chất béo tổng,
++  "sugar": gram đường nếu có, "sodium_mg": mg natri nếu có,
++  "readable": true nếu đọc được bảng, false nếu ảnh không có bảng dinh dưỡng hoặc quá mờ
++}
++Số thập phân dùng dấu chấm. Giá trị không có trên nhãn thì null.`
++
++const num = v => {
++  if (v == null || v === '') return null
++  const n = typeof v === 'number' ? v : Number(String(v).replace(',', '.').replace(/[^0-9.\-]/g, ''))
++  return Number.isFinite(n) && n >= 0 ? n : null
++}
++const r1 = v => Math.round(v * 10) / 10
++
++/**
++ * The AI's answer (text that holds a JSON object, perhaps in a code fence) as a food for the
++ * "Món của tôi" form: { name, by: 'serving' | 'g', unit, unitG, kcal, p, c, f, sugar, sodium }.
++ * Throws an Error with a message for the person when there is nothing usable.
++ */
++export function parseLabel(text) {
++  const s = String(text || '')
++  const a = s.indexOf('{'), b = s.lastIndexOf('}')
++  if (a < 0 || b <= a) throw new Error('AI không trả về số liệu. Thử chụp lại rõ hơn.')
++  let j
++  try { j = JSON.parse(s.slice(a, b + 1)) } catch { throw new Error('AI trả về dữ liệu không đọc được. Thử lại.') }
++  if (j.readable === false) throw new Error('Không thấy bảng dinh dưỡng trong ảnh, hoặc ảnh quá mờ.')
++  let kcal = num(j.kcal)
++  const kj = num(j.kj)
++  if (kcal == null && kj != null) kcal = Math.round(kj / 4.184)
++  const p = num(j.protein) ?? 0, c = num(j.carbs) ?? 0, f = num(j.fat) ?? 0
++  if (kcal == null) kcal = Math.round(p * 4 + c * 4 + f * 9)
++  if (kcal === 0 && p === 0 && c === 0 && f === 0 && j.kcal == null && j.protein == null) throw new Error('Không đọc được số nào trên nhãn. Thử chụp gần và thẳng hơn.')
++  const per100 = String(j.basis) === '100'
++  const grams = num(j.serving_grams)
++  const name = typeof j.name === 'string' && j.name.trim() ? j.name.trim().slice(0, 60) : ''
++  const label = typeof j.serving_label === 'string' && j.serving_label.trim() ? j.serving_label.trim().slice(0, 30) : ''
++  return {
++    name,
++    by: per100 ? 'g' : 'serving',
++    unit: per100 ? (grams ? (label || 'gói') : null) : (label || 'phần'),
++    unitG: per100 && grams ? grams : null,
++    kcal: Math.round(kcal), p: r1(p), c: r1(c), f: r1(f),
++    sugar: num(j.sugar), sodium: num(j.sodium_mg),
++  }
++}
++
++/** A short message for a failed call, from its HTTP status. */
++export function aiError(status, provider) {
++  if (status === 400 || status === 401 || status === 403) return 'Khóa API không đúng hoặc chưa được bật. Kiểm tra lại trong "AI đọc nhãn".'
++  if (status === 429) return provider === 'gemini' ? 'Đã hết lượt miễn phí của Gemini lúc này. Đợi một lúc rồi thử lại.' : 'AI đang quá tải hoặc hết hạn mức. Thử lại sau.'
++  if (status === 404) return 'Không tìm thấy model AI. Thử lại hoặc đổi nhà cung cấp.'
++  return 'AI lỗi (' + status + '). Thử lại sau.'
++}
++
++async function gemini({ key, model }, b64, mime, fetcher) {
++  const base = 'https://generativelanguage.googleapis.com/v1beta/models/'
++  const call = m => fetcher(base + encodeURIComponent(m) + ':generateContent', {
++    method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': key },
++    body: JSON.stringify({
++      contents: [{ role: 'user', parts: [{ text: LABEL_PROMPT }, { inline_data: { mime_type: mime, data: b64 } }] }],
++      generationConfig: { temperature: 0, responseMimeType: 'application/json' },
++    }),
++  })
++  let res = await call(model)
++  if (res.status === 404) {
++    // The model name went stale: take the newest Flash this key can use.
++    const list = await fetcher('https://generativelanguage.googleapis.com/v1beta/models?pageSize=200', { headers: { 'x-goog-api-key': key } })
++    if (list.ok) {
++      const names = ((await list.json()).models || [])
++        .filter(m => (m.supportedGenerationMethods || []).includes('generateContent') && /flash/.test(m.name) && !/image|tts|live|lite|preview/.test(m.name))
++        .map(m => m.name.replace(/^models\//, '')).sort().reverse()
++      if (names[0]) res = await call(names[0])
++    }
++  }
++  if (!res.ok) throw new Error(aiError(res.status, 'gemini'))
++  const data = await res.json()
++  return (data.candidates?.[0]?.content?.parts || []).map(x => x.text || '').join('')
++}
++
++async function claude({ key, model }, b64, mime, fetcher) {
++  const res = await fetcher('https://api.anthropic.com/v1/messages', {
++    method: 'POST',
++    headers: {
++      'content-type': 'application/json', 'x-api-key': key, 'anthropic-version': '2023-06-01',
++      'anthropic-dangerous-direct-browser-access': 'true',
++    },
++    body: JSON.stringify({
++      model, max_tokens: 800,
++      messages: [{ role: 'user', content: [
++        { type: 'image', source: { type: 'base64', media_type: mime, data: b64 } },
++        { type: 'text', text: LABEL_PROMPT },
++      ] }],
++    }),
++  })
++  if (!res.ok) throw new Error(aiError(res.status, 'anthropic'))
++  const data = await res.json()
++  return (data.content || []).map(x => x.text || '').join('')
++}
++
++/** Reads a label photo (base64 JPEG) with the saved AI; resolves to parseLabel's food. */
++export async function readLabel(b64, { config = aiConfig(), mime = 'image/jpeg', fetcher = (...a) => fetch(...a) } = {}) {
++  if (!config) throw new Error('Chưa có khóa AI.')
++  const cfg = { ...config, model: config.model || AI_PROVIDERS[config.provider].model }
++  let text
++  try {
++    text = config.provider === 'anthropic' ? await claude(cfg, b64, mime, fetcher) : await gemini(cfg, b64, mime, fetcher)
++  } catch (e) {
++    if (e instanceof TypeError) throw new Error('Không kết nối được tới AI. Kiểm tra mạng rồi thử lại.')
++    throw e
++  }
++  return parseLabel(text)
++}
++
++/** A photo file, shrunk to at most `max` px on its long side, as base64 JPEG (no data: prefix). */
++export function photoToJpeg(file, max = 1600) {
++  return new Promise((resolve, reject) => {
++    const url = URL.createObjectURL(file)
++    const img = new Image()
++    img.onload = () => {
++      const k = Math.min(1, max / Math.max(img.naturalWidth, img.naturalHeight))
++      const c = document.createElement('canvas')
++      c.width = Math.round(img.naturalWidth * k); c.height = Math.round(img.naturalHeight * k)
++      c.getContext('2d').drawImage(img, 0, 0, c.width, c.height)
++      URL.revokeObjectURL(url)
++      resolve(c.toDataURL('image/jpeg', 0.85).split(',')[1])
++    }
++    img.onerror = () => { URL.revokeObjectURL(url); reject(new Error('Không mở được ảnh này.')) }
++    img.src = url
++  })
++}
+diff --git a/frontend/src/lib/label-scan.test.js b/frontend/src/lib/label-scan.test.js
+new file mode 100644
+index 00000000..946c5df1
+--- /dev/null
++++ b/frontend/src/lib/label-scan.test.js
+@@ -0,0 +1,71 @@
++import { describe, it, expect } from 'vitest'
++import { parseLabel, readLabel, aiConfig, saveAiConfig, aiError } from './label-scan.js'
++
++const mem = () => { const m = new Map(); return { getItem: k => m.get(k) ?? null, setItem: (k, v) => m.set(k, v), removeItem: k => m.delete(k) } }
++
++describe('parseLabel', () => {
++  it('reads a per-can label (the zero-calorie Pepsi lime)', () => {
++    const f = parseLabel('```json\n{"name":"Pepsi chanh không calo","basis":"serving","serving_label":"lon 320 ml","serving_grams":320,"kcal":0,"protein":0,"carbs":0,"fat":0,"sugar":0,"sodium_mg":33.3,"readable":true}\n```')
++    expect(f).toMatchObject({ name: 'Pepsi chanh không calo', by: 'serving', unit: 'lon 320 ml', kcal: 0, p: 0, c: 0, f: 0, sodium: 33.3 })
++  })
++  it('reads a per-100 g label with a package size', () => {
++    const f = parseLabel('{"name":"Bánh quy","basis":"100","serving_label":"gói","serving_grams":"30","kcal":"480","protein":"6,5","carbs":62,"fat":23,"readable":true}')
++    expect(f).toMatchObject({ by: 'g', unit: 'gói', unitG: 30, kcal: 480, p: 6.5, c: 62, f: 23 })
++  })
++  it('turns kJ into kcal, or works kcal out from macros', () => {
++    expect(parseLabel('{"basis":"100","kj":1000,"protein":1,"carbs":2,"fat":3}').kcal).toBe(239)
++    expect(parseLabel('{"basis":"serving","protein":10,"carbs":20,"fat":5}').kcal).toBe(165)
++  })
++  it('says so when there is no label', () => {
++    expect(() => parseLabel('{"readable":false}')).toThrow(/Không thấy bảng/)
++    expect(() => parseLabel('xin lỗi')).toThrow()
++  })
++})
++
++describe('readLabel', () => {
++  it('sends the photo to Gemini with the key in a header and parses the answer', async () => {
++    const calls = []
++    const fetcher = async (url, opt) => { calls.push({ url, opt }); return { ok: true, status: 200, json: async () => ({ candidates: [{ content: { parts: [{ text: '{"basis":"serving","serving_label":"hộp","kcal":120,"protein":8,"carbs":12,"fat":4}' }] } }] }) } }
++    const f = await readLabel('AAAA', { config: { provider: 'gemini', key: 'AIza' + 'x'.repeat(35) }, fetcher })
++    expect(f).toMatchObject({ by: 'serving', unit: 'hộp', kcal: 120 })
++    expect(calls[0].url).toMatch(/generativelanguage\.googleapis\.com\/v1beta\/models\/gemini-3\.8-flash:generateContent$/)
++    expect(calls[0].opt.headers['x-goog-api-key']).toMatch(/^AIza/)
++    expect(calls[0].url).not.toMatch(/key=/)
++    expect(JSON.parse(calls[0].opt.body).contents[0].parts[1].inline_data.data).toBe('AAAA')
++  })
++  it('falls back to a listed Flash model when the default is gone', async () => {
++    const urls = []
++    const fetcher = async url => {
++      urls.push(url)
++      if (url.includes('gemini-3.8-flash')) return { ok: false, status: 404 }
++      if (url.includes('/models?')) return { ok: true, json: async () => ({ models: [{ name: 'models/gemini-4.1-flash', supportedGenerationMethods: ['generateContent'] }, { name: 'models/gemini-4.1-flash-lite', supportedGenerationMethods: ['generateContent'] }] }) }
++      return { ok: true, status: 200, json: async () => ({ candidates: [{ content: { parts: [{ text: '{"basis":"serving","kcal":50}' }] } }] }) }
++    }
++    await readLabel('A', { config: { provider: 'gemini', key: 'k' }, fetcher })
++    expect(urls.at(-1)).toMatch(/gemini-4\.1-flash:generateContent/)
++  })
++  it('calls Claude with the browser header', async () => {
++    let req
++    const fetcher = async (url, opt) => { req = { url, opt }; return { ok: true, json: async () => ({ content: [{ type: 'text', text: '{"basis":"serving","kcal":90,"protein":3}' }] }) } }
++    await readLabel('B', { config: { provider: 'anthropic', key: 'sk-ant-x' }, fetcher })
++    expect(req.url).toBe('https://api.anthropic.com/v1/messages')
++    expect(req.opt.headers['anthropic-dangerous-direct-browser-access']).toBe('true')
++    expect(JSON.parse(req.opt.body).model).toBe('claude-haiku-5-5')
++  })
++  it('explains a bad key or the free quota', async () => {
++    const fetcher = async () => ({ ok: false, status: 429 })
++    await expect(readLabel('A', { config: { provider: 'gemini', key: 'k' }, fetcher })).rejects.toThrow(/miễn phí/)
++    expect(aiError(400, 'gemini')).toMatch(/Khóa API/)
++  })
++})
++
++describe('the saved key', () => {
++  it('round-trips and can be removed', () => {
++    const st = mem()
++    expect(aiConfig(st)).toBe(null)
++    saveAiConfig({ provider: 'gemini', key: 'abc' }, st)
++    expect(aiConfig(st)).toEqual({ provider: 'gemini', key: 'abc' })
++    saveAiConfig(null, st)
++    expect(aiConfig(st)).toBe(null)
++  })
++})
+diff --git a/frontend/src/views/Nutrition.css b/frontend/src/views/Nutrition.css
+index 72861f47..5b875da8 100644
+--- a/frontend/src/views/Nutrition.css
++++ b/frontend/src/views/Nutrition.css
+@@ -40,3 +40,10 @@
+ .nutri-field { display: flex; flex-direction: column; gap: 4px; font-size: var(--fs-footnote, 13px); color: var(--label-2) }
+ .nutri-field input { width: 100% }
+ .nutri-sug { margin: 12px 0 6px; padding: 10px 12px; border-radius: 12px; background: rgba(127,127,127,.12); border-inline-start: 3px solid var(--acc) }
++.nutri-add-btns { display: grid; grid-template-columns: 1fr auto; gap: 8px }
++.nutri-add-btns .btn { white-space: nowrap }
++.nutri-wait { text-align: center; padding: 18px 0 26px }
++.nutri-spin { width: 34px; height: 34px; margin: 0 auto 14px; border-radius: 50%; border: 3px solid rgba(127,127,127,.25); border-top-color: var(--acc); animation: nutri-spin .8s linear infinite }
++@keyframes nutri-spin { to { transform: rotate(360deg) } }
++.nutri-steps { margin: 12px 0; padding-inline-start: 20px; display: flex; flex-direction: column; gap: 4px; color: var(--label-2) }
++.nutri-steps a { color: var(--acc) }
+diff --git a/frontend/src/views/Nutrition.jsx b/frontend/src/views/Nutrition.jsx
+index adb2280d..10874b82 100644
+--- a/frontend/src/views/Nutrition.jsx
++++ b/frontend/src/views/Nutrition.jsx
+@@ -14,6 +14,7 @@ import {
+   MEALS, ACTIVITY, AIMS, allFoods, foodById, dayLog, goalOf, nutriOf, macrosFor, entryFor, totals, qtyText,
+   kcalFromMacros, suggestGoal, searchFoods,
+ } from '../lib/nutrition.js'
++import { AI_PROVIDERS, aiConfig, saveAiConfig, readLabel, photoToJpeg } from '../lib/label-scan.js'
+ import './Nutrition.css'
+ 
+ const ui = () => useUI.getState()
+@@ -80,6 +81,7 @@ export default function Nutrition() {
+       <Button variant="ghost" icon="target" onClick={goalSheet}>{goal ? 'Sửa mục tiêu' : 'Đặt mục tiêu'}</Button>
+       <Button variant="ghost" icon="plus" onClick={() => customFoodSheet()}>Món của tôi</Button>
+     </div>
++    <div className="nutri-foot"><Button variant="ghost" icon="camera" onClick={() => aiSheet()}>AI đọc nhãn{aiConfig() ? ' · ' + AI_PROVIDERS[aiConfig().provider].label : ''}</Button></div>
+     <div className="small dim nutri-note">Số liệu món ăn là ước tính cho một suất thường gặp, mỗi quán một khác. Thực phẩm cơ bản theo Bảng thành phần thực phẩm Việt Nam và USDA.</div>
+   </div>
+ }
+@@ -148,7 +150,10 @@ function AddFood({ day, meal, close }) {
+       </div>)}
+       {!list.length && <div className="small dim nutri-empty">{tab === 'mine' && !q.trim() ? 'Chưa có món nào của bạn.' : 'Không thấy món này.'}</div>}
+     </div>
+-    <Button variant="primary" icon="plus" onClick={() => { close(); customFoodSheet(null, f => qtySheet(day, meal, f), q.trim()) }}>Tạo món mới</Button>
++    <div className="nutri-add-btns">
++      <Button variant="primary" icon="camera" onClick={() => { close(); scanLabel(day, meal) }}>Chụp bảng dinh dưỡng</Button>
++      <Button icon="plus" onClick={() => { close(); customFoodSheet(null, f => qtySheet(day, meal, f), q.trim()) }}>Nhập tay</Button>
++    </div>
+   </>
+ }
+ export const addFoodSheet = (day = todayISO(), meal = defaultMeal()) => ui().openSheet(close => <AddFood day={day} meal={meal} close={close} />)
+@@ -217,21 +222,25 @@ function entrySheet(day, e) {
+ 
+ /* ---------------- my own foods ---------------- */
+ 
+-function CustomFood({ existing, onDone, name0, close }) {
+-  const [name, setName] = useState(existing?.name || name0 || '')
+-  const [by, setBy] = useState(existing?.by || 'serving')
+-  const [unit, setUnit] = useState(existing?.unit || (existing ? '' : 'suất'))
+-  const [kcal, setKcal] = useState(existing?.kcal ?? null)
+-  const [p, setP] = useState(existing?.p ?? null)
+-  const [c, setC] = useState(existing?.c ?? null)
+-  const [f, setF] = useState(existing?.f ?? null)
++function CustomFood({ existing, onDone, name0, prefill, close }) {
++  const src = existing || prefill
++  const [name, setName] = useState(src?.name || name0 || '')
++  const [by, setBy] = useState(src?.by || 'serving')
++  const [unit, setUnit] = useState(src?.unit || (src ? '' : 'suất'))
++  const [unitG, setUnitG] = useState(src?.unitG ?? null)
++  const [kcal, setKcal] = useState(src?.kcal ?? null)
++  const [p, setP] = useState(src?.p ?? null)
++  const [c, setC] = useState(src?.c ?? null)
++  const [f, setF] = useState(src?.f ?? null)
+   const auto = kcalFromMacros(p, c, f)
+   const save = () => {
+     const nm = name.trim()
+     if (!nm) { toast('Đặt tên cho món'); return }
+-    const k = kcal > 0 ? Math.round(kcal) : auto
+-    if (!(k > 0)) { toast('Nhập kcal hoặc ít nhất một macro'); return }
+-    const food = { id: existing?.id || 'u-' + uid(), name: nm, by, unit: by === 'serving' ? (unit.trim() || 'suất') : null, kcal: k, p: +p || 0, c: +c || 0, f: +f || 0 }
++    // 0 typed in (a zero-calorie drink) is a value; an empty box is worked out from the macros.
++    const k = kcal != null && kcal >= 0 ? Math.round(kcal) : auto
++    if (kcal == null && !(k > 0)) { toast('Nhập kcal hoặc ít nhất một macro'); return }
++    const gUnit = by === 'g' && unitG > 0 ? { unit: unit.trim() || 'gói', unitG: +unitG } : {}
++    const food = { id: existing?.id || 'u-' + uid(), name: nm, by, unit: by === 'serving' ? (unit.trim() || 'suất') : null, ...gUnit, kcal: k, p: +p || 0, c: +c || 0, f: +f || 0 }
+     update(s => {
+       const nu = withNutri(s)
+       const list = [...(nu.foods || [])]
+@@ -245,12 +254,18 @@ function CustomFood({ existing, onDone, name0, close }) {
+   const num = (label, v, set, ph) => <label className="nutri-field"><span>{label}</span>
+     <NumberField className="field" value={v} onChange={set} nullable placeholder={ph} inputMode="decimal" /></label>
+   return <>
+-    <h3>{existing ? 'Sửa món' : 'Món mới'}</h3>
+-    <div className="muted small">Lưu lại để lần sau chọn nhanh trong mục "Của tôi". Xem số trên bao bì, hoặc theo giáo án của PT.</div>
++    <h3>{existing ? 'Sửa món' : prefill ? 'Đọc từ ảnh' : 'Món mới'}</h3>
++    <div className="muted small">{prefill ? 'AI đã đọc nhãn. Kiểm tra lại tên và các con số so với bao bì trước khi lưu.' : 'Lưu lại để lần sau chọn nhanh trong mục "Của tôi". Xem số trên bao bì, hoặc theo giáo án của PT.'}</div>
++    {prefill && (prefill.sugar != null || prefill.sodium != null) && <div className="small dim" style={{ marginTop: 4 }}>
++      {[prefill.sugar != null && 'Đường ' + n1(prefill.sugar) + ' g', prefill.sodium != null && 'Natri ' + n1(prefill.sodium) + ' mg'].filter(Boolean).join(' · ')} ({by === 'g' ? 'mỗi 100 g' : 'mỗi ' + (unit || 'phần')})</div>}
+     <div style={{ height: 12 }} />
+     <TextField value={name} onChange={e => setName(e.target.value)} placeholder="Tên món, ví dụ: Cơm gà nhà làm" />
+     <div style={{ marginTop: 12 }}><Segmented options={[{ value: 'serving', label: 'Theo suất / phần' }, { value: 'g', label: 'Theo 100 g' }]} value={by} onChange={setBy} /></div>
+     {by === 'serving' && <div style={{ marginTop: 12 }}><TextField value={unit} onChange={e => setUnit(e.target.value)} placeholder="Đơn vị: suất, hộp, thanh…" /></div>}
++    {by === 'g' && <div className="nutri-grid">
++      <label className="nutri-field"><span>Đơn vị quen dùng (tùy chọn)</span><TextField value={unit || ''} onChange={e => setUnit(e.target.value)} placeholder="gói, hộp, thanh…" /></label>
++      {num('1 đơn vị nặng (g)', unitG, setUnitG, '')}
++    </div>}
+     <div className="nutri-grid">
+       {num('kcal', kcal, setKcal, auto > 0 ? String(auto) : 'tự tính')}
+       {num('Đạm (g)', p, setP, '0')}
+@@ -266,7 +281,75 @@ function CustomFood({ existing, onDone, name0, close }) {
+     }}>Xoá món</Button></>}
+   </>
+ }
+-export const customFoodSheet = (existing, onDone, name0) => ui().openSheet(close => <CustomFood existing={existing} onDone={onDone} name0={name0} close={close} />)
++export const customFoodSheet = (existing, onDone, name0, prefill) => ui().openSheet(close => <CustomFood existing={existing} onDone={onDone} name0={name0} prefill={prefill} close={close} />)
++
++/* ---------------- reading a label from a photo ---------------- */
++
++function pickPhoto() {
++  return new Promise(resolve => {
++    const input = document.createElement('input')
++    input.type = 'file'
++    input.accept = 'image/*'
++    input.style.display = 'none'
++    input.onchange = () => { resolve(input.files?.[0] || null); input.remove() }
++    document.body.appendChild(input)
++    input.click()
++  })
++}
++
++/** Photo → AI → the "Món của tôi" form filled in, then the amount for `meal`. */
++export async function scanLabel(day = todayISO(), meal = defaultMeal()) {
++  if (!aiConfig()) { aiSheet(() => scanLabel(day, meal)); return }
++  const file = await pickPhoto()
++  if (!file) return
++  const closeWait = ui().openSheet(() => <div className="nutri-wait"><div className="nutri-spin" aria-hidden="true" /><h3>Đang đọc bảng dinh dưỡng…</h3><div className="muted small">Thường mất vài giây.</div></div>).close
++  try {
++    const b64 = await photoToJpeg(file)
++    const food = await readLabel(b64)
++    closeWait()
++    customFoodSheet(null, f => qtySheet(day, meal, f), '', food)
++  } catch (e) {
++    closeWait()
++    toast(e?.message || 'Không đọc được ảnh. Thử lại.')
++  }
++}
++
++function AiSetup({ close, then }) {
++  const cur = aiConfig()
++  const [provider, setProvider] = useState(cur?.provider || 'gemini')
++  const [key, setKey] = useState(cur?.provider === provider ? cur.key : '')
++  const P = AI_PROVIDERS[provider]
++  const save = () => {
++    const k = key.trim()
++    if (!P.keyPattern.test(k)) { toast('Khóa này không giống khóa của ' + P.label + '. Kiểm tra lại.'); return }
++    saveAiConfig({ provider, key: k })
++    close(); toast('Đã lưu khóa AI')
++    then?.()
++  }
++  return <>
++    <h3>AI đọc nhãn</h3>
++    <div className="muted small">Ảnh nhãn được gửi thẳng từ điện thoại tới AI bạn chọn, bằng khóa API của chính bạn. Khóa chỉ lưu trên điện thoại này, không nằm trong file sao lưu.</div>
++    <div style={{ marginTop: 12 }}><Segmented options={[{ value: 'gemini', label: 'Gemini (miễn phí)' }, { value: 'anthropic', label: 'Claude' }]} value={provider}
++      onChange={v => { setProvider(v); setKey(cur?.provider === v ? cur.key : '') }} /></div>
++    <ol className="nutri-steps small">
++      {provider === 'gemini' ? <>
++        <li>Mở <a href={P.keyUrl} target="_blank" rel="noreferrer">aistudio.google.com/apikey</a>, đăng nhập Google.</li>
++        <li>Bấm <b>Create API key</b>, rồi sao chép khóa (bắt đầu bằng AIza…).</li>
++        <li>Dán vào ô dưới và bấm Lưu.</li>
++      </> : <>
++        <li>Mở <a href={P.keyUrl} target="_blank" rel="noreferrer">platform.claude.com/settings/keys</a> (cần nạp tiền vào tài khoản API).</li>
++        <li>Tạo khóa mới, sao chép (bắt đầu bằng sk-ant-…).</li>
++        <li>Dán vào ô dưới và bấm Lưu.</li>
++      </>}
++    </ol>
++    <TextField type="password" autoComplete="off" autoCapitalize="off" spellCheck={false} value={key} onChange={e => setKey(e.target.value)} placeholder={P.placeholder} />
++    {provider === 'gemini' && <div className="small dim" style={{ marginTop: 6 }}>Lưu ý: ở gói miễn phí, Google có thể dùng dữ liệu gửi lên để cải thiện sản phẩm. Ảnh nhãn bao bì thì thường không sao.</div>}
++    <div style={{ height: 14 }} />
++    <Button variant="primary" onClick={save}>Lưu{then ? ' và chụp' : ''}</Button>
++    {cur && <><div style={{ height: 8 }} /><Button variant="danger" onClick={() => { saveAiConfig(null); close(); toast('Đã xoá khóa AI') }}>Xoá khóa</Button></>}
++  </>
++}
++export const aiSheet = then => ui().openSheet(close => <AiSetup close={close} then={then} />)
+ 
+ /* ---------------- the goal ---------------- */
+ 
 -- 
 2.43.0
 
