@@ -1,7 +1,7 @@
 From 92eb51501b89951eee0f26803ac469648077144d Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 13:47:58 +0700
-Subject: [PATCH 01/37] =?UTF-8?q?B=E1=BA=A3n=20c=C3=A1=20nh=C3=A2n=20ch?=
+Subject: [PATCH 01/38] =?UTF-8?q?B=E1=BA=A3n=20c=C3=A1=20nh=C3=A2n=20ch?=
  =?UTF-8?q?=E1=BA=A1y=20trong=20tr=C3=ACnh=20duy=E1=BB=87t:=20theme=20theo?=
  =?UTF-8?q?=20h=E1=BB=87=20th=E1=BB=91ng,=20m=C3=A0u=20nh=E1=BA=A5n=20?=
  =?UTF-8?q?=C4=91=E1=BB=8F=20neon,=20ti=E1=BA=BFng=20Vi=E1=BB=87t?=
@@ -431,7 +431,7 @@ index f939a8d4..baee96da 100644
 From 07671d6313a76dcadfa9c8fd9e94b13ac4068c43 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 14:42:40 +0700
-Subject: [PATCH 02/37] =?UTF-8?q?B=C3=A1nh=20xe=20m=C3=A0u,=20ki=E1=BB=83u?=
+Subject: [PATCH 02/38] =?UTF-8?q?B=C3=A1nh=20xe=20m=C3=A0u,=20ki=E1=BB=83u?=
  =?UTF-8?q?=20Neon,=20theme=20N=C4=83m=20m=E1=BB=9Bi,=20T=E1=BA=BFt=20v?=
  =?UTF-8?q?=C3=A0=20b=E1=BB=91n=20m=C3=B9a?=
 MIME-Version: 1.0
@@ -1691,7 +1691,7 @@ index baee96da..8dd5b26c 100644
 From 03e934711079e67d41144964c67405b93e353614 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 15:35:25 +0700
-Subject: [PATCH 03/37] =?UTF-8?q?wrupni.ls:=20t=C3=AAn=20v=C3=A0=20logo=20?=
+Subject: [PATCH 03/38] =?UTF-8?q?wrupni.ls:=20t=C3=AAn=20v=C3=A0=20logo=20?=
  =?UTF-8?q?m=E1=BB=9Bi,=20intro=20m=E1=BB=9F=20app=20v=C3=A0=20c=E1=BA=A3n?=
  =?UTF-8?q?h=20n=E1=BB=81n=20theo=20ng=C3=A0y=20l=E1=BB=85,=20m=C3=B9a?=
 MIME-Version: 1.0
@@ -6885,7 +6885,7 @@ index 8dd5b26c..bd94a417 100644
 From 645dcb05faa5eceb7189dbd4c8a3a744b5ef9fea Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 15:48:38 +0700
-Subject: [PATCH 04/37] =?UTF-8?q?V=E1=BA=BD=20l=E1=BA=A1i=208=20c=E1=BA=A3?=
+Subject: [PATCH 04/38] =?UTF-8?q?V=E1=BA=BD=20l=E1=BA=A1i=208=20c=E1=BA=A3?=
  =?UTF-8?q?nh=20theo=20=C3=BD=20t=C6=B0=E1=BB=9Fng=20ri=C3=AAng:=20v=C6=B0?=
  =?UTF-8?q?=E1=BB=9Dn=20th=C6=B0=E1=BB=A3ng,=20bi=E1=BB=83n=20Vi=E1=BB=87t?=
  =?UTF-8?q?,=20H=E1=BB=93=20T=C3=A2y,=20Sa=20Pa,=20dinh=20th=E1=BB=B1=20ma?=
@@ -7856,7 +7856,7 @@ index 547fa02c..31995f24 100644
 From 0e081f65c71e06b062b9bb311357c2f9b180c10f Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 15:51:19 +0700
-Subject: [PATCH 05/37] =?UTF-8?q?B=E1=BB=8F=20d=C3=B2ng=20ch=E1=BB=AF=20nh?=
+Subject: [PATCH 05/38] =?UTF-8?q?B=E1=BB=8F=20d=C3=B2ng=20ch=E1=BB=AF=20nh?=
  =?UTF-8?q?=E1=BB=8F=20d=C6=B0=E1=BB=9Bi=20logo=20trong=20intro?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -7894,7 +7894,7 @@ index 88c9c45c..18832c3b 100644
 From bdc482b908729d0a387390ee13da661ace4b4a2c Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 15:54:23 +0700
-Subject: [PATCH 06/37] =?UTF-8?q?Theme=2020/10=20Ng=C3=A0y=20Ph=E1=BB=A5?=
+Subject: [PATCH 06/38] =?UTF-8?q?Theme=2020/10=20Ng=C3=A0y=20Ph=E1=BB=A5?=
  =?UTF-8?q?=20n=E1=BB=AF=20Vi=E1=BB=87t=20Nam=20v=C3=A0=2020/11=20Ng=C3=A0?=
  =?UTF-8?q?y=20Nh=C3=A0=20gi=C3=A1o=20Vi=E1=BB=87t=20Nam?=
 MIME-Version: 1.0
@@ -8273,7 +8273,7 @@ index 00000000..87124076
 From 0e10045f28cba51426b6c7d8f9283b80eacd5a8e Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 15:59:34 +0700
-Subject: [PATCH 07/37] =?UTF-8?q?M=C3=B9a=20xu=C3=A2n=20d=C3=B9ng=20?=
+Subject: [PATCH 07/38] =?UTF-8?q?M=C3=B9a=20xu=C3=A2n=20d=C3=B9ng=20?=
  =?UTF-8?q?=E1=BA=A3nh=20Nano=20Banana=20v=E1=BB=9Bi=20l=E1=BB=9Bp=20neon:?=
  =?UTF-8?q?=20gi=C3=A0n=20t=E1=BA=A1,=20b=C3=A1nh=20t=E1=BA=A1,=20bi?=
  =?UTF-8?q?=E1=BB=83n=20hoa=20=C4=91=C3=A0o,=20di=E1=BB=81u,=20d=C3=A2y=20?=
@@ -11415,7 +11415,7 @@ index 3e042427..cd0ca707 100644
 From 5fe4e616197abbf19ccee5a40381886bf68adc2b Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:00:42 +0700
-Subject: [PATCH 08/37] =?UTF-8?q?Revert=20"M=C3=B9a=20xu=C3=A2n=20d=C3=B9n?=
+Subject: [PATCH 08/38] =?UTF-8?q?Revert=20"M=C3=B9a=20xu=C3=A2n=20d=C3=B9n?=
  =?UTF-8?q?g=20=E1=BA=A3nh=20Nano=20Banana=20v=E1=BB=9Bi=20l=E1=BB=9Bp=20n?=
  =?UTF-8?q?eon:=20gi=C3=A0n=20t=E1=BA=A1,=20b=C3=A1nh=20t=E1=BA=A1,=20bi?=
  =?UTF-8?q?=E1=BB=83n=20hoa=20=C4=91=C3=A0o,=20di=E1=BB=81u,=20d=C3=A2y=20?=
@@ -14559,7 +14559,7 @@ index cd0ca707..3e042427 100644
 From 9dca5dc3643fbff89be0869aa01d0385ce50b5fa Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:03:45 +0700
-Subject: [PATCH 09/37] =?UTF-8?q?Ph=C3=A1o=20hoa=20b=E1=BA=AFn=20t?=
+Subject: [PATCH 09/38] =?UTF-8?q?Ph=C3=A1o=20hoa=20b=E1=BA=AFn=20t?=
  =?UTF-8?q?=E1=BB=AB=20d=C6=B0=E1=BB=9Bi=20l=C3=AAn=20r=E1=BB=93i=20m?=
  =?UTF-8?q?=E1=BB=9Bi=20n=E1=BB=95,=20c=C3=B3=20ch=E1=BB=9Bp=20s=C3=A1ng?=
 MIME-Version: 1.0
@@ -14647,7 +14647,7 @@ index 3e042427..974eea86 100644
 From 2fb4dc0e555c2840cd6660511b77100a80849fe4 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:27:32 +0700
-Subject: [PATCH 10/37] =?UTF-8?q?C=E1=BA=A3nh=20s=E1=BB=91ng=20=C4=91?=
+Subject: [PATCH 10/38] =?UTF-8?q?C=E1=BA=A3nh=20s=E1=BB=91ng=20=C4=91?=
  =?UTF-8?q?=E1=BB=99ng:=20nh=C3=A2n=20v=E1=BA=ADt,=20th=C3=BA,=20gi=C3=B3,?=
  =?UTF-8?q?=20c=E1=BB=B1c=20quang,=20=C4=91=C3=B2=20s=C3=B4ng=20H=C6=B0?=
  =?UTF-8?q?=C6=A1ng,=20thu=20Hu=E1=BA=BF/H=C3=A0=20N=E1=BB=99i=20lu=C3=A2n?=
@@ -16175,7 +16175,7 @@ index 974eea86..43de8075 100644
 From 7e1b897a8c54c831f5a7d2ac04f719ee1dbfb194 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:40:20 +0700
-Subject: [PATCH 11/37] =?UTF-8?q?C=E1=BA=ADp=20nh=E1=BA=ADt=20ki=E1=BB=83m?=
+Subject: [PATCH 11/38] =?UTF-8?q?C=E1=BA=ADp=20nh=E1=BA=ADt=20ki=E1=BB=83m?=
  =?UTF-8?q?=20tra=20theo=20t=C3=AAn=20wrupni.ls?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -16237,7 +16237,7 @@ index af0385dd..1f0cb6f3 100644
 From e43c620445b336584841bfffb8180f4e63ac209a Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:41:55 +0700
-Subject: [PATCH 12/37] =?UTF-8?q?Halloween:=20ph=C3=B9=20th=E1=BB=A7y=20ba?=
+Subject: [PATCH 12/38] =?UTF-8?q?Halloween:=20ph=C3=B9=20th=E1=BB=A7y=20ba?=
  =?UTF-8?q?y=20=C4=91=C3=BAng=20chi=E1=BB=81u,=20v=E1=BB=87t=20kh=C3=B3i?=
  =?UTF-8?q?=20sau=20ch=E1=BB=95i,=20kh=C3=B3i=20m=E1=BB=8Fng=20tr=C3=B4i?=
  =?UTF-8?q?=20v=C3=A0=20cu=E1=BB=99n=20l=C3=AAn?=
@@ -16314,7 +16314,7 @@ index 43de8075..208b84ca 100644
 From 56d30504d4f4c73eae480eb2a230322fcb4146ed Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:42:29 +0700
-Subject: [PATCH 13/37] =?UTF-8?q?Ruy=20b=C4=83ng=20m=C3=B9a=20thu=20ch?=
+Subject: [PATCH 13/38] =?UTF-8?q?Ruy=20b=C4=83ng=20m=C3=B9a=20thu=20ch?=
  =?UTF-8?q?=E1=BB=89=20ghi=20M=C3=99A=20THU?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -16351,7 +16351,7 @@ index 6484295b..d8bad691 100644
 From 6eb1a9fd19248d855e355eef9dec0c7e332ff231 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:45:42 +0700
-Subject: [PATCH 14/37] =?UTF-8?q?Halloween:=20kh=C3=B3i=20xanh=20l=C3=A1,?=
+Subject: [PATCH 14/38] =?UTF-8?q?Halloween:=20kh=C3=B3i=20xanh=20l=C3=A1,?=
  =?UTF-8?q?=20d=C3=A0y,=20bay=20s=C3=A1t=20m=E1=BA=B7t=20=C4=91=E1=BA=A5t?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -16431,7 +16431,7 @@ index d0fd4bea..8b505ee7 100644
 From f8fcf9f48e5d8e690fd03dc1cf462fcf70a931cb Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:56:22 +0700
-Subject: [PATCH 15/37] =?UTF-8?q?20/11:=20l=E1=BB=9Bp=20h=E1=BB=8Dc=20nh?=
+Subject: [PATCH 15/38] =?UTF-8?q?20/11:=20l=E1=BB=9Bp=20h=E1=BB=8Dc=20nh?=
  =?UTF-8?q?=C3=ACn=20t=E1=BB=AB=20cu=E1=BB=91i=20l=E1=BB=9Bp,=20c=C3=B4=20?=
  =?UTF-8?q?gi=C3=A1o=20tr=C3=AAn=20b=E1=BB=A5c=20ch=E1=BB=89=20b=E1=BA=A3n?=
  =?UTF-8?q?g,=20h=E1=BB=8Dc=20sinh=20qu=C3=A0ng=20kh=C4=83n=20=C4=91?=
@@ -16623,7 +16623,7 @@ index 208b84ca..111da838 100644
 From 2485abf7c719398c37cf856103bd5a44545984e0 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 17:21:45 +0700
-Subject: [PATCH 16/37] =?UTF-8?q?Ng=C3=A0y=20l=E1=BB=85=20ch=E1=BB=89=20hi?=
+Subject: [PATCH 16/38] =?UTF-8?q?Ng=C3=A0y=20l=E1=BB=85=20ch=E1=BB=89=20hi?=
  =?UTF-8?q?=E1=BB=87n=20t=E1=BB=AB=201=20ng=C3=A0y=20tr=C6=B0=E1=BB=9Bc=20?=
  =?UTF-8?q?=C4=91=E1=BA=BFn=201=20ng=C3=A0y=20sau?=
 MIME-Version: 1.0
@@ -16755,7 +16755,7 @@ index 68e4c1fc..a50a2cae 100644
 From 76611528797b85ae0ef71eff6806eacc7e587cad Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 17:25:31 +0700
-Subject: [PATCH 17/37] =?UTF-8?q?T=E1=BB=B1=20t=E1=BA=A3i=20l=E1=BA=A1i=20?=
+Subject: [PATCH 17/38] =?UTF-8?q?T=E1=BB=B1=20t=E1=BA=A3i=20l=E1=BA=A1i=20?=
  =?UTF-8?q?m=E1=BB=99t=20l=E1=BA=A7n=20khi=20c=C3=B3=20b=E1=BA=A3n=20m?=
  =?UTF-8?q?=E1=BB=9Bi=20l=C3=BAc=20v=E1=BB=ABa=20m=E1=BB=9F=20app?=
 MIME-Version: 1.0
@@ -16800,7 +16800,7 @@ index 1f045141..75a41e50 100644
 From aadfbb251dba8580f1f866201db6261542ea3da0 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 17:26:19 +0700
-Subject: [PATCH 18/37] =?UTF-8?q?Ng=C3=A0y=20l=E1=BB=85=20hi=E1=BB=87n=20t?=
+Subject: [PATCH 18/38] =?UTF-8?q?Ng=C3=A0y=20l=E1=BB=85=20hi=E1=BB=87n=20t?=
  =?UTF-8?q?=E1=BB=AB=203=20ng=C3=A0y=20tr=C6=B0=E1=BB=9Bc=20=C4=91?=
  =?UTF-8?q?=E1=BA=BFn=203=20ng=C3=A0y=20sau?=
 MIME-Version: 1.0
@@ -16924,7 +16924,7 @@ index a50a2cae..33aa673d 100644
 From 9d95e66d78fc54e7d7f8519877a95e64c4ac4f5a Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 18:28:41 +0700
-Subject: [PATCH 19/37] =?UTF-8?q?Dinh=20d=C6=B0=E1=BB=A1ng:=20kcal=20v?=
+Subject: [PATCH 19/38] =?UTF-8?q?Dinh=20d=C6=B0=E1=BB=A1ng:=20kcal=20v?=
  =?UTF-8?q?=C3=A0=20macro=20theo=20b=E1=BB=AFa,=20m=C3=B3n=20Vi=E1=BB=87t,?=
  =?UTF-8?q?=20m=C3=B3n=20c=E1=BB=A7a=20t=C3=B4i,=20m=E1=BB=A5c=20ti=C3=AAu?=
 MIME-Version: 1.0
@@ -17705,7 +17705,7 @@ index 00000000..adb2280d
 From 159ffc19de269bb2e51ffdd7c72b0aafbebe6fde Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 18:40:07 +0700
-Subject: [PATCH 20/37] =?UTF-8?q?T=C4=83ng=20ti=E1=BA=BFn=20k=C3=A9p=20?=
+Subject: [PATCH 20/38] =?UTF-8?q?T=C4=83ng=20ti=E1=BA=BFn=20k=C3=A9p=20?=
  =?UTF-8?q?=C4=91=E1=BB=81u=20=C4=91=E1=BA=B7n:=20gi=E1=BB=AF=20m=E1=BB=97?=
  =?UTF-8?q?i=20m=E1=BB=A9c=20N=20bu=E1=BB=95i?=
 MIME-Version: 1.0
@@ -18239,7 +18239,7 @@ index bd94a417..487d0cb3 100644
 From 440df77de547010a451be6599fecf0421c64e23d Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 19:34:48 +0700
-Subject: [PATCH 21/37] =?UTF-8?q?Dinh=20d=C6=B0=E1=BB=A1ng:=20ch=E1=BB=A5p?=
+Subject: [PATCH 21/38] =?UTF-8?q?Dinh=20d=C6=B0=E1=BB=A1ng:=20ch=E1=BB=A5p?=
  =?UTF-8?q?=20b=E1=BA=A3ng=20dinh=20d=C6=B0=E1=BB=A1ng,=20AI=20=C4=91?=
  =?UTF-8?q?=E1=BB=8Dc=20nh=C3=A3n=20(Gemini=20ho=E1=BA=B7c=20Claude,=20kh?=
  =?UTF-8?q?=C3=B3a=20c=E1=BB=A7a=20ng=C6=B0=E1=BB=9Di=20d=C3=B9ng)?=
@@ -18697,7 +18697,7 @@ index adb2280d..10874b82 100644
 From a133523ff43236d41aaf3344bad001add8605981 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 19:50:53 +0700
-Subject: [PATCH 22/37] =?UTF-8?q?N=C3=BAt=20ch=E1=BB=A5p=20nh=C3=A3n=20tr?=
+Subject: [PATCH 22/38] =?UTF-8?q?N=C3=BAt=20ch=E1=BB=A5p=20nh=C3=A3n=20tr?=
  =?UTF-8?q?=C3=AAn=20trang=20Dinh=20d=C6=B0=E1=BB=A1ng;=20m=E1=BB=9F=20?=
  =?UTF-8?q?=E1=BA=A3nh=20ch=E1=BA=AFc=20ch=E1=BA=AFn=20h=C6=A1n=20tr=C3=AA?=
  =?UTF-8?q?n=20iPhone?=
@@ -18752,7 +18752,7 @@ index 10874b82..e7abf739 100644
 From 99e106a97cc6b8bd3549a9955df2ac89e66b31e5 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 19:55:46 +0700
-Subject: [PATCH 23/37] =?UTF-8?q?AI=20=C4=91=E1=BB=8Dc=20nh=C3=A3n:=20hi?=
+Subject: [PATCH 23/38] =?UTF-8?q?AI=20=C4=91=E1=BB=8Dc=20nh=C3=A3n:=20hi?=
  =?UTF-8?q?=E1=BB=87n=20l=C3=BD=20do=20l=E1=BB=97i=20th=E1=BA=ADt,=20n?=
  =?UTF-8?q?=C3=BAt=20ki=E1=BB=83m=20tra=20kh=C3=B3a?=
 MIME-Version: 1.0
@@ -18896,7 +18896,7 @@ index e7abf739..499957ff 100644
 From cf81c4eb880e5ef79c5041e624cc23b2268e61e8 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 20:08:54 +0700
-Subject: [PATCH 24/37] =?UTF-8?q?Dinh=20d=C6=B0=E1=BB=A1ng:=20qu=C3=A9t=20?=
+Subject: [PATCH 24/38] =?UTF-8?q?Dinh=20d=C6=B0=E1=BB=A1ng:=20qu=C3=A9t=20?=
  =?UTF-8?q?m=C3=A3=20v=E1=BA=A1ch=20(m=C3=B3n=20c=E1=BB=A7a=20t=C3=B4i,=20?=
  =?UTF-8?q?r=E1=BB=93i=20Open=20Food=20Facts)?=
 MIME-Version: 1.0
@@ -19159,7 +19159,7 @@ index 499957ff..49a71513 100644
 From bfe1f7d5a8cede1b891730548e9f5897f23ba68a Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 20:11:18 +0700
-Subject: [PATCH 25/37] =?UTF-8?q?Bi=E1=BB=83u=20t=C6=B0=E1=BB=A3ng=20m?=
+Subject: [PATCH 25/38] =?UTF-8?q?Bi=E1=BB=83u=20t=C6=B0=E1=BB=A3ng=20m?=
  =?UTF-8?q?=C3=A3=20v=E1=BA=A1ch=20cho=20n=C3=BAt=20qu=C3=A9t?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -19212,7 +19212,7 @@ index 49a71513..cf7cf624 100644
 From c0cf4c6d2e46c5706a64ba06972e5cfde0bd4580 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 20:21:09 +0700
-Subject: [PATCH 26/37] =?UTF-8?q?Nh=E1=BA=ADp=20s=E1=BB=91=20m=C3=A3=20v?=
+Subject: [PATCH 26/38] =?UTF-8?q?Nh=E1=BA=ADp=20s=E1=BB=91=20m=C3=A3=20v?=
  =?UTF-8?q?=E1=BA=A1ch=20b=E1=BA=B1ng=20tay,=20ki=E1=BB=83m=20tra=20ch?=
  =?UTF-8?q?=E1=BB=AF=20s=E1=BB=91=20cu=E1=BB=91i?=
 MIME-Version: 1.0
@@ -19341,7 +19341,7 @@ index cf7cf624..041a743c 100644
 From 5df694c2e27e4e8b8a462122f6a45c6f504f04f4 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 20:58:11 +0700
-Subject: [PATCH 27/37] =?UTF-8?q?InBody;=20=C4=91=E1=BB=8Dc=20nh=C3=A3n=20?=
+Subject: [PATCH 27/38] =?UTF-8?q?InBody;=20=C4=91=E1=BB=8Dc=20nh=C3=A3n=20?=
  =?UTF-8?q?d=C3=B9ng=20chung=20askVision;=20d=E1=BB=8Bch=20m=C3=B4=20t?=
  =?UTF-8?q?=E1=BA=A3=20b=C3=A0i=20t=E1=BA=ADp=20(ti=E1=BA=BFng=20Vi?=
  =?UTF-8?q?=E1=BB=87t,=20=C4=91=E1=BB=A3t=201)?=
@@ -21254,7 +21254,7 @@ index 86c12d82..18523e5b 100644
 From d8348486acab5939349026ce2a8124527f66e8d3 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 21:11:58 +0700
-Subject: [PATCH 28/37] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
+Subject: [PATCH 28/38] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
  =?UTF-8?q?=C3=A0i=20t=E1=BA=ADp:=20t=E1=BA=A1=20=C4=91=C3=B2n,=20t?=
  =?UTF-8?q?=E1=BA=A1=20=C4=91=C6=A1n,=20c=C3=A1p,=20m=C3=A1y,=20smith,=20t?=
  =?UTF-8?q?=E1=BA=A1=20=E1=BA=A5m=20(=C4=91=E1=BB=A3t=201)?=
@@ -29008,7 +29008,7 @@ index 04fb728d..7a513b23 100644
 From fe635229f2adbfea487e47f2b78d93448158cb70 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 21:16:23 +0700
-Subject: [PATCH 29/37] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
+Subject: [PATCH 29/38] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
  =?UTF-8?q?=C3=A0i=20t=E1=BA=ADp=20(=C4=91=E1=BB=A3t=202)?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -31271,7 +31271,7 @@ index 7a513b23..39d94974 100644
 From b44c068b07d0ee64ba4fb85732982556e8007a68 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 21:21:17 +0700
-Subject: [PATCH 30/37] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
+Subject: [PATCH 30/38] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
  =?UTF-8?q?=C3=A0i=20t=E1=BA=ADp=20(=C4=91=E1=BB=A3t=203)?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -34309,7 +34309,7 @@ index 39d94974..09a9e0cb 100644
 From 5d40df264bff2dcfd198f7ce3bdacbeba8e988b8 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 21:25:21 +0700
-Subject: [PATCH 31/37] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
+Subject: [PATCH 31/38] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
  =?UTF-8?q?=C3=A0i=20t=E1=BA=ADp=20(=C4=91=E1=BB=A3t=204)?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -36686,7 +36686,7 @@ index 09a9e0cb..67e628d2 100644
 From 062172e2255fd8fd04a5f1c6f7aa6893012b3a1f Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 21:28:35 +0700
-Subject: [PATCH 32/37] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
+Subject: [PATCH 32/38] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
  =?UTF-8?q?=C3=A0i=20t=E1=BA=ADp=20(=C4=91=E1=BB=A3t=205)?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -38560,7 +38560,7 @@ index 67e628d2..5c129249 100644
 From c221e0d49e007b7b238a391f064bb4ad49dddd48 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 21:31:54 +0700
-Subject: [PATCH 33/37] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
+Subject: [PATCH 33/38] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
  =?UTF-8?q?=C3=A0i=20t=E1=BA=ADp=20(=C4=91=E1=BB=A3t=206)?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -40458,7 +40458,7 @@ index 5c129249..381730fd 100644
 From 21f56070c550c78e631be4bc3689e5a71e09035d Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 21:34:09 +0700
-Subject: [PATCH 34/37] =?UTF-8?q?D=E1=BB=8Bch=20xong=20to=C3=A0n=20b?=
+Subject: [PATCH 34/38] =?UTF-8?q?D=E1=BB=8Bch=20xong=20to=C3=A0n=20b?=
  =?UTF-8?q?=E1=BB=99=20m=C3=B4=20t=E1=BA=A3=20b=C3=A0i=20t=E1=BA=ADp=20san?=
  =?UTF-8?q?g=20ti=E1=BA=BFng=20Vi=E1=BB=87t?=
 MIME-Version: 1.0
@@ -41524,7 +41524,7 @@ index 381730fd..e40d857a 100644
 From 990413b6e5a4acdcd49e13cecc48709b8eb7ed01 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 22:04:50 +0700
-Subject: [PATCH 35/37] =?UTF-8?q?Giao=20di=E1=BB=87n=20m=E1=BB=9Bi:=20th?=
+Subject: [PATCH 35/38] =?UTF-8?q?Giao=20di=E1=BB=87n=20m=E1=BB=9Bi:=20th?=
  =?UTF-8?q?=E1=BA=BB=20k=C3=ADnh=20m=E1=BB=9D,=20ch=E1=BB=AF=20th=E1=BB=83?=
  =?UTF-8?q?=20thao,=20th=E1=BA=BB=20bu=E1=BB=95i=20t=E1=BA=ADp=20h=C3=B4m?=
  =?UTF-8?q?=20nay=20n=E1=BB=95i=20b=E1=BA=ADt?=
@@ -44532,7 +44532,7 @@ index 00000000..dc912841
 From 0609eceec56dd0bfd7225ebc0fb5ec2e03dced34 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sun, 20 Dec 2026 07:03:54 +0700
-Subject: [PATCH 36/37] =?UTF-8?q?S=E1=BB=ADa=20n=C3=BAt=20B=E1=BA=AFt=20?=
+Subject: [PATCH 36/38] =?UTF-8?q?S=E1=BB=ADa=20n=C3=BAt=20B=E1=BA=AFt=20?=
  =?UTF-8?q?=C4=91=E1=BA=A7u=20b=E1=BB=8B=20l=E1=BB=9Bp=20tuy=E1=BA=BFt=20c?=
  =?UTF-8?q?he,=20n=C3=BAt=20T=C3=B9y=20ch=E1=BB=89nh=20d=E1=BB=85=20=C4=91?=
  =?UTF-8?q?=E1=BB=8Dc=20h=C6=A1n?=
@@ -44589,7 +44589,7 @@ index dc912841..76bb195b 100644
 From 535c360925fc359b0c25329f2c2abe1466887d6f Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sun, 20 Dec 2026 23:05:53 +0700
-Subject: [PATCH 37/37] =?UTF-8?q?Nh=E1=BA=ADp=20t=E1=BB=87p=20k=E1=BA=BF?=
+Subject: [PATCH 37/38] =?UTF-8?q?Nh=E1=BA=ADp=20t=E1=BB=87p=20k=E1=BA=BF?=
  =?UTF-8?q?=20ho=E1=BA=A1ch:=20d=C3=B9ng=20lu=C3=B4n=20chu=20k=E1=BB=B3=20?=
  =?UTF-8?q?lu=C3=A2n=20phi=C3=AAn=20trong=20t=E1=BB=87p?=
 MIME-Version: 1.0
@@ -44765,6 +44765,981 @@ index f3c4f818..ca235359 100644
      <Button variant="primary" onClick={apply}>{t('Add to my plan')}</Button>
      <div style={{ height: 8 }} />
      <Button variant="ghost" className="dim" onClick={close}>{t('Cancel')}</Button>
+-- 
+2.43.0
+
+
+From 4d0330f754d02c3b5faca911876ae19f80fafc40 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Mon, 21 Dec 2026 00:57:08 +0700
+Subject: [PATCH 38/38] =?UTF-8?q?Dinh=20d=C6=B0=E1=BB=A1ng:=20m=E1=BB=A5c?=
+ =?UTF-8?q?=20ti=C3=AAu=20theo=20gi=C3=A1o=20=C3=A1n=20Foundation,=20theo?=
+ =?UTF-8?q?=20d=C3=B5i=20c=C3=A2n=20n=E1=BA=B7ng=20tu=E1=BA=A7n,=20th?=
+ =?UTF-8?q?=E1=BB=B1c=20=C4=91=C6=A1n=20t=E1=BB=B1=20l=E1=BA=ADp?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+---
+ frontend/src/lib/nutrition-plan.js      | 366 ++++++++++++++++++++++++
+ frontend/src/lib/nutrition-plan.test.js | 114 ++++++++
+ frontend/src/lib/nutrition.js           |  36 +++
+ frontend/src/views/Nutrition.css        |  41 +++
+ frontend/src/views/Nutrition.jsx        | 305 +++++++++++++++++---
+ 5 files changed, 823 insertions(+), 39 deletions(-)
+ create mode 100644 frontend/src/lib/nutrition-plan.js
+ create mode 100644 frontend/src/lib/nutrition-plan.test.js
+
+diff --git a/frontend/src/lib/nutrition-plan.js b/frontend/src/lib/nutrition-plan.js
+new file mode 100644
+index 00000000..48f73c20
+--- /dev/null
++++ b/frontend/src/lib/nutrition-plan.js
+@@ -0,0 +1,366 @@
++// The daily goal and the menu, the way the Foundation plan works it out (wrupni.ls, personal build).
++//   Bước 1: TDEE = Mifflin-St Jeor times an activity level read from average daily steps, one level
++//           per 4,000 steps (the multipliers tdeecalculator.net uses, the site the plan points to).
++//   Bước 2: the aim, as a fixed change in kcal: cut fast -500, cut slow -100..-200, lean bulk +50,
++//           hard bulk +250..+750. The plan pairs each with a weekly rate; it reads as kcal / 1000.
++//   Bước 3: macros per kg of body weight (protein and fat), carbs the rest; meals and vegetables.
++//   Bước 4: the week's mean weight against the rate, and the change the plan's table asks for.
++// The menu (buildMenu) fills the plan's day shape with foods from its list (lib/nutrition.js, the
++// c-* and s-* staples) and solves the amounts so the day lands on the goal.
++import { bmr } from './nutrition.js'
++
++export const STEP_LEVELS = [
++  { id: 0, upTo: 4000, factor: 1.2, name: 'Ít vận động', steps: 'Dưới 4.000 bước' },
++  { id: 1, upTo: 8000, factor: 1.375, name: 'Vận động nhẹ', steps: '4.000–8.000 bước' },
++  { id: 2, upTo: 12000, factor: 1.55, name: 'Vận động vừa', steps: '8.000–12.000 bước' },
++  { id: 3, upTo: 16000, factor: 1.725, name: 'Vận động nhiều', steps: '12.000–16.000 bước' },
++  { id: 4, upTo: Infinity, factor: 1.9, name: 'Vận động viên', steps: 'Từ 16.000 bước' },
++]
++export const levelForSteps = steps => STEP_LEVELS.find(l => (+steps || 0) < l.upTo) || STEP_LEVELS[4]
++
++// `delta` is the default change, `min`..`max` what the plan allows (equal when it names one number).
++export const PHASES = [
++  { id: 'cut-fast', kind: 'cut', name: 'Cut nhanh', sub: 'Giảm mỡ', delta: -500, min: -500, max: -500 },
++  { id: 'cut-slow', kind: 'cut', name: 'Cut chậm', sub: 'Giảm mỡ an toàn', delta: -150, min: -200, max: -100 },
++  { id: 'keep', kind: 'keep', name: 'Giữ cân', sub: 'Duy trì', delta: 0, min: 0, max: 0 },
++  { id: 'lean', kind: 'bulk', name: 'Lean bulk', sub: 'Tăng cơ nạc', delta: 50, min: 50, max: 50 },
++  { id: 'bulk', kind: 'bulk', name: 'Bulk mạnh', sub: 'Chỉ khi đang rất gầy', delta: 500, min: 250, max: 750 },
++]
++export const phaseOf = id => PHASES.find(p => p.id === id) || PHASES[2]
++export const clampDelta = (phase, d) => {
++  const v = Math.round((Number.isFinite(+d) ? +d : phase.delta) / 50) * 50
++  return Math.min(phase.max, Math.max(phase.min, v))
++}
++/** kg a week the plan expects from a change in kcal: its table reads as kcal / 1000. */
++export const rateOf = delta => Math.round(delta) / 1000
++
++// g per kg of body weight: [low, high, default]. Cut asks for more protein and a little less fat.
++export const MACRO_RANGES = {
++  cut: { p: [1.8, 2.4, 2.2], f: [0.6, 0.8, 0.7] },
++  keep: { p: [1.6, 2, 1.8], f: [0.6, 1, 0.8] },
++  bulk: { p: [1.6, 2, 1.8], f: [0.6, 1, 0.8] },
++}
++const inRange = ([lo, hi, def], v) => (Number.isFinite(+v) && +v > 0 ? Math.min(hi, Math.max(lo, +v)) : def)
++
++/**
++ * The plan's goal for one person. Null until weight, height and age are in.
++ * Returns { bmr, level, tdee, delta, kcal, p, c, f, rate, ppk, fpk, meals, veg, preCarb, short }.
++ */
++export function planGoal({ sex = 'male', kg, cm, age, steps, phase: phaseId = 'keep', delta, ppk, fpk } = {}) {
++  if (!(kg > 0 && cm > 0 && age > 0)) return null
++  const phase = phaseOf(phaseId)
++  const level = levelForSteps(steps)
++  const base = bmr({ sex, kg, cm, age })
++  const tdee = Math.round(base * level.factor)
++  const d = clampDelta(phase, delta)
++  const kcal = Math.round((tdee + d) / 10) * 10
++  const r = MACRO_RANGES[phase.kind]
++  const pk = inRange(r.p, ppk), fk = inRange(r.f, fpk)
++  const p = Math.round(kg * pk)
++  const f = Math.round(kg * fk)
++  const left = kcal - p * 4 - f * 9
++  const c = Math.max(0, Math.round(left / 4))
++  return {
++    bmr: Math.round(base), level, tdee, delta: d, kcal, p, c, f, rate: rateOf(d), ppk: pk, fpk: fk,
++    phase: phase.id, kind: phase.kind,
++    // Bulk: at least 3 meals, all alike. Cut: 5 or more, to keep hunger down.
++    meals: phase.kind === 'cut' ? 5 : 3,
++    veg: phase.kind === 'cut' ? [300, 500] : [200, 300],
++    // Fast carbs before training: 0.5 g per kg.
++    preCarb: Math.round(kg * 0.5),
++    short: left < 0,
++  }
++}
++
++/**
++ * Which aim the plan points to, from the latest InBody reading (body fat %) or, without one, BMI.
++ * The plan's body-fat table is for men: 15 % and 12 % are where gaining works best, 10 % is
++ * leaner than gaining needs; hard bulking only for someone very thin. Null when there is nothing
++ * to say. BMI under 18.5 stands in for "very thin" (the plan shows it with photos, not a number).
++ */
++export function phaseAdvice({ sex = 'male', pbf, kg, cm } = {}) {
++  const bmi = kg > 0 && cm > 0 ? kg / (cm / 100) ** 2 : null
++  if (bmi && bmi < 18.5) return { phase: 'bulk', text: `BMI ${fmt1(bmi)}, dưới 18,5: đây là trường hợp giáo án cho Bulk mạnh. Dừng khi đã hết gầy rồi chuyển Lean bulk.` }
++  if (!(pbf > 0) || sex !== 'male') return null
++  if (pbf > 15) return { phase: 'cut-slow', text: `Mỡ ${fmt1(pbf)}%, cao hơn khoảng 12–15% mà giáo án coi là tối ưu để tăng cơ: nên Cut về khoảng đó trước rồi Lean bulk.` }
++  if (pbf >= 12) return { phase: 'lean', text: `Mỡ ${fmt1(pbf)}%, trong khoảng 12–15% tối ưu để tăng cơ: giáo án khuyên Lean bulk.` }
++  if (pbf >= 10) return { phase: 'lean', text: `Mỡ ${fmt1(pbf)}%: khô, hợp mục tiêu thẩm mỹ. Muốn tăng cơ thì Lean bulk, không cần cut thêm.` }
++  return { phase: 'lean', text: `Mỡ ${fmt1(pbf)}%, dưới 10%: không phải khoảng tối ưu để tăng cơ. Lean bulk lên khoảng 12%.` }
++}
++const fmt1 = v => String(Math.round(v * 10) / 10).replace('.', ',')
++
++/* ---------------- Bước 4: the weekly check ---------------- */
++
++const shift = (iso, days) => { const d = new Date(iso + 'T12:00:00'); d.setDate(d.getDate() + days); return d.toISOString().slice(0, 10) }
++// How far from the rate still counts as on track, kg a week. Lean bulk's table says 0.05; a little less, so two flat weeks read as slow.
++const TOLERANCE = { 'cut-fast': 0.15, 'cut-slow': 0.05, keep: 0.1, lean: 0.03, bulk: 0.15 }
++// What the table does about it, kcal.
++const ACTION = { cut: { slow: -100, fast: 200 }, bulk: { slow: 100, fast: -150 }, keep: { up: -100, down: 100 } }
++
++/**
++ * The week's mean weight against the plan's rate. `bodyweight` is S.bodyweight ({ d, w }), `toKg`
++ * turns a stored weight into kg. A small rate (lean bulk, keeping) compares two-week means, since
++ * water moves the scale by more than 0.05 kg a day. Each window needs a few weigh-ins.
++ * Returns { ready, span, need, have, cur, prev, change, target, tol, status, adjust }.
++ *   status: 'ok' | 'slow' (losing or gaining too little) | 'fast' (too much); keeping: 'up' | 'down'
++ */
++export function weeklyCheck(bodyweight, today, { phase: phaseId = 'keep', delta = 0 } = {}, toKg = w => +w) {
++  const phase = phaseOf(phaseId)
++  const span = phase.id === 'lean' || phase.id === 'keep' ? 14 : 7
++  const need = span === 7 ? 3 : 5
++  const win = (from, to) => (Array.isArray(bodyweight) ? bodyweight : [])
++    .filter(b => b && b.d >= from && b.d <= to && +b.w > 0).map(b => toKg(+b.w))
++  const cur = win(shift(today, 1 - span), today)
++  const prev = win(shift(today, 1 - 2 * span), shift(today, -span))
++  const target = rateOf(clampDelta(phase, delta))
++  const tol = TOLERANCE[phase.id]
++  const base = { span, need, have: [prev.length, cur.length], target, tol }
++  if (cur.length < need || prev.length < need) return { ...base, ready: false }
++  const mean = a => a.reduce((s, v) => s + v, 0) / a.length
++  const change = (mean(cur) - mean(prev)) / (span / 7)
++  // Cut: above the (negative) target is losing too little. Bulk: below it is gaining too little.
++  // Keeping: drifting up or down.
++  const hi = change > target + tol, lo = change < target - tol
++  const status = phase.kind === 'cut' ? (hi ? 'slow' : lo ? 'fast' : 'ok')
++    : phase.kind === 'bulk' ? (lo ? 'slow' : hi ? 'fast' : 'ok')
++      : (hi ? 'up' : lo ? 'down' : 'ok')
++  const adjust = status === 'ok' ? 0 : ACTION[phase.kind][status]
++  return { ...base, ready: true, cur: r2(mean(cur)), prev: r2(mean(prev)), change: r2(change), status, adjust }
++}
++const r2 = v => Math.round(v * 100) / 100
++
++/** The goal after the weekly change: kcal moves, carbs carry it; protein and fat stay. */
++export function adjustGoal(goal, adjust) {
++  if (!goal || !adjust) return goal
++  const kcal = Math.max(800, Math.round(goal.kcal + adjust))
++  const c = Math.max(0, Math.round((+goal.c || 0) + (kcal - goal.kcal) / 4))
++  return { ...goal, kcal, c }
++}
++
++/* ---------------- the menu ---------------- */
++
++// Each slot draws from a short list; the day's seed picks one, the person can swap it. Eggs, whey,
++// yogurt, fruit and vegetables come in set amounts the way the plan writes them; meat and fish,
++// the starches and the fats are solved so the day lands on its protein, carbs and fat.
++const POOLS = {
++  egg: ['s-trung'],
++  meat: ['c-bo', 'c-than-heo', 'c-dui-ga', 's-uc-ga-chin'],
++  peri: ['s-uc-ga-chin', 'c-tom', 'c-than-heo', 'c-bo'],
++  fish: ['c-ca-nuc', 'c-ca-thu', 'c-ca-moi', 'c-ca-hoi'],
++  dairy: ['c-sua-chua-hy-lap', 'd-whey'],
++  carbAm: ['s-khoai-lang', 's-khoai-tay'],
++  rice: ['s-com', 's-khoai-lang', 's-khoai-tay'],
++  carbPeri: ['s-khoai-tay', 's-com', 's-khoai-lang'],
++  carbPm: ['s-com', 's-khoai-lang'],
++  pumpkin: ['c-bi-do'],
++  carbSnack: ['s-chuoi', 's-khoai-lang'],
++  vegAm: [['c-cai-thia'], ['c-cai-bo-xoi'], ['s-bong-cai']],
++  vegNoon: [['s-bong-cai'], ['c-ca-rot', 'c-cu-cai'], ['c-cai-bo-xoi', 'c-ca-chua']],
++  vegPm: [['c-ca-chua', 'c-cai-bo-xoi'], ['c-ot-chuong', 'c-nam'], ['c-ca-tim', 'c-ca-chua'], ['c-ot-chuong', 'c-ca-rot'], ['c-cu-den', 'c-cai-thia']],
++  fruit: ['c-oi', 'c-tao', 'c-kiwi', 'c-cam', 'c-dua', 'c-du-du', 'c-thanh-long', 'c-dau-tay'],
++  fruitPeri: ['s-chuoi', 'c-dua', 'c-oi'],
++  fatAm: ['s-bo-qua', 'c-hanh-nhan', 'c-oc-cho'],
++  fatPm: ['c-hat-chia', 'c-dau-olive', 'c-oc-cho', 'c-hat-lanh'],
++  nut: ['c-hanh-nhan', 's-lac', 'c-oc-cho'],
++}
++// Bulking needs a lot of carbs: rice carries three times what potato does in the same plate.
++const BULK_POOLS = {
++  carbAm: ['s-khoai-lang', 's-com'],
++  rice: ['s-com'],
++  carbPeri: ['s-com', 's-khoai-lang'],
++  carbPm: ['s-com', 's-khoai-lang'],
++}
++// 'c-tao' is not a food id: the apple already exists as s-tao.
++POOLS.fruit = POOLS.fruit.map(id => (id === 'c-tao' ? 's-tao' : id))
++
++// One meal: its label, where it is logged (lib/nutrition.js MEALS) and its parts.
++//   role: 'p' solved for protein, 'c' for carbs, 'f' for fat; 'fix' a set amount.
++//   share: how much of the day's solved amount this part takes (protein even, carbs and fat tilted).
++function dayShape(kind, train, big, goal) {
++  const cut = kind === 'cut'
++  const vegG = cut ? 300 : 250
++  // The plan's 3 eggs on a cut and 4 on a bulk, fewer for a smaller protein goal so the set
++  // amounts do not already fill the day.
++  const eggs = Math.min(cut ? 3 : 4, goal.p < 100 ? 2 : goal.p < 140 ? 3 : 4)
++  const meals = [
++    { id: 'sang', label: 'Bữa sáng', log: 'sang', parts: [
++      { slot: 'egg', role: 'fix', qty: eggs * 50, count: eggs },
++      { slot: 'carbAm', role: 'c', share: cut ? 0.7 : 1 },
++      { slot: 'vegAm', role: 'veg', qty: vegG },
++      ...(cut ? [] : [{ slot: 'fatAm', role: 'f', share: 1 }, { slot: 'fruit', role: 'fix', qty: 150 }]),
++    ] },
++  ]
++  if (cut) meals.push({ id: 'phu-sang', label: 'Phụ sáng', log: 'phu', parts: [
++    { slot: 'dairy', role: 'fix', qty: 150, scoop: 1 },
++    { slot: 'fruit', role: 'fix', qty: 150 },
++    { slot: 'nut', role: 'f', share: 0.6 },
++  ] })
++  meals.push({ id: 'trua', label: 'Bữa trưa', log: 'trua', parts: [
++    { slot: 'meat', role: 'p', share: 1 },
++    { slot: 'rice', role: 'c', share: 1 },
++    { slot: 'vegNoon', role: 'veg', qty: vegG },
++  ] })
++  if (train) meals.push({ id: 'tap', label: 'Trước / sau tập', log: 'phu', parts: [
++    { slot: 'peri', role: 'p', share: 0.8 },
++    { slot: 'carbPeri', role: 'c', share: cut ? 1.2 : 1.1 },
++    { slot: 'fruitPeri', role: 'fix', qty: 100 },
++  ] })
++  if (!train || big) meals.push({ id: 'phu-chieu', label: 'Bữa phụ', log: 'phu', parts: [
++    // A cut's snack is protein; a bulk's is carbs, its protein already comes in over the day.
++    ...(cut ? [{ slot: 'dairy', role: 'fix', qty: 150, scoop: 1 }] : [{ slot: 'carbSnack', role: 'c', share: 0.6 }]),
++    { slot: 'fruit', role: 'fix', qty: 150, alt: 1 },
++  ] })
++  meals.push({ id: 'toi', label: 'Bữa tối', log: 'toi', parts: [
++    { slot: 'fish', role: 'p', share: 1 },
++    { slot: 'pumpkin', role: 'fix', qty: 200 },
++    { slot: 'carbPm', role: 'c', share: cut ? 1.1 : 1 },
++    { slot: 'vegPm', role: 'veg', qty: vegG },
++    { slot: 'fatPm', role: 'f', share: cut ? 0.4 : 0.7 },
++  ] })
++  return meals
++}
++
++// Seeded choice, so a day's menu stays the same until it is shuffled.
++function pick(list, seed, key, alt = 0) {
++  let h = 2166136261 ^ seed
++  for (const ch of key) h = Math.imul(h ^ ch.charCodeAt(0), 16777619)
++  return list[(((h >>> 0) % list.length) + alt) % list.length]
++}
++
++// Grams for a solved part per gram of the macro it carries, and where to round it.
++const STEP = { p: 10, c: 10, f: 5 }
++const FOOD_STEP = { 's-bo-qua': 50 }
++// Meat and fish at least 40 g; a starch can drop out on a small day.
++const LIMITS = { p: [40, 280], c: [0, 450], f: [0, 120] }
++const FAT_LIMITS = { 'c-dau-olive': 20, 'c-hat-chia': 30, 'c-hat-lanh': 25, 'c-oc-cho': 40, 'c-hanh-nhan': 40, 's-lac': 40, 's-bo-qua': 200 }
++
++const macroOf = (food, qty) => {
++  const k = food.by === 'g' ? qty / 100 : qty
++  return { kcal: food.kcal * k, p: food.p * k, c: food.c * k, f: food.f * k }
++}
++const add = (a, b) => ({ kcal: a.kcal + b.kcal, p: a.p + b.p, c: a.c + b.c, f: a.f + b.f })
++const ZERO = { kcal: 0, p: 0, c: 0, f: 0 }
++
++// 3x3 (or smaller) least squares, non-negative by dropping a variable that comes out below zero.
++function solve(A, b, vars) {
++  let on = vars.slice()
++  for (let round = 0; round < 3; round++) {
++    const x = lsq(A.map(row => on.map(j => row[j])), b)
++    if (!x) return vars.map(() => 0)
++    const neg = on.findIndex((_, i) => x[i] < 0)
++    if (neg < 0) { const out = vars.map(() => 0); on.forEach((j, i) => { out[vars.indexOf(j)] = x[i] }); return out }
++    on = on.filter((_, i) => i !== neg)
++    if (!on.length) return vars.map(() => 0)
++  }
++  return vars.map(() => 0)
++}
++// Normal equations; the columns are few and well apart, so this is enough.
++function lsq(M, b) {
++  const n = M[0].length
++  const AtA = Array.from({ length: n }, (_, i) => Array.from({ length: n }, (_, j) => M.reduce((s, r) => s + r[i] * r[j], 0)))
++  const Atb = Array.from({ length: n }, (_, i) => M.reduce((s, r, k) => s + r[i] * b[k], 0))
++  // Gauss-Jordan
++  const a = AtA.map((r, i) => [...r, Atb[i]])
++  for (let c = 0; c < n; c++) {
++    let p = c
++    for (let r = c + 1; r < n; r++) if (Math.abs(a[r][c]) > Math.abs(a[p][c])) p = r
++    if (Math.abs(a[p][c]) < 1e-9) return null
++    ;[a[c], a[p]] = [a[p], a[c]]
++    for (let r = 0; r < n; r++) if (r !== c) { const k = a[r][c] / a[c][c]; for (let j = c; j <= n; j++) a[r][j] -= k * a[c][j] }
++  }
++  return a.map((r, i) => r[n] / r[i])
++}
++
++/**
++ * A day's menu for `goal` ({ kcal, p, c, f }). `kind` 'cut' | 'keep' | 'bulk', `train` whether it is
++ * a training day, `kg` body weight, `seed` the day's draw, `swaps` { [mealId.slot]: n } the person's
++ * own picks (n steps along the slot's list), `foods` the food list to read numbers from.
++ * Returns { meals: [{ id, label, log, items: [{ key, food, qty, count?, ...macros }], total }], total, preCarb }.
++ */
++export function buildMenu({ goal, kind = 'keep', train = true, kg = 0, seed = 1, swaps = {}, foods }) {
++  const byId = id => foods.find(f => f.id === id)
++  // A day with a lot of carbs (a hard bulk) gets a snack on training days too, rather than plates
++  // nobody finishes; the plan asks for at least three meals, not exactly three.
++  const shape = dayShape(kind === 'cut' ? 'cut' : 'bulk', train, kind !== 'cut' && goal.c > 420, goal)
++  const parts = []
++  for (const m of shape) for (const part of m.parts) {
++    const key = m.id + '.' + part.slot + (part.alt ? '.' + part.alt : '')
++    const alt = (+swaps[key] || 0) + (part.alt || 0)
++    const pool = (kind !== 'cut' && BULK_POOLS[part.slot]) || POOLS[part.slot]
++    const raw = pick(pool, seed, key, alt)
++    const ids = Array.isArray(raw) ? raw : [raw]
++    ids.forEach((id, i) => { const food = byId(id); if (food) parts.push({ meal: m.id, part, key, pool, food, qty: part.role === 'veg' ? part.qty / ids.length : part.qty, n: ids.length, i }) })
++  }
++  // The set amounts first: whey as a scoop, everything else in grams.
++  let fixed = ZERO
++  for (const x of parts) {
++    if (x.part.role === 'fix' || x.part.role === 'veg') {
++      if (x.food.by === 'serving') x.qty = x.part.scoop || 1
++      fixed = add(fixed, macroOf(x.food, x.qty))
++    }
++  }
++  // What is left goes to the solved parts, one column per macro block: a unit of block j gives
++  // each of its foods `share` grams of the block's macro (and whatever else the food carries).
++  // A part that hits its limits is held there and the rest solved again, so the day still lands.
++  const roles = ['p', 'c', 'f']
++  const solved = parts.filter(x => roles.includes(x.part.role) && x.food[x.part.role] > 0)
++  parts.filter(x => roles.includes(x.part.role) && !(x.food[x.part.role] > 0)).forEach(x => { x.qty = 0 })
++  const held = new Set()
++  const limitOf = x => {
++    const [lo, hi] = LIMITS[x.part.role]
++    return [lo, Math.min(FAT_LIMITS[x.food.id] ?? hi, hi)]
++  }
++  for (let pass = 0; pass < 4; pass++) {
++    let have = fixed
++    for (const x of solved) if (held.has(x)) have = add(have, macroOf(x.food, x.qty))
++    const want = [Math.max(0, goal.p - have.p), Math.max(0, goal.c - have.c), Math.max(0, goal.f - have.f)]
++    const free = solved.filter(x => !held.has(x))
++    const cols = roles.map(r => {
++      const v = { p: 0, c: 0, f: 0 }
++      for (const x of free.filter(x => x.part.role === r)) {
++        const g = x.part.share / (x.food[r] / 100)
++        v.p += x.food.p / 100 * g; v.c += x.food.c / 100 * g; v.f += x.food.f / 100 * g
++      }
++      return v
++    })
++    const A = roles.map(m => cols.map(col => col[m]))
++    const used = roles.map((_, j) => j).filter(j => cols[j].p + cols[j].c + cols[j].f > 0)
++    const got = solve(A, want, used)
++    const amount = roles.map((_, j) => (used.includes(j) ? got[used.indexOf(j)] : 0))
++    let hit = false
++    for (const x of free) {
++      const j = roles.indexOf(x.part.role)
++      const g = (amount[j] || 0) * x.part.share / (x.food[x.part.role] / 100)
++      const [lo, hi] = limitOf(x)
++      x.qty = Math.min(hi, Math.max(lo, g))
++      if (x.qty !== g) { held.add(x); hit = true }
++    }
++    if (!hit) break
++  }
++  for (const x of solved) {
++    const st = FOOD_STEP[x.food.id] || STEP[x.part.role]
++    x.qty = Math.round(x.qty / st) * st
++  }
++  const meals = shape.map(m => {
++    const items = parts.filter(x => x.meal === m.id && x.qty > 0).map(x => {
++      const mac = macroOf(x.food, x.qty)
++      return { key: x.key, swappable: x.pool.length > 1 && x.i === 0, food: x.food, qty: x.qty, count: x.part.count || null,
++        kcal: Math.round(mac.kcal), p: r1(mac.p), c: r1(mac.c), f: r1(mac.f) }
++    })
++    return { id: m.id, label: m.label, log: m.log, items, total: sum(items) }
++  })
++  return { meals, total: sum(meals.flatMap(m => m.items)), preCarb: Math.round(kg * 0.5) }
++}
++const r1 = v => Math.round(v * 10) / 10
++function sum(items) {
++  const t = items.reduce((a, i) => ({ kcal: a.kcal + i.kcal, p: a.p + i.p, c: a.c + i.c, f: a.f + i.f }), ZERO)
++  return { kcal: Math.round(t.kcal), p: Math.round(t.p), c: Math.round(t.c), f: Math.round(t.f) }
++}
++
++/** How an item reads on the menu: "3 quả trứng gà", "1 muỗng whey", "150 g thăn heo (chín)". */
++export function menuQty(item) {
++  if (item.count) return item.count + ' quả'
++  if (item.food.by === 'serving') return item.qty + ' ' + (item.food.unit || 'suất')
++  if (item.food.id === 's-bo-qua') return ({ 50: '1/4 quả', 100: '1/2 quả', 150: '3/4 quả' })[item.qty] || item.qty + ' g'
++  return item.qty + ' g'
++}
+diff --git a/frontend/src/lib/nutrition-plan.test.js b/frontend/src/lib/nutrition-plan.test.js
+new file mode 100644
+index 00000000..e57bc456
+--- /dev/null
++++ b/frontend/src/lib/nutrition-plan.test.js
+@@ -0,0 +1,114 @@
++import { describe, it, expect } from 'vitest'
++import { FOODS, bmr } from './nutrition.js'
++import { planGoal, levelForSteps, clampDelta, phaseOf, phaseAdvice, weeklyCheck, adjustGoal, buildMenu, menuQty } from './nutrition-plan.js'
++
++const body = { sex: 'male', kg: 70, cm: 175, age: 20 }
++
++describe('the Foundation goal', () => {
++  it('reads the activity level from steps, one level per 4,000', () => {
++    expect(levelForSteps(3000).factor).toBe(1.2)
++    expect(levelForSteps(4000).factor).toBe(1.375)
++    expect(levelForSteps(11999).factor).toBe(1.55)
++    expect(levelForSteps(15000).factor).toBe(1.725)
++    expect(levelForSteps(20000).factor).toBe(1.9)
++    expect(levelForSteps(null).factor).toBe(1.2)
++  })
++  it('works out TDEE, the change for the aim, and macros per kg', () => {
++    const g = planGoal({ ...body, steps: 9000, phase: 'cut-fast' })
++    const tdee = Math.round(bmr(body) * 1.55)
++    expect(g.tdee).toBe(tdee)
++    expect(g.kcal).toBe(Math.round((tdee - 500) / 10) * 10)
++    expect(g.p).toBe(154) // 2.2 g/kg on a cut
++    expect(g.f).toBe(49) // 0.7 g/kg
++    expect(g.c).toBe(Math.round((g.kcal - g.p * 4 - g.f * 9) / 4))
++    expect(g.rate).toBe(-0.5)
++    expect(g.meals).toBe(5)
++    expect(g.veg).toEqual([300, 500])
++    expect(g.preCarb).toBe(35)
++  })
++  it('keeps the change and the g/kg inside what the plan allows', () => {
++    const slow = phaseOf('cut-slow')
++    expect(clampDelta(slow, -300)).toBe(-200)
++    expect(clampDelta(slow, -120)).toBe(-100)
++    expect(clampDelta(phaseOf('bulk'), 1000)).toBe(750)
++    expect(clampDelta(phaseOf('lean'), 400)).toBe(50)
++    const g = planGoal({ ...body, steps: 9000, phase: 'lean', ppk: 3, fpk: 0.1 })
++    expect(g.ppk).toBe(2)
++    expect(g.fpk).toBe(0.6)
++    expect(g.kcal - g.tdee).toBeGreaterThanOrEqual(45)
++    expect(g.rate).toBe(0.05)
++  })
++  it('needs weight, height and age', () => {
++    expect(planGoal({ kg: 70, cm: 175 })).toBeNull()
++  })
++  it('points to an aim from body fat or a low BMI', () => {
++    expect(phaseAdvice({ pbf: 18, kg: 72, cm: 175 }).phase).toBe('cut-slow')
++    expect(phaseAdvice({ pbf: 13, kg: 72, cm: 175 }).phase).toBe('lean')
++    expect(phaseAdvice({ kg: 52, cm: 178 }).phase).toBe('bulk')
++    expect(phaseAdvice({ pbf: 25, sex: 'female', kg: 60, cm: 165 })).toBeNull()
++    expect(phaseAdvice({ kg: 70, cm: 175 })).toBeNull()
++  })
++})
++
++const days = (from, list) => list.map((w, i) => { const d = new Date(from + 'T12:00:00'); d.setDate(d.getDate() + i); return { d: d.toISOString().slice(0, 10), w } })
++
++describe('the weekly check (Bước 4)', () => {
++  it('waits for enough weigh-ins', () => {
++    const c = weeklyCheck(days('2026-12-15', [70, 70]), '2026-12-21', { phase: 'cut-fast' })
++    expect(c.ready).toBe(false)
++  })
++  it('on a cut, losing too little asks for 100 kcal less, too much for 200 more', () => {
++    const flat = days('2026-12-08', [70, 70, 70, 70, 70, 70, 70, 69.9, 69.9, 69.9, 69.9, 69.9, 69.9, 69.9])
++    const a = weeklyCheck(flat, '2026-12-21', { phase: 'cut-fast' })
++    expect(a).toMatchObject({ ready: true, status: 'slow', adjust: -100 })
++    const fast = days('2026-12-08', [72, 72, 72, 72, 72, 72, 72, 71, 71, 71, 71, 71, 71, 71])
++    expect(weeklyCheck(fast, '2026-12-21', { phase: 'cut-fast' })).toMatchObject({ status: 'fast', adjust: 200 })
++    const right = days('2026-12-08', [72, 72, 72, 72, 72, 72, 72, 71.5, 71.5, 71.5, 71.5, 71.5, 71.5, 71.5])
++    expect(weeklyCheck(right, '2026-12-21', { phase: 'cut-fast' })).toMatchObject({ status: 'ok', adjust: 0, change: -0.5 })
++  })
++  it('a lean bulk compares two-week means', () => {
++    const w = days('2026-11-24', [...Array(14).fill(70), ...Array(14).fill(70)])
++    const c = weeklyCheck(w, '2026-12-21', { phase: 'lean' })
++    expect(c).toMatchObject({ span: 14, status: 'slow', adjust: 100 })
++    const up = days('2026-11-24', [...Array(14).fill(70), ...Array(14).fill(71)])
++    expect(weeklyCheck(up, '2026-12-21', { phase: 'lean' })).toMatchObject({ status: 'fast', adjust: -150 })
++  })
++  it('reads pounds through the conversion it is given', () => {
++    const lb = days('2026-12-08', [...Array(7).fill(154.3), ...Array(7).fill(154.3)])
++    const c = weeklyCheck(lb, '2026-12-21', { phase: 'keep' }, w => w / 2.20462)
++    expect(c.ready).toBe(false) // keeping compares two weeks: 14 days are not enough
++  })
++  it('moves kcal and carbs, not protein or fat', () => {
++    expect(adjustGoal({ kcal: 2500, p: 150, c: 300, f: 60 }, -100)).toEqual({ kcal: 2400, p: 150, c: 275, f: 60 })
++  })
++})
++
++describe('the menu', () => {
++  for (const phase of ['cut-fast', 'cut-slow', 'keep', 'lean', 'bulk']) for (const train of [true, false]) {
++    it(`lands near the goal: ${phase}, ${train ? 'training' : 'rest'} day`, () => {
++      const goal = planGoal({ ...body, steps: 9000, phase })
++      const m = buildMenu({ goal, kind: goal.kind, train, kg: 70, seed: 7, foods: FOODS })
++      expect(Math.abs(m.total.p - goal.p)).toBeLessThanOrEqual(goal.p * 0.06 + 2)
++      expect(Math.abs(m.total.c - goal.c)).toBeLessThanOrEqual(goal.c * 0.06 + 2)
++      expect(Math.abs(m.total.f - goal.f)).toBeLessThanOrEqual(goal.f * 0.12 + 3)
++      expect(m.meals.length).toBeGreaterThanOrEqual(goal.kind === 'cut' ? 5 : 3)
++      expect(m.meals.some(x => x.id === 'tap')).toBe(train)
++      for (const meal of m.meals) for (const i of meal.items) expect(i.qty > 0 && i.qty <= 450, i.food.id + ' ' + i.qty).toBe(true)
++    })
++  }
++  it('keeps a day the same for one seed and changes a slot when it is swapped', () => {
++    const goal = planGoal({ ...body, steps: 9000, phase: 'lean' })
++    const a = buildMenu({ goal, kind: 'bulk', seed: 3, kg: 70, foods: FOODS })
++    const b = buildMenu({ goal, kind: 'bulk', seed: 3, kg: 70, foods: FOODS })
++    expect(a).toEqual(b)
++    const lunch = m => m.meals.find(x => x.id === 'trua').items[0].food.id
++    const c = buildMenu({ goal, kind: 'bulk', seed: 3, kg: 70, foods: FOODS, swaps: { 'trua.meat': 1 } })
++    expect(lunch(c)).not.toBe(lunch(a))
++  })
++  it('reads amounts the way the plan writes them', () => {
++    const egg = FOODS.find(f => f.id === 's-trung'), whey = FOODS.find(f => f.id === 'd-whey'), avo = FOODS.find(f => f.id === 's-bo-qua')
++    expect(menuQty({ food: egg, qty: 150, count: 3 })).toBe('3 quả')
++    expect(menuQty({ food: whey, qty: 1 })).toBe('1 muỗng')
++    expect(menuQty({ food: avo, qty: 100 })).toBe('1/2 quả')
++  })
++})
+diff --git a/frontend/src/lib/nutrition.js b/frontend/src/lib/nutrition.js
+index d76ad86a..8d558269 100644
+--- a/frontend/src/lib/nutrition.js
++++ b/frontend/src/lib/nutrition.js
+@@ -87,6 +87,42 @@ export const FOODS = [
+   g('s-dau', 'Dầu ăn', 900, 0, 0, 100, 'muỗng canh', 10),
+   g('s-rau', 'Rau xanh (luộc, trung bình)', 25, 2.5, 3.5, 0.3, 'đĩa', 150),
+   g('s-bong-cai', 'Bông cải xanh', 34, 2.8, 6.6, 0.4),
++
++  // Danh sách thực phẩm của giáo án Foundation, mỗi 100 g đã nấu chín (giáo án cân đồ chín).
++  // USDA FoodData Central, món chín gần nhất; ước tính.
++  g('c-bo', 'Thịt bò nạc (chín)', 180, 30, 0, 6.5),
++  g('c-than-heo', 'Thăn heo (chín)', 143, 26, 0, 3.5),
++  g('c-dui-ga', 'Đùi gà bỏ da (chín)', 200, 26, 0, 10.5),
++  g('c-ca-moi', 'Cá mòi (chín)', 190, 24.5, 0, 10),
++  g('c-ca-hoi', 'Cá hồi (chín)', 206, 22, 0, 12),
++  g('c-ca-thu', 'Cá thu (chín)', 158, 23.6, 0, 6.3),
++  g('c-ca-nuc', 'Cá nục (chín)', 150, 23, 0, 6),
++  g('c-tom', 'Tôm (chín)', 99, 24, 0.2, 0.3),
++  g('c-sua-chua-hy-lap', 'Sữa chua Hy Lạp không đường', 73, 9.9, 3.9, 1.9, 'hũ', 100),
++  g('c-bi-do', 'Bí đỏ (luộc)', 20, 0.7, 4.9, 0.1),
++  g('c-ca-rot', 'Cà rốt (luộc)', 35, 0.8, 8.2, 0.2),
++  g('c-cu-den', 'Củ dền (luộc)', 44, 1.7, 10, 0.2),
++  g('c-ca-chua', 'Cà chua', 18, 0.9, 3.9, 0.2, 'quả', 100),
++  g('c-ot-chuong', 'Ớt chuông', 26, 1, 6, 0.3, 'quả', 150),
++  g('c-ca-tim', 'Cà tím (luộc)', 35, 0.8, 8.7, 0.2),
++  g('c-cu-cai', 'Củ cải trắng (luộc)', 18, 0.6, 4.1, 0.2),
++  g('c-cai-bo-xoi', 'Cải bó xôi (luộc)', 23, 3, 3.8, 0.3),
++  g('c-cai-thia', 'Cải thìa (luộc)', 12, 1.6, 1.8, 0.2),
++  g('c-nam', 'Nấm (chín)', 28, 2.2, 5.3, 0.5),
++  g('c-oc-cho', 'Óc chó', 654, 15.2, 13.7, 65.2),
++  g('c-hanh-nhan', 'Hạnh nhân', 579, 21.2, 21.6, 49.9),
++  g('c-hat-chia', 'Hạt chia', 486, 16.5, 42.1, 30.7, 'thìa canh', 12),
++  g('c-hat-lanh', 'Hạt lanh', 534, 18.3, 28.9, 42.2, 'thìa canh', 10),
++  g('c-dau-olive', 'Dầu olive nguyên chất', 884, 0, 0, 100, 'thìa canh', 14),
++  g('c-oi', 'Ổi', 68, 2.6, 14.3, 1, 'quả', 150),
++  g('c-dua', 'Dứa', 50, 0.5, 13.1, 0.1),
++  g('c-kiwi', 'Kiwi', 61, 1.1, 14.7, 0.5, 'quả', 75),
++  g('c-du-du', 'Đu đủ', 43, 0.5, 10.8, 0.3),
++  g('c-cam', 'Cam', 47, 0.9, 11.8, 0.1, 'quả', 150),
++  g('c-thanh-long', 'Thanh long', 60, 1.2, 13, 0.4),
++  g('c-luu', 'Lựu', 83, 1.7, 18.7, 1.2),
++  g('c-dau-tay', 'Dâu tây', 32, 0.7, 7.7, 0.3),
++  g('c-viet-quat', 'Việt quất', 57, 0.7, 14.5, 0.3),
+ ]
+ 
+ export const nutriOf = S => S?.nutri || {}
+diff --git a/frontend/src/views/Nutrition.css b/frontend/src/views/Nutrition.css
+index a92bb164..024c10a0 100644
+--- a/frontend/src/views/Nutrition.css
++++ b/frontend/src/views/Nutrition.css
+@@ -61,3 +61,44 @@
+ .ib-advice { margin-top: 12px; padding: 10px 12px; border-radius: 12px; background: rgba(127,127,127,.12); border-inline-start: 3px solid var(--acc); display: flex; flex-direction: column; gap: 3px }
+ .ib-advice-t { font-weight: 600; margin-bottom: 2px }
+ .ib-switches { display: flex; flex-direction: column; gap: 10px; margin-top: 6px }
++/* Foundation goal, weekly check and menu (lib/nutrition-plan.js) */
++.np-step { margin-top: 18px }
++.np-level { margin: 10px 2px 4px; line-height: 1.45 }
++.np-advice { margin: 0 0 10px }
++.np-link { background: none; border: 0; padding: 0; color: var(--acc); font: inherit; font-weight: 600; text-decoration: underline }
++.np-dim { font-weight: 400; color: var(--label-2) }
++.np-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 10px 0 }
++.np-row > span { font-size: var(--fs-subhead) }
++.np-row .stp-word { min-width: 6.5em; text-align: center; font-variant-numeric: tabular-nums }
++.np-result { margin: 14px 0 }
++.np-kcal { font-size: var(--fs-subhead); color: var(--label-2) }
++.np-kcal b { font-size: var(--fs-title1, 28px); color: var(--label); font-variant-numeric: tabular-nums; margin-inline-end: 4px }
++.np-tips { margin: 4px 0 14px; padding-inline-start: 18px; display: grid; gap: 4px; color: var(--label-2); line-height: 1.45 }
++.np-fold { display: flex; justify-content: space-between; align-items: center; width: 100%; padding: 10px 2px; background: none; border: 0; border-top: 0.5px solid var(--sep); color: var(--label); font: inherit; font-weight: 600 }
++.np-week .np-weigh { display: grid; grid-template-columns: 1fr auto; gap: 8px; margin: 10px 0 }
++.np-today, .np-wait { margin: 10px 0 4px; line-height: 1.45 }
++.np-avg { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 10px 0 }
++.np-avg div { display: flex; flex-direction: column; padding: 8px 10px; border-radius: 12px; background: rgba(127,127,127,.12) }
++.np-avg span { font-size: var(--fs-caption, 12px); color: var(--label-2) }
++.np-avg b { font-variant-numeric: tabular-nums }
++.np-avg b.good { color: var(--green) }
++.np-avg b.warn { color: var(--orange) }
++.np-ok { display: flex; align-items: center; gap: 6px; color: var(--green) }
++.np-apply { margin-top: 10px }
++.np-menu-card .nutri-meal-head { align-items: flex-start }
++.np-menu-peek { display: grid; gap: 3px; margin-top: 10px; color: var(--label-2); line-height: 1.4 }
++.np-menu-peek b { color: var(--label); font-weight: 600; margin-inline-end: 4px }
++.np-total { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin: 12px 0 }
++.np-total div { display: flex; flex-direction: column; padding: 8px 6px; border-radius: 12px; background: rgba(127,127,127,.12); text-align: center }
++.np-total b { font-size: var(--fs-headline); font-variant-numeric: tabular-nums }
++.np-total span { font-size: var(--fs-caption, 12px); color: var(--label-2) }
++.np-meal { padding: 12px 0 6px; border-top: 0.5px solid var(--sep) }
++.np-meal-h { display: flex; flex-direction: column; gap: 2px; margin-bottom: 6px }
++.np-item { display: grid; grid-template-columns: 5.2em 1fr auto 34px; align-items: center; gap: 8px; min-height: 36px }
++.np-q { font-weight: 600; font-variant-numeric: tabular-nums }
++.np-n { min-width: 0 }
++.np-k { font-variant-numeric: tabular-nums }
++.np-swap { width: 34px; height: 34px }
++.np-hint { margin: 4px 0 }
++.np-log { background: none; border: 0; padding: 6px 0; color: var(--acc); font: inherit; font-weight: 600 }
++.np-row .stp .val { display: flex; align-items: center; justify-content: center }
+diff --git a/frontend/src/views/Nutrition.jsx b/frontend/src/views/Nutrition.jsx
+index cc5d23bb..2c85d4e3 100644
+--- a/frontend/src/views/Nutrition.jsx
++++ b/frontend/src/views/Nutrition.jsx
+@@ -11,11 +11,14 @@ import { sexOf, ageOf } from '../lib/strength-level.js'
+ import Icon from '../components/Icon.jsx'
+ import { Button, NumberField, Segmented, Stepper, TextField } from '../components/ui.jsx'
+ import {
+-  MEALS, ACTIVITY, AIMS, allFoods, foodById, dayLog, goalOf, nutriOf, macrosFor, entryFor, totals, qtyText,
+-  kcalFromMacros, suggestGoal, searchFoods,
++  MEALS, FOODS, allFoods, foodById, dayLog, goalOf, nutriOf, macrosFor, entryFor, totals, qtyText,
++  kcalFromMacros, searchFoods,
+ } from '../lib/nutrition.js'
+ import { AI_PROVIDERS, aiConfig, saveAiConfig, readLabel, photoToJpeg, testKey } from '../lib/label-scan.js'
+ import { cleanCode, ownFoodFor, lookupOff, validGtin } from '../lib/barcode-food.js'
++import { PHASES, MACRO_RANGES, phaseOf, planGoal, levelForSteps, clampDelta, rateOf, phaseAdvice, weeklyCheck, adjustGoal, buildMenu, menuQty } from '../lib/nutrition-plan.js'
++import { latestInbody } from '../lib/inbody.js'
++import { addWeighIn, timeOf } from '../lib/weigh-ins.js'
+ import CameraScan from '../components/CameraScan.jsx'
+ import './Nutrition.css'
+ 
+@@ -61,6 +64,8 @@ export default function Nutrition() {
+     </div>
+ 
+     <SummaryCard sum={sum} goal={goal} />
++    {goal && <MenuCard st={st} day={day} />}
++    {goal && nutriOf(st).prof?.phase && <WeekCheck st={st} />}
+ 
+     {MEALS.map(m => {
+       const list = entries.filter(e => e.meal === m.id)
+@@ -429,72 +434,294 @@ function AiSetup({ close, then }) {
+ }
+ export const aiSheet = then => ui().openSheet(close => <AiSetup close={close} then={then} />)
+ 
+-/* ---------------- the goal ---------------- */
++/* ---------------- the goal (Foundation, Bước 1–3) ---------------- */
++
++const kgOf = (st, w) => (st.unit === 'lb' ? w / 2.20462 : +w)
++const bodyKg = st => { const bw = lastBW(st); return bw ? Math.round(kgOf(st, bw.w) * 10) / 10 : null }
++const nf = v => Math.round(v).toLocaleString('vi-VN')
++const signed = v => (v > 0 ? '+' : v < 0 ? '−' : '') + nf(Math.abs(v))
++const n2 = v => String(Math.round((+v || 0) * 100) / 100).replace('.', ',')
++const rateText = r => (r === 0 ? 'giữ cân' : (r < 0 ? 'giảm ' : 'tăng ') + n2(Math.abs(r)) + ' kg/tuần')
++// An aim with a range of kcal reads as a range of kg until it is picked.
++const rateRange = (a, b) => (a < 0 ? 'giảm ' : 'tăng ') + n2(Math.abs(Math.min(Math.abs(a), Math.abs(b)) / 1000)) + '–' + n2(Math.max(Math.abs(a), Math.abs(b)) / 1000) + ' kg/tuần'
+ 
+ function Goal({ close }) {
+   const st = S()
+   const g0 = goalOf(st) || {}
+   const prof0 = nutriOf(st).prof || {}
++  const [w, setW] = useState(bodyKg(st))
++  const [cm, setCm] = useState(Number(st.heightCm) > 0 ? Number(st.heightCm) : null)
++  const [age, setAge] = useState(prof0.age || ageOf(st) || null)
++  const [sex, setSex] = useState(sexOf(st) || prof0.sex || 'male')
++  const [steps, setSteps] = useState(prof0.steps ?? null)
++  const [phase, setPhaseRaw] = useState(prof0.phase || 'keep')
++  const ph = phaseOf(phase)
++  const [delta, setDelta] = useState(prof0.phase === phase ? prof0.delta ?? ph.delta : ph.delta)
++  const sameKind = prof0.phase && phaseOf(prof0.phase).kind === ph.kind
++  const [ppk, setPpk] = useState(sameKind ? prof0.ppk ?? null : null)
++  const [fpk, setFpk] = useState(sameKind ? prof0.fpk ?? null : null)
++  const setPhase = id => {
++    const next = phaseOf(id)
++    if (next.kind !== ph.kind) { setPpk(null); setFpk(null) }
++    setDelta(next.delta); setPhaseRaw(id)
++  }
++  const r = MACRO_RANGES[ph.kind]
++  const goal = planGoal({ sex, kg: w, cm, age, steps, phase, delta, ppk, fpk })
++  const level = levelForSteps(steps)
++  const ib = latestInbody(st)
++  const advice = phaseAdvice({ sex, pbf: ib?.pbf, kg: w, cm })
++
++  // Their own numbers, from a PT or anywhere else.
++  const [own, setOwn] = useState(false)
+   const [kcal, setKcal] = useState(g0.kcal ?? null)
+   const [p, setP] = useState(g0.p ?? null)
+   const [c, setC] = useState(g0.c ?? null)
+   const [f, setF] = useState(g0.f ?? null)
+-  const bw = lastBW(st)
+-  const kg = bw ? (st.unit === 'lb' ? bw.w / 2.20462 : +bw.w) : null
+-  const [w, setW] = useState(kg ? Math.round(kg * 10) / 10 : null)
+-  const [cm, setCm] = useState(Number(st.heightCm) > 0 ? Number(st.heightCm) : null)
+-  const [age, setAge] = useState(prof0.age || ageOf(st) || null)
+-  const [sex, setSex] = useState(sexOf(st) || prof0.sex || 'male')
+-  const [act, setAct] = useState(prof0.activity || 1.55)
+-  const [aim, setAim] = useState(prof0.aim || 'keep')
+-  const [ppk, setPpk] = useState(prof0.proteinPerKg || 2)
+-  const sug = suggestGoal({ sex, kg: w, cm, age, activity: act, aim, proteinPerKg: ppk })
+   const fromMacros = kcalFromMacros(p, c, f)
+-  const apply = () => { if (!sug) { toast('Nhập cân nặng, chiều cao và tuổi'); return } setKcal(sug.kcal); setP(sug.p); setC(sug.c); setF(sug.f) }
+-  const save = () => {
++
++  const savePlan = () => {
++    if (!goal) { toast('Nhập cân nặng, chiều cao và tuổi'); return }
++    update(s => {
++      const nu = withNutri(s)
++      nu.goal = { kcal: goal.kcal, p: goal.p, c: goal.c, f: goal.f }
++      nu.prof = { ...(nu.prof || {}), age, sex, steps, phase, delta: goal.delta, ppk: goal.ppk, fpk: goal.fpk, setOn: todayISO(), adjustedOn: null }
++      if (cm > 0) s.heightCm = cm
++    })
++    close(); toast('Đã lưu mục tiêu ' + nf(goal.kcal) + ' kcal')
++  }
++  const saveOwn = () => {
+     const k = kcal > 0 ? Math.round(kcal) : fromMacros
+     if (!(k > 0)) { toast('Nhập kcal mục tiêu'); return }
+     update(s => {
+       const nu = withNutri(s)
+       nu.goal = { kcal: k, p: Math.round(+p || 0), c: Math.round(+c || 0), f: Math.round(+f || 0) }
+-      nu.prof = { age, sex, activity: act, aim, proteinPerKg: ppk }
+-      if (cm > 0) s.heightCm = cm
++      nu.prof = { ...(nu.prof || {}), age, sex }
+     })
+     close(); toast('Đã lưu mục tiêu')
+   }
+   const num = (label, v, set, ph) => <label className="nutri-field"><span>{label}</span>
+     <NumberField className="field" value={v} onChange={set} nullable placeholder={ph} inputMode="decimal" /></label>
++
+   return <>
+-    <h3>Mục tiêu mỗi ngày</h3>
+-    <div className="muted small">Nhập theo giáo án của PT, hoặc để app ước tính bên dưới.</div>
+-    <div className="nutri-grid">
+-      {num('kcal', kcal, setKcal, fromMacros > 0 ? String(fromMacros) : '')}
+-      {num('Đạm (g)', p, setP, '')}
+-      {num('Tinh bột (g)', c, setC, '')}
+-      {num('Béo (g)', f, setF, '')}
+-    </div>
+-    {fromMacros > 0 && kcal > 0 && Math.abs(fromMacros - kcal) > 50 && <div className="small" style={{ color: 'var(--orange)' }}>Macro bạn nhập cộng lại {fromMacros} kcal, khác mục tiêu {kcal} kcal.</div>}
++    <h3>Mục tiêu theo giáo án</h3>
++    <div className="muted small">Các bước tính calo và macro của giáo án Foundation.</div>
+ 
+-    <h4 className="sec" style={{ marginTop: 18 }}>Ước tính giúp tôi</h4>
++    <h4 className="sec np-step">Bước 1 · Tiêu hao mỗi ngày (TDEE)</h4>
+     <div className="nutri-grid">
+       {num('Cân nặng (kg)', w, setW, '')}
+       {num('Chiều cao (cm)', cm, setCm, '')}
+       {num('Tuổi', age, setAge, '')}
+-      {num('Đạm (g/kg)', ppk, setPpk, '2')}
++      {num('Bước chân / ngày', steps, setSteps, 'trung bình')}
+     </div>
+     <Segmented options={[{ value: 'male', label: 'Nam' }, { value: 'female', label: 'Nữ' }]} value={sex} onChange={setSex} />
+-    <div style={{ height: 8 }} />
+-    <Segmented options={ACTIVITY.map(a => ({ value: a.id, label: a.label.replace('Tập ', '').replace(' buổi/tuần', ' buổi') }))} value={act} onChange={setAct} />
+-    <div style={{ height: 8 }} />
+-    <Segmented options={AIMS.map(a => ({ value: a.id, label: a.label }))} value={aim} onChange={setAim} />
+-    {sug && <div className="nutri-sug small">
+-      Tiêu hao ước tính khoảng <b>{sug.tdee} kcal</b>/ngày. Gợi ý: <b>{sug.kcal} kcal</b>, đạm {sug.p} g, tinh bột {sug.c} g, béo {sug.f} g.
+-    </div>}
+-    <Button variant="ghost" icon="target" onClick={apply}>Dùng số gợi ý</Button>
+-    <div className="small dim" style={{ marginTop: 6 }}>Công thức Mifflin-St Jeor nhân hệ số vận động; giảm mỡ bớt 20%, tăng cơ thêm 10%; chất béo 25% năng lượng; còn lại là tinh bột. Chỉ là điểm xuất phát: theo dõi cân nặng 2–3 tuần rồi chỉnh.</div>
+-    <div style={{ height: 14 }} />
+-    <Button variant="primary" onClick={save}>Lưu mục tiêu</Button>
++    <div className="np-level small">
++      <b>{level.name}</b> ({level.steps}, ×{String(level.factor).replace('.', ',')})
++      {goal && <> · TDEE khoảng <b>{nf(goal.tdee)} kcal</b></>}
++      {!(steps > 0) && <div className="dim">Lấy số bước trung bình 7 ngày trong app Sức khỏe của iPhone.</div>}
++    </div>
++
++    <h4 className="sec np-step">Bước 2 · Mục tiêu</h4>
++    {advice && <div className="rule-note small np-advice"><Icon name="info" size={16} /><span>{advice.text}
++      {advice.phase !== phase && <> <button className="np-link" onClick={() => setPhase(advice.phase)}>Chọn {phaseOf(advice.phase).name}</button></>}</span></div>}
++    <div className="rule-opts">
++      {PHASES.map(x => {
++        const d = x.id === phase ? clampDelta(x, delta) : x.delta
++        return <button key={x.id} className={'rule-opt' + (x.id === phase ? ' on' : '')} onClick={() => setPhase(x.id)} aria-pressed={x.id === phase}>
++          <span className="rule-dot">{x.id === phase && <Icon name="check" size={14} />}</span>
++          <span className="rule-txt"><span className="rule-t">{x.name} <span className="np-dim">· {x.sub}</span></span>
++            <span className="rule-d">{x.min === x.max ? (d === 0 ? 'Ăn bằng TDEE' : 'TDEE ' + signed(d) + ' kcal') + ' · ' + rateText(rateOf(d)) : x.id === phase ? 'TDEE ' + signed(d) + ' kcal · ' + rateText(rateOf(d)) : 'TDEE ' + signed(x.min) + ' đến ' + signed(x.max) + ' kcal · ' + rateRange(x.min, x.max)}</span></span>
++        </button>
++      })}
++    </div>
++    {ph.min !== ph.max && <div className="np-row"><span>{ph.kind === 'cut' ? 'Mức thâm hụt' : 'Mức ăn dư'}</span>
++      <Stepper value={clampDelta(ph, delta)} step={50} min={ph.min} max={ph.max} decimal={false} onChange={setDelta}
++        display={signed(clampDelta(ph, delta)) + ' kcal'} ariaLabel="kcal" /></div>}
++
++    <h4 className="sec np-step">Bước 3 · Macro</h4>
++    <div className="np-row"><span>Đạm <span className="np-dim">({String(r.p[0]).replace('.', ',')}–{String(r.p[1]).replace('.', ',')} g/kg)</span></span>
++      <Stepper value={goal?.ppk ?? r.p[2]} step={0.1} min={r.p[0]} max={r.p[1]} onChange={setPpk} display={n1(goal?.ppk ?? r.p[2]) + ' g/kg'} ariaLabel="đạm g/kg" /></div>
++    <div className="np-row"><span>Chất béo <span className="np-dim">({String(r.f[0]).replace('.', ',')}–{String(r.f[1]).replace('.', ',')} g/kg)</span></span>
++      <Stepper value={goal?.fpk ?? r.f[2]} step={0.1} min={r.f[0]} max={r.f[1]} onChange={setFpk} display={n1(goal?.fpk ?? r.f[2]) + ' g/kg'} ariaLabel="béo g/kg" /></div>
++
++    {goal ? <div className="np-result">
++      <div className="np-kcal"><b>{nf(goal.kcal)}</b> kcal / ngày</div>
++      <div className="nutri-preview">
++        <div><b>{goal.p}</b><span>Đạm (g)</span></div>
++        <div><b>{goal.c}</b><span>Tinh bột (g)</span></div>
++        <div><b>{goal.f}</b><span>Béo (g)</span></div>
++        <div><b>{goal.rate === 0 ? '0' : (goal.rate > 0 ? '+' : '−') + n2(Math.abs(goal.rate))}</b><span>kg / tuần</span></div>
++      </div>
++      {goal.short && <div className="small" style={{ color: 'var(--orange)' }}>Đạm và béo đã vượt số calo: giảm g/kg hoặc chọn mục tiêu khác.</div>}
++      <ul className="np-tips small">
++        <li>{goal.kind === 'cut' ? 'Chia nhỏ, ít nhất 5 bữa/ngày cho đỡ đói. Sáng nhiều đạm, carb dồn về tối và quanh buổi tập.' : 'Ít nhất 3 bữa/ngày, chia khẩu phần đều nhau.'}</li>
++        <li>Rau {goal.veg[0]}–{goal.veg[1]} g mỗi bữa.</li>
++        <li>Ngày tập: carb chậm trong khoảng 4 tiếng trước tập, carb nhanh khoảng {goal.preCarb} g ngay trước tập (0,5 g/kg). Ngày nghỉ không cần bữa quanh buổi tập.</li>
++        <li>Cân mỗi sáng sau khi đi vệ sinh. App so trung bình tuần và gợi ý chỉnh calo (Bước 4).</li>
++      </ul>
++    </div> : <div className="small dim" style={{ margin: '12px 0' }}>Nhập cân nặng, chiều cao và tuổi để tính.</div>}
++    <Button variant="primary" onClick={savePlan} disabled={!goal}>Dùng mục tiêu này</Button>
++
++    <div style={{ height: 18 }} />
++    <button className="np-fold" onClick={() => setOwn(!own)} aria-expanded={own}>
++      <span>Tự nhập số của PT</span><Icon name={own ? 'chevronUp' : 'chevronDown'} size={16} /></button>
++    {own && <>
++      <div className="nutri-grid">
++        {num('kcal', kcal, setKcal, fromMacros > 0 ? String(fromMacros) : '')}
++        {num('Đạm (g)', p, setP, '')}
++        {num('Tinh bột (g)', c, setC, '')}
++        {num('Béo (g)', f, setF, '')}
++      </div>
++      {fromMacros > 0 && kcal > 0 && Math.abs(fromMacros - kcal) > 50 && <div className="small" style={{ color: 'var(--orange)' }}>Macro bạn nhập cộng lại {fromMacros} kcal, khác mục tiêu {kcal} kcal.</div>}
++      <Button variant="ghost" onClick={saveOwn}>Lưu số tự nhập</Button>
++    </>}
+     {goalOf(st) && <><div style={{ height: 8 }} /><Button variant="danger" onClick={() => { update(s => { withNutri(s).goal = null }); close(); toast('Đã bỏ mục tiêu') }}>Bỏ mục tiêu</Button></>}
+   </>
+ }
+ export const goalSheet = () => ui().openSheet(close => <Goal close={close} />)
++
++/* ---------------- Bước 4: the week's weight against the plan ---------------- */
++
++const STATUS_TEXT = {
++  cut: { slow: 'Giảm chậm hoặc đứng im so với mục tiêu.', fast: 'Sụt nhanh quá mục tiêu.' },
++  bulk: { slow: 'Tăng chậm hơn mục tiêu.', fast: 'Tăng nhanh quá mục tiêu.' },
++  keep: { up: 'Cân đang lên.', down: 'Cân đang xuống.' },
++}
++
++function WeekCheck({ st }) {
++  const nu = nutriOf(st)
++  const prof = nu.prof
++  const ph = phaseOf(prof.phase)
++  const today = todayISO()
++  const c = weeklyCheck(st.bodyweight, today, prof, w => kgOf(st, w))
++  const [w, setW] = useState(null)
++  const todayBW = (st.bodyweight || []).find(b => b.d === today)
++  const recent = prof.adjustedOn && prof.adjustedOn > shiftISO(today, -7) ? prof.adjustedOn : null
++  const weighIn = () => {
++    if (!(w > 0)) { toast('Nhập cân nặng'); return }
++    update(s => { addWeighIn(s, { d: today, at: timeOf(Date.now()), w }) })
++    setW(null); toast('Đã ghi cân nặng')
++  }
++  const apply = () => update(s => {
++    const n = withNutri(s)
++    n.goal = adjustGoal(n.goal, c.adjust)
++    n.prof = { ...n.prof, adjustedOn: today }
++    n.adjusts = [...(n.adjusts || []), { d: today, by: c.adjust, kcal: n.goal.kcal }].slice(-30)
++  })
++  const days = c.span === 7 ? '7 ngày' : '14 ngày'
++  return <div className="card np-week">
++    <div className="nutri-meal-head"><div>
++      <div className="nutri-meal-t">Theo dõi cân nặng</div>
++      <div className="small dim">{ph.name} · mục tiêu {rateText(c.target)}</div></div></div>
++    {todayBW ? <div className="small np-today">Sáng nay: <b>{n1(todayBW.w)} {st.unit}</b></div>
++      : <div className="np-weigh">
++        <NumberField className="field" value={w} onChange={setW} nullable placeholder={'Cân sáng nay (' + st.unit + ')'} inputMode="decimal" />
++        <Button size="sm" onClick={weighIn}>Ghi</Button>
++      </div>}
++    {!c.ready
++      ? <div className="small dim np-wait">Cần ít nhất {c.need} lần cân trong {days} gần nhất và {c.need} lần trong {days} trước đó để so trung bình. Đang có {c.have[1]} và {c.have[0]}.</div>
++      : <>
++        <div className="np-avg">
++          <div><span>TB {days} trước</span><b>{n1(c.prev)} kg</b></div>
++          <div><span>TB {days} này</span><b>{n1(c.cur)} kg</b></div>
++          <div><span>Mỗi tuần</span><b className={c.status === 'ok' ? 'good' : 'warn'}>{c.change > 0 ? '+' : c.change < 0 ? '−' : ''}{n2(Math.abs(c.change))} kg</b></div>
++        </div>
++        {c.status === 'ok'
++          ? <div className="small np-ok"><Icon name="checkCircle" size={16} /> Đúng tốc độ: giữ nguyên thực đơn.</div>
++          : <div className="small">{STATUS_TEXT[ph.kind][c.status]} Giáo án: <b>{c.adjust > 0 ? 'cộng thêm ' : 'bớt '}{Math.abs(c.adjust)} kcal</b>
++            {ph.kind === 'bulk' && c.status === 'fast' ? ' (giáo án cho 100–200, app chọn 150)' : ''}. App {c.adjust > 0 ? 'cộng vào' : 'trừ vào'} phần tinh bột, đạm và béo giữ nguyên.</div>}
++        {c.status !== 'ok' && (recent
++          ? <div className="small dim" style={{ marginTop: 8 }}>Đã chỉnh ngày {fmtDate(recent, true)}. Chờ đủ một tuần rồi xem lại.</div>
++          : <Button size="sm" variant="primary" className="np-apply" onClick={apply}>Áp dụng: {nf(nu.goal.kcal + c.adjust)} kcal</Button>)}
++      </>}
++  </div>
++}
++
++/* ---------------- the menu ---------------- */
++
++// A day's menu is drawn from its seed, so it stays put until shuffled; swaps and the training-day
++// switch are kept with it (S.nutri.menus[iso], the last few weeks only).
++const menuStateOf = (st, iso) => nutriOf(st).menus?.[iso] || null
++function saveMenuState(iso, patch) {
++  update(s => {
++    const n = withNutri(s)
++    const all = { ...(n.menus || {}) }
++    all[iso] = { seed: 1, train: true, swaps: {}, ...(all[iso] || {}), ...patch }
++    n.menus = Object.fromEntries(Object.entries(all).sort(([a], [b]) => (a < b ? 1 : -1)).slice(0, 21))
++  })
++}
++const seedFor = iso => Number(iso.replace(/-/g, '')) % 9973
++
++function menuFor(st, iso) {
++  const goal = goalOf(st)
++  if (!goal) return null
++  const ms = menuStateOf(st, iso) || {}
++  const kind = phaseOf(nutriOf(st).prof?.phase).kind
++  const kg = bodyKg(st) || 0
++  return { ms, kind, menu: buildMenu({ goal, kind, train: ms.train ?? true, kg, seed: ms.seed ?? seedFor(iso), swaps: ms.swaps || {}, foods: FOODS }) }
++}
++
++function MenuCard({ st, day }) {
++  const m = menuFor(st, day)
++  if (!m) return null
++  const { menu } = m
++  return <div className="card np-menu-card tap-host" role="button" onClick={() => menuSheet(day)}>
++    <div className="nutri-meal-head"><div>
++      <div className="nutri-meal-t">Thực đơn theo mục tiêu</div>
++      <div className="small dim">{menu.meals.length} bữa · {nf(menu.total.kcal)} kcal · Đ {menu.total.p} · TB {menu.total.c} · B {menu.total.f}</div>
++    </div><Icon name="chevronRight" /></div>
++    <div className="np-menu-peek small">{menu.meals.map(x => <div key={x.id}><b>{x.label}</b> {x.items.filter(i => i.food.p >= 8 || i.food.c >= 15).map(i => i.food.name.replace(/ \(.*\)/, '')).join(', ')}</div>)}</div>
++  </div>
++}
++
++function MenuSheet({ day, close }) {
++  const st = useStore(s => s.S)
++  const m = menuFor(st, day)
++  if (!m) return <div className="small dim">Đặt mục tiêu trước.</div>
++  const { ms, menu } = m
++  const goal = goalOf(st)
++  const train = ms.train ?? true
++  const swap = key => saveMenuState(day, { seed: ms.seed ?? seedFor(day), swaps: { ...(ms.swaps || {}), [key]: ((ms.swaps || {})[key] || 0) + 1 } })
++  const shuffle = () => saveMenuState(day, { seed: (ms.seed ?? seedFor(day)) + 1, swaps: {} })
++  const logMeals = meals => {
++    update(s => {
++      const n = withNutri(s)
++      const list = [...(n.log[day] || [])]
++      for (const meal of meals) for (const i of meal.items) list.push(entryFor(i.food, i.qty, meal.log, uid()))
++      n.log[day] = list
++    })
++    toast(meals.length > 1 ? 'Đã ghi cả ngày vào nhật ký' : 'Đã ghi ' + meals[0].label.toLowerCase())
++  }
++  const gap = k => menu.total[k] - goal[k]
++  const off = ['p', 'c', 'f'].filter(k => Math.abs(gap(k)) > Math.max(goal[k] * 0.08, 5))
++  return <>
++    <h3>Thực đơn {dayLabel(day).toLowerCase()}</h3>
++    <div className="muted small">Theo danh sách thực phẩm của giáo án, khối lượng đồ đã nấu chín. Bấm nút mũi tên bên phải một món để đổi sang món khác.</div>
++    <div style={{ height: 10 }} />
++    <Segmented options={[{ value: true, label: 'Ngày tập' }, { value: false, label: 'Ngày nghỉ' }]} value={train} onChange={v => saveMenuState(day, { train: v })} />
++    <div className="np-total">
++      <div><b>{nf(menu.total.kcal)}</b><span>/ {nf(goal.kcal)} kcal</span></div>
++      <div><b>{menu.total.p}</b><span>/ {goal.p} g đạm</span></div>
++      <div><b>{menu.total.c}</b><span>/ {goal.c} g tinh bột</span></div>
++      <div><b>{menu.total.f}</b><span>/ {goal.f} g béo</span></div>
++    </div>
++    {off.length > 0 && <div className="small" style={{ color: 'var(--orange)', marginBottom: 8 }}>
++      Lệch mục tiêu: {off.map(k => ({ p: 'đạm', c: 'tinh bột', f: 'béo' })[k] + ' ' + (gap(k) > 0 ? '+' : '') + gap(k) + ' g').join(', ')}. Thử đổi món hoặc đổi thực đơn khác.</div>}
++    {menu.meals.map(meal => <div className="np-meal" key={meal.id}>
++      <div className="np-meal-h"><span className="nutri-meal-t">{meal.label}</span><span className="small dim">{nf(meal.total.kcal)} kcal · Đ {meal.total.p} · TB {meal.total.c} · B {meal.total.f}</span></div>
++      {meal.items.map(i => <div className="np-item" key={i.key + i.food.id}>
++        <span className="np-q">{menuQty(i)}</span>
++        <span className="np-n">{i.food.name}</span>
++        <span className="np-k small dim">{i.kcal}</span>
++        {i.swappable ? <button className="iconbtn np-swap" aria-label={'Đổi ' + i.food.name} onClick={() => swap(i.key)}><Icon name="swap" size={16} /></button> : <span className="np-swap" />}
++      </div>)}
++      {meal.id === 'tap' && <div className="small dim np-hint">Carb nhanh khoảng {menu.preCarb} g ngay trước tập (0,5 g/kg); phần còn lại ăn sau tập.</div>}
++      <button className="np-log small" onClick={() => logMeals([meal])}>Ghi bữa này vào nhật ký</button>
++    </div>)}
++    <div style={{ height: 6 }} />
++    <Button variant="primary" icon="check" onClick={() => { logMeals(menu.meals); close() }}>Ghi cả ngày vào nhật ký</Button>
++    <div style={{ height: 8 }} />
++    <Button variant="ghost" icon="shuffle" onClick={shuffle}>Đổi thực đơn khác</Button>
++    <div className="small dim" style={{ marginTop: 10 }}>Số liệu theo USDA và Bảng thành phần thực phẩm Việt Nam, là ước tính. Tổng kcal thường thấp hơn mục tiêu một chút vì chất xơ trong rau củ không tính đủ 4 kcal/g.</div>
++  </>
++}
++export const menuSheet = day => ui().openSheet(close => <MenuSheet day={day} close={close} />)
 -- 
 2.43.0
 
