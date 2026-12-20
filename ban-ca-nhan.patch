@@ -1,7 +1,7 @@
 From 92eb51501b89951eee0f26803ac469648077144d Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 13:47:58 +0700
-Subject: [PATCH 01/43] =?UTF-8?q?B=E1=BA=A3n=20c=C3=A1=20nh=C3=A2n=20ch?=
+Subject: [PATCH 01/44] =?UTF-8?q?B=E1=BA=A3n=20c=C3=A1=20nh=C3=A2n=20ch?=
  =?UTF-8?q?=E1=BA=A1y=20trong=20tr=C3=ACnh=20duy=E1=BB=87t:=20theme=20theo?=
  =?UTF-8?q?=20h=E1=BB=87=20th=E1=BB=91ng,=20m=C3=A0u=20nh=E1=BA=A5n=20?=
  =?UTF-8?q?=C4=91=E1=BB=8F=20neon,=20ti=E1=BA=BFng=20Vi=E1=BB=87t?=
@@ -431,7 +431,7 @@ index f939a8d4..baee96da 100644
 From 07671d6313a76dcadfa9c8fd9e94b13ac4068c43 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 14:42:40 +0700
-Subject: [PATCH 02/43] =?UTF-8?q?B=C3=A1nh=20xe=20m=C3=A0u,=20ki=E1=BB=83u?=
+Subject: [PATCH 02/44] =?UTF-8?q?B=C3=A1nh=20xe=20m=C3=A0u,=20ki=E1=BB=83u?=
  =?UTF-8?q?=20Neon,=20theme=20N=C4=83m=20m=E1=BB=9Bi,=20T=E1=BA=BFt=20v?=
  =?UTF-8?q?=C3=A0=20b=E1=BB=91n=20m=C3=B9a?=
 MIME-Version: 1.0
@@ -1691,7 +1691,7 @@ index baee96da..8dd5b26c 100644
 From 03e934711079e67d41144964c67405b93e353614 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 15:35:25 +0700
-Subject: [PATCH 03/43] =?UTF-8?q?wrupni.ls:=20t=C3=AAn=20v=C3=A0=20logo=20?=
+Subject: [PATCH 03/44] =?UTF-8?q?wrupni.ls:=20t=C3=AAn=20v=C3=A0=20logo=20?=
  =?UTF-8?q?m=E1=BB=9Bi,=20intro=20m=E1=BB=9F=20app=20v=C3=A0=20c=E1=BA=A3n?=
  =?UTF-8?q?h=20n=E1=BB=81n=20theo=20ng=C3=A0y=20l=E1=BB=85,=20m=C3=B9a?=
 MIME-Version: 1.0
@@ -6885,7 +6885,7 @@ index 8dd5b26c..bd94a417 100644
 From 645dcb05faa5eceb7189dbd4c8a3a744b5ef9fea Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 15:48:38 +0700
-Subject: [PATCH 04/43] =?UTF-8?q?V=E1=BA=BD=20l=E1=BA=A1i=208=20c=E1=BA=A3?=
+Subject: [PATCH 04/44] =?UTF-8?q?V=E1=BA=BD=20l=E1=BA=A1i=208=20c=E1=BA=A3?=
  =?UTF-8?q?nh=20theo=20=C3=BD=20t=C6=B0=E1=BB=9Fng=20ri=C3=AAng:=20v=C6=B0?=
  =?UTF-8?q?=E1=BB=9Dn=20th=C6=B0=E1=BB=A3ng,=20bi=E1=BB=83n=20Vi=E1=BB=87t?=
  =?UTF-8?q?,=20H=E1=BB=93=20T=C3=A2y,=20Sa=20Pa,=20dinh=20th=E1=BB=B1=20ma?=
@@ -7856,7 +7856,7 @@ index 547fa02c..31995f24 100644
 From 0e081f65c71e06b062b9bb311357c2f9b180c10f Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 15:51:19 +0700
-Subject: [PATCH 05/43] =?UTF-8?q?B=E1=BB=8F=20d=C3=B2ng=20ch=E1=BB=AF=20nh?=
+Subject: [PATCH 05/44] =?UTF-8?q?B=E1=BB=8F=20d=C3=B2ng=20ch=E1=BB=AF=20nh?=
  =?UTF-8?q?=E1=BB=8F=20d=C6=B0=E1=BB=9Bi=20logo=20trong=20intro?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -7894,7 +7894,7 @@ index 88c9c45c..18832c3b 100644
 From bdc482b908729d0a387390ee13da661ace4b4a2c Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 15:54:23 +0700
-Subject: [PATCH 06/43] =?UTF-8?q?Theme=2020/10=20Ng=C3=A0y=20Ph=E1=BB=A5?=
+Subject: [PATCH 06/44] =?UTF-8?q?Theme=2020/10=20Ng=C3=A0y=20Ph=E1=BB=A5?=
  =?UTF-8?q?=20n=E1=BB=AF=20Vi=E1=BB=87t=20Nam=20v=C3=A0=2020/11=20Ng=C3=A0?=
  =?UTF-8?q?y=20Nh=C3=A0=20gi=C3=A1o=20Vi=E1=BB=87t=20Nam?=
 MIME-Version: 1.0
@@ -8273,7 +8273,7 @@ index 00000000..87124076
 From 0e10045f28cba51426b6c7d8f9283b80eacd5a8e Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 15:59:34 +0700
-Subject: [PATCH 07/43] =?UTF-8?q?M=C3=B9a=20xu=C3=A2n=20d=C3=B9ng=20?=
+Subject: [PATCH 07/44] =?UTF-8?q?M=C3=B9a=20xu=C3=A2n=20d=C3=B9ng=20?=
  =?UTF-8?q?=E1=BA=A3nh=20Nano=20Banana=20v=E1=BB=9Bi=20l=E1=BB=9Bp=20neon:?=
  =?UTF-8?q?=20gi=C3=A0n=20t=E1=BA=A1,=20b=C3=A1nh=20t=E1=BA=A1,=20bi?=
  =?UTF-8?q?=E1=BB=83n=20hoa=20=C4=91=C3=A0o,=20di=E1=BB=81u,=20d=C3=A2y=20?=
@@ -11415,7 +11415,7 @@ index 3e042427..cd0ca707 100644
 From 5fe4e616197abbf19ccee5a40381886bf68adc2b Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:00:42 +0700
-Subject: [PATCH 08/43] =?UTF-8?q?Revert=20"M=C3=B9a=20xu=C3=A2n=20d=C3=B9n?=
+Subject: [PATCH 08/44] =?UTF-8?q?Revert=20"M=C3=B9a=20xu=C3=A2n=20d=C3=B9n?=
  =?UTF-8?q?g=20=E1=BA=A3nh=20Nano=20Banana=20v=E1=BB=9Bi=20l=E1=BB=9Bp=20n?=
  =?UTF-8?q?eon:=20gi=C3=A0n=20t=E1=BA=A1,=20b=C3=A1nh=20t=E1=BA=A1,=20bi?=
  =?UTF-8?q?=E1=BB=83n=20hoa=20=C4=91=C3=A0o,=20di=E1=BB=81u,=20d=C3=A2y=20?=
@@ -14559,7 +14559,7 @@ index cd0ca707..3e042427 100644
 From 9dca5dc3643fbff89be0869aa01d0385ce50b5fa Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:03:45 +0700
-Subject: [PATCH 09/43] =?UTF-8?q?Ph=C3=A1o=20hoa=20b=E1=BA=AFn=20t?=
+Subject: [PATCH 09/44] =?UTF-8?q?Ph=C3=A1o=20hoa=20b=E1=BA=AFn=20t?=
  =?UTF-8?q?=E1=BB=AB=20d=C6=B0=E1=BB=9Bi=20l=C3=AAn=20r=E1=BB=93i=20m?=
  =?UTF-8?q?=E1=BB=9Bi=20n=E1=BB=95,=20c=C3=B3=20ch=E1=BB=9Bp=20s=C3=A1ng?=
 MIME-Version: 1.0
@@ -14647,7 +14647,7 @@ index 3e042427..974eea86 100644
 From 2fb4dc0e555c2840cd6660511b77100a80849fe4 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:27:32 +0700
-Subject: [PATCH 10/43] =?UTF-8?q?C=E1=BA=A3nh=20s=E1=BB=91ng=20=C4=91?=
+Subject: [PATCH 10/44] =?UTF-8?q?C=E1=BA=A3nh=20s=E1=BB=91ng=20=C4=91?=
  =?UTF-8?q?=E1=BB=99ng:=20nh=C3=A2n=20v=E1=BA=ADt,=20th=C3=BA,=20gi=C3=B3,?=
  =?UTF-8?q?=20c=E1=BB=B1c=20quang,=20=C4=91=C3=B2=20s=C3=B4ng=20H=C6=B0?=
  =?UTF-8?q?=C6=A1ng,=20thu=20Hu=E1=BA=BF/H=C3=A0=20N=E1=BB=99i=20lu=C3=A2n?=
@@ -16175,7 +16175,7 @@ index 974eea86..43de8075 100644
 From 7e1b897a8c54c831f5a7d2ac04f719ee1dbfb194 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:40:20 +0700
-Subject: [PATCH 11/43] =?UTF-8?q?C=E1=BA=ADp=20nh=E1=BA=ADt=20ki=E1=BB=83m?=
+Subject: [PATCH 11/44] =?UTF-8?q?C=E1=BA=ADp=20nh=E1=BA=ADt=20ki=E1=BB=83m?=
  =?UTF-8?q?=20tra=20theo=20t=C3=AAn=20wrupni.ls?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -16237,7 +16237,7 @@ index af0385dd..1f0cb6f3 100644
 From e43c620445b336584841bfffb8180f4e63ac209a Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:41:55 +0700
-Subject: [PATCH 12/43] =?UTF-8?q?Halloween:=20ph=C3=B9=20th=E1=BB=A7y=20ba?=
+Subject: [PATCH 12/44] =?UTF-8?q?Halloween:=20ph=C3=B9=20th=E1=BB=A7y=20ba?=
  =?UTF-8?q?y=20=C4=91=C3=BAng=20chi=E1=BB=81u,=20v=E1=BB=87t=20kh=C3=B3i?=
  =?UTF-8?q?=20sau=20ch=E1=BB=95i,=20kh=C3=B3i=20m=E1=BB=8Fng=20tr=C3=B4i?=
  =?UTF-8?q?=20v=C3=A0=20cu=E1=BB=99n=20l=C3=AAn?=
@@ -16314,7 +16314,7 @@ index 43de8075..208b84ca 100644
 From 56d30504d4f4c73eae480eb2a230322fcb4146ed Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:42:29 +0700
-Subject: [PATCH 13/43] =?UTF-8?q?Ruy=20b=C4=83ng=20m=C3=B9a=20thu=20ch?=
+Subject: [PATCH 13/44] =?UTF-8?q?Ruy=20b=C4=83ng=20m=C3=B9a=20thu=20ch?=
  =?UTF-8?q?=E1=BB=89=20ghi=20M=C3=99A=20THU?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -16351,7 +16351,7 @@ index 6484295b..d8bad691 100644
 From 6eb1a9fd19248d855e355eef9dec0c7e332ff231 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:45:42 +0700
-Subject: [PATCH 14/43] =?UTF-8?q?Halloween:=20kh=C3=B3i=20xanh=20l=C3=A1,?=
+Subject: [PATCH 14/44] =?UTF-8?q?Halloween:=20kh=C3=B3i=20xanh=20l=C3=A1,?=
  =?UTF-8?q?=20d=C3=A0y,=20bay=20s=C3=A1t=20m=E1=BA=B7t=20=C4=91=E1=BA=A5t?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -16431,7 +16431,7 @@ index d0fd4bea..8b505ee7 100644
 From f8fcf9f48e5d8e690fd03dc1cf462fcf70a931cb Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:56:22 +0700
-Subject: [PATCH 15/43] =?UTF-8?q?20/11:=20l=E1=BB=9Bp=20h=E1=BB=8Dc=20nh?=
+Subject: [PATCH 15/44] =?UTF-8?q?20/11:=20l=E1=BB=9Bp=20h=E1=BB=8Dc=20nh?=
  =?UTF-8?q?=C3=ACn=20t=E1=BB=AB=20cu=E1=BB=91i=20l=E1=BB=9Bp,=20c=C3=B4=20?=
  =?UTF-8?q?gi=C3=A1o=20tr=C3=AAn=20b=E1=BB=A5c=20ch=E1=BB=89=20b=E1=BA=A3n?=
  =?UTF-8?q?g,=20h=E1=BB=8Dc=20sinh=20qu=C3=A0ng=20kh=C4=83n=20=C4=91?=
@@ -16623,7 +16623,7 @@ index 208b84ca..111da838 100644
 From 2485abf7c719398c37cf856103bd5a44545984e0 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 17:21:45 +0700
-Subject: [PATCH 16/43] =?UTF-8?q?Ng=C3=A0y=20l=E1=BB=85=20ch=E1=BB=89=20hi?=
+Subject: [PATCH 16/44] =?UTF-8?q?Ng=C3=A0y=20l=E1=BB=85=20ch=E1=BB=89=20hi?=
  =?UTF-8?q?=E1=BB=87n=20t=E1=BB=AB=201=20ng=C3=A0y=20tr=C6=B0=E1=BB=9Bc=20?=
  =?UTF-8?q?=C4=91=E1=BA=BFn=201=20ng=C3=A0y=20sau?=
 MIME-Version: 1.0
@@ -16755,7 +16755,7 @@ index 68e4c1fc..a50a2cae 100644
 From 76611528797b85ae0ef71eff6806eacc7e587cad Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 17:25:31 +0700
-Subject: [PATCH 17/43] =?UTF-8?q?T=E1=BB=B1=20t=E1=BA=A3i=20l=E1=BA=A1i=20?=
+Subject: [PATCH 17/44] =?UTF-8?q?T=E1=BB=B1=20t=E1=BA=A3i=20l=E1=BA=A1i=20?=
  =?UTF-8?q?m=E1=BB=99t=20l=E1=BA=A7n=20khi=20c=C3=B3=20b=E1=BA=A3n=20m?=
  =?UTF-8?q?=E1=BB=9Bi=20l=C3=BAc=20v=E1=BB=ABa=20m=E1=BB=9F=20app?=
 MIME-Version: 1.0
@@ -16800,7 +16800,7 @@ index 1f045141..75a41e50 100644
 From aadfbb251dba8580f1f866201db6261542ea3da0 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 17:26:19 +0700
-Subject: [PATCH 18/43] =?UTF-8?q?Ng=C3=A0y=20l=E1=BB=85=20hi=E1=BB=87n=20t?=
+Subject: [PATCH 18/44] =?UTF-8?q?Ng=C3=A0y=20l=E1=BB=85=20hi=E1=BB=87n=20t?=
  =?UTF-8?q?=E1=BB=AB=203=20ng=C3=A0y=20tr=C6=B0=E1=BB=9Bc=20=C4=91?=
  =?UTF-8?q?=E1=BA=BFn=203=20ng=C3=A0y=20sau?=
 MIME-Version: 1.0
@@ -16924,7 +16924,7 @@ index a50a2cae..33aa673d 100644
 From 9d95e66d78fc54e7d7f8519877a95e64c4ac4f5a Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 18:28:41 +0700
-Subject: [PATCH 19/43] =?UTF-8?q?Dinh=20d=C6=B0=E1=BB=A1ng:=20kcal=20v?=
+Subject: [PATCH 19/44] =?UTF-8?q?Dinh=20d=C6=B0=E1=BB=A1ng:=20kcal=20v?=
  =?UTF-8?q?=C3=A0=20macro=20theo=20b=E1=BB=AFa,=20m=C3=B3n=20Vi=E1=BB=87t,?=
  =?UTF-8?q?=20m=C3=B3n=20c=E1=BB=A7a=20t=C3=B4i,=20m=E1=BB=A5c=20ti=C3=AAu?=
 MIME-Version: 1.0
@@ -17705,7 +17705,7 @@ index 00000000..adb2280d
 From 159ffc19de269bb2e51ffdd7c72b0aafbebe6fde Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 18:40:07 +0700
-Subject: [PATCH 20/43] =?UTF-8?q?T=C4=83ng=20ti=E1=BA=BFn=20k=C3=A9p=20?=
+Subject: [PATCH 20/44] =?UTF-8?q?T=C4=83ng=20ti=E1=BA=BFn=20k=C3=A9p=20?=
  =?UTF-8?q?=C4=91=E1=BB=81u=20=C4=91=E1=BA=B7n:=20gi=E1=BB=AF=20m=E1=BB=97?=
  =?UTF-8?q?i=20m=E1=BB=A9c=20N=20bu=E1=BB=95i?=
 MIME-Version: 1.0
@@ -18239,7 +18239,7 @@ index bd94a417..487d0cb3 100644
 From 440df77de547010a451be6599fecf0421c64e23d Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 19:34:48 +0700
-Subject: [PATCH 21/43] =?UTF-8?q?Dinh=20d=C6=B0=E1=BB=A1ng:=20ch=E1=BB=A5p?=
+Subject: [PATCH 21/44] =?UTF-8?q?Dinh=20d=C6=B0=E1=BB=A1ng:=20ch=E1=BB=A5p?=
  =?UTF-8?q?=20b=E1=BA=A3ng=20dinh=20d=C6=B0=E1=BB=A1ng,=20AI=20=C4=91?=
  =?UTF-8?q?=E1=BB=8Dc=20nh=C3=A3n=20(Gemini=20ho=E1=BA=B7c=20Claude,=20kh?=
  =?UTF-8?q?=C3=B3a=20c=E1=BB=A7a=20ng=C6=B0=E1=BB=9Di=20d=C3=B9ng)?=
@@ -18697,7 +18697,7 @@ index adb2280d..10874b82 100644
 From a133523ff43236d41aaf3344bad001add8605981 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 19:50:53 +0700
-Subject: [PATCH 22/43] =?UTF-8?q?N=C3=BAt=20ch=E1=BB=A5p=20nh=C3=A3n=20tr?=
+Subject: [PATCH 22/44] =?UTF-8?q?N=C3=BAt=20ch=E1=BB=A5p=20nh=C3=A3n=20tr?=
  =?UTF-8?q?=C3=AAn=20trang=20Dinh=20d=C6=B0=E1=BB=A1ng;=20m=E1=BB=9F=20?=
  =?UTF-8?q?=E1=BA=A3nh=20ch=E1=BA=AFc=20ch=E1=BA=AFn=20h=C6=A1n=20tr=C3=AA?=
  =?UTF-8?q?n=20iPhone?=
@@ -18752,7 +18752,7 @@ index 10874b82..e7abf739 100644
 From 99e106a97cc6b8bd3549a9955df2ac89e66b31e5 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 19:55:46 +0700
-Subject: [PATCH 23/43] =?UTF-8?q?AI=20=C4=91=E1=BB=8Dc=20nh=C3=A3n:=20hi?=
+Subject: [PATCH 23/44] =?UTF-8?q?AI=20=C4=91=E1=BB=8Dc=20nh=C3=A3n:=20hi?=
  =?UTF-8?q?=E1=BB=87n=20l=C3=BD=20do=20l=E1=BB=97i=20th=E1=BA=ADt,=20n?=
  =?UTF-8?q?=C3=BAt=20ki=E1=BB=83m=20tra=20kh=C3=B3a?=
 MIME-Version: 1.0
@@ -18896,7 +18896,7 @@ index e7abf739..499957ff 100644
 From cf81c4eb880e5ef79c5041e624cc23b2268e61e8 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 20:08:54 +0700
-Subject: [PATCH 24/43] =?UTF-8?q?Dinh=20d=C6=B0=E1=BB=A1ng:=20qu=C3=A9t=20?=
+Subject: [PATCH 24/44] =?UTF-8?q?Dinh=20d=C6=B0=E1=BB=A1ng:=20qu=C3=A9t=20?=
  =?UTF-8?q?m=C3=A3=20v=E1=BA=A1ch=20(m=C3=B3n=20c=E1=BB=A7a=20t=C3=B4i,=20?=
  =?UTF-8?q?r=E1=BB=93i=20Open=20Food=20Facts)?=
 MIME-Version: 1.0
@@ -19159,7 +19159,7 @@ index 499957ff..49a71513 100644
 From bfe1f7d5a8cede1b891730548e9f5897f23ba68a Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 20:11:18 +0700
-Subject: [PATCH 25/43] =?UTF-8?q?Bi=E1=BB=83u=20t=C6=B0=E1=BB=A3ng=20m?=
+Subject: [PATCH 25/44] =?UTF-8?q?Bi=E1=BB=83u=20t=C6=B0=E1=BB=A3ng=20m?=
  =?UTF-8?q?=C3=A3=20v=E1=BA=A1ch=20cho=20n=C3=BAt=20qu=C3=A9t?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -19212,7 +19212,7 @@ index 49a71513..cf7cf624 100644
 From c0cf4c6d2e46c5706a64ba06972e5cfde0bd4580 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 20:21:09 +0700
-Subject: [PATCH 26/43] =?UTF-8?q?Nh=E1=BA=ADp=20s=E1=BB=91=20m=C3=A3=20v?=
+Subject: [PATCH 26/44] =?UTF-8?q?Nh=E1=BA=ADp=20s=E1=BB=91=20m=C3=A3=20v?=
  =?UTF-8?q?=E1=BA=A1ch=20b=E1=BA=B1ng=20tay,=20ki=E1=BB=83m=20tra=20ch?=
  =?UTF-8?q?=E1=BB=AF=20s=E1=BB=91=20cu=E1=BB=91i?=
 MIME-Version: 1.0
@@ -19341,7 +19341,7 @@ index cf7cf624..041a743c 100644
 From 5df694c2e27e4e8b8a462122f6a45c6f504f04f4 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 20:58:11 +0700
-Subject: [PATCH 27/43] =?UTF-8?q?InBody;=20=C4=91=E1=BB=8Dc=20nh=C3=A3n=20?=
+Subject: [PATCH 27/44] =?UTF-8?q?InBody;=20=C4=91=E1=BB=8Dc=20nh=C3=A3n=20?=
  =?UTF-8?q?d=C3=B9ng=20chung=20askVision;=20d=E1=BB=8Bch=20m=C3=B4=20t?=
  =?UTF-8?q?=E1=BA=A3=20b=C3=A0i=20t=E1=BA=ADp=20(ti=E1=BA=BFng=20Vi?=
  =?UTF-8?q?=E1=BB=87t,=20=C4=91=E1=BB=A3t=201)?=
@@ -21254,7 +21254,7 @@ index 86c12d82..18523e5b 100644
 From d8348486acab5939349026ce2a8124527f66e8d3 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 21:11:58 +0700
-Subject: [PATCH 28/43] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
+Subject: [PATCH 28/44] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
  =?UTF-8?q?=C3=A0i=20t=E1=BA=ADp:=20t=E1=BA=A1=20=C4=91=C3=B2n,=20t?=
  =?UTF-8?q?=E1=BA=A1=20=C4=91=C6=A1n,=20c=C3=A1p,=20m=C3=A1y,=20smith,=20t?=
  =?UTF-8?q?=E1=BA=A1=20=E1=BA=A5m=20(=C4=91=E1=BB=A3t=201)?=
@@ -29008,7 +29008,7 @@ index 04fb728d..7a513b23 100644
 From fe635229f2adbfea487e47f2b78d93448158cb70 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 21:16:23 +0700
-Subject: [PATCH 29/43] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
+Subject: [PATCH 29/44] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
  =?UTF-8?q?=C3=A0i=20t=E1=BA=ADp=20(=C4=91=E1=BB=A3t=202)?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -31271,7 +31271,7 @@ index 7a513b23..39d94974 100644
 From b44c068b07d0ee64ba4fb85732982556e8007a68 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 21:21:17 +0700
-Subject: [PATCH 30/43] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
+Subject: [PATCH 30/44] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
  =?UTF-8?q?=C3=A0i=20t=E1=BA=ADp=20(=C4=91=E1=BB=A3t=203)?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -34309,7 +34309,7 @@ index 39d94974..09a9e0cb 100644
 From 5d40df264bff2dcfd198f7ce3bdacbeba8e988b8 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 21:25:21 +0700
-Subject: [PATCH 31/43] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
+Subject: [PATCH 31/44] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
  =?UTF-8?q?=C3=A0i=20t=E1=BA=ADp=20(=C4=91=E1=BB=A3t=204)?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -36686,7 +36686,7 @@ index 09a9e0cb..67e628d2 100644
 From 062172e2255fd8fd04a5f1c6f7aa6893012b3a1f Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 21:28:35 +0700
-Subject: [PATCH 32/43] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
+Subject: [PATCH 32/44] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
  =?UTF-8?q?=C3=A0i=20t=E1=BA=ADp=20(=C4=91=E1=BB=A3t=205)?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -38560,7 +38560,7 @@ index 67e628d2..5c129249 100644
 From c221e0d49e007b7b238a391f064bb4ad49dddd48 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 21:31:54 +0700
-Subject: [PATCH 33/43] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
+Subject: [PATCH 33/44] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
  =?UTF-8?q?=C3=A0i=20t=E1=BA=ADp=20(=C4=91=E1=BB=A3t=206)?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -40458,7 +40458,7 @@ index 5c129249..381730fd 100644
 From 21f56070c550c78e631be4bc3689e5a71e09035d Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 21:34:09 +0700
-Subject: [PATCH 34/43] =?UTF-8?q?D=E1=BB=8Bch=20xong=20to=C3=A0n=20b?=
+Subject: [PATCH 34/44] =?UTF-8?q?D=E1=BB=8Bch=20xong=20to=C3=A0n=20b?=
  =?UTF-8?q?=E1=BB=99=20m=C3=B4=20t=E1=BA=A3=20b=C3=A0i=20t=E1=BA=ADp=20san?=
  =?UTF-8?q?g=20ti=E1=BA=BFng=20Vi=E1=BB=87t?=
 MIME-Version: 1.0
@@ -41524,7 +41524,7 @@ index 381730fd..e40d857a 100644
 From 990413b6e5a4acdcd49e13cecc48709b8eb7ed01 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 22:04:50 +0700
-Subject: [PATCH 35/43] =?UTF-8?q?Giao=20di=E1=BB=87n=20m=E1=BB=9Bi:=20th?=
+Subject: [PATCH 35/44] =?UTF-8?q?Giao=20di=E1=BB=87n=20m=E1=BB=9Bi:=20th?=
  =?UTF-8?q?=E1=BA=BB=20k=C3=ADnh=20m=E1=BB=9D,=20ch=E1=BB=AF=20th=E1=BB=83?=
  =?UTF-8?q?=20thao,=20th=E1=BA=BB=20bu=E1=BB=95i=20t=E1=BA=ADp=20h=C3=B4m?=
  =?UTF-8?q?=20nay=20n=E1=BB=95i=20b=E1=BA=ADt?=
@@ -44532,7 +44532,7 @@ index 00000000..dc912841
 From 0609eceec56dd0bfd7225ebc0fb5ec2e03dced34 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sun, 20 Dec 2026 07:03:54 +0700
-Subject: [PATCH 36/43] =?UTF-8?q?S=E1=BB=ADa=20n=C3=BAt=20B=E1=BA=AFt=20?=
+Subject: [PATCH 36/44] =?UTF-8?q?S=E1=BB=ADa=20n=C3=BAt=20B=E1=BA=AFt=20?=
  =?UTF-8?q?=C4=91=E1=BA=A7u=20b=E1=BB=8B=20l=E1=BB=9Bp=20tuy=E1=BA=BFt=20c?=
  =?UTF-8?q?he,=20n=C3=BAt=20T=C3=B9y=20ch=E1=BB=89nh=20d=E1=BB=85=20=C4=91?=
  =?UTF-8?q?=E1=BB=8Dc=20h=C6=A1n?=
@@ -44589,7 +44589,7 @@ index dc912841..76bb195b 100644
 From 535c360925fc359b0c25329f2c2abe1466887d6f Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sun, 20 Dec 2026 23:05:53 +0700
-Subject: [PATCH 37/43] =?UTF-8?q?Nh=E1=BA=ADp=20t=E1=BB=87p=20k=E1=BA=BF?=
+Subject: [PATCH 37/44] =?UTF-8?q?Nh=E1=BA=ADp=20t=E1=BB=87p=20k=E1=BA=BF?=
  =?UTF-8?q?=20ho=E1=BA=A1ch:=20d=C3=B9ng=20lu=C3=B4n=20chu=20k=E1=BB=B3=20?=
  =?UTF-8?q?lu=C3=A2n=20phi=C3=AAn=20trong=20t=E1=BB=87p?=
 MIME-Version: 1.0
@@ -44772,7 +44772,7 @@ index f3c4f818..ca235359 100644
 From 4d0330f754d02c3b5faca911876ae19f80fafc40 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Mon, 21 Dec 2026 00:57:08 +0700
-Subject: [PATCH 38/43] =?UTF-8?q?Dinh=20d=C6=B0=E1=BB=A1ng:=20m=E1=BB=A5c?=
+Subject: [PATCH 38/44] =?UTF-8?q?Dinh=20d=C6=B0=E1=BB=A1ng:=20m=E1=BB=A5c?=
  =?UTF-8?q?=20ti=C3=AAu=20theo=20gi=C3=A1o=20=C3=A1n=20Foundation,=20theo?=
  =?UTF-8?q?=20d=C3=B5i=20c=C3=A2n=20n=E1=BA=B7ng=20tu=E1=BA=A7n,=20th?=
  =?UTF-8?q?=E1=BB=B1c=20=C4=91=C6=A1n=20t=E1=BB=B1=20l=E1=BA=ADp?=
@@ -45747,7 +45747,7 @@ index cc5d23bb..2c85d4e3 100644
 From 586eb21b60fd0c6dcdc1c2d66469aa805fea97b7 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Mon, 21 Dec 2026 01:08:56 +0700
-Subject: [PATCH 39/43] =?UTF-8?q?Th=E1=BB=B1c=20=C4=91=C6=A1n:=20ch?=
+Subject: [PATCH 39/44] =?UTF-8?q?Th=E1=BB=B1c=20=C4=91=C6=A1n:=20ch?=
  =?UTF-8?q?=E1=BB=8Dn=20th=E1=BB=B1c=20ph=E1=BA=A9m=20kh=C3=B4ng=20=C4=83n?=
  =?UTF-8?q?=20ho=E1=BA=B7c=20kh=C3=B4ng=20c=C3=B3?=
 MIME-Version: 1.0
@@ -45961,7 +45961,7 @@ index 2c85d4e3..5b6c168f 100644
 From 57b2825af8dc57dc1b5d4f23252909c058f7d228 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Mon, 21 Dec 2026 01:15:43 +0700
-Subject: [PATCH 40/43] =?UTF-8?q?Th=E1=BB=B1c=20=C4=91=C6=A1n:=20gi?=
+Subject: [PATCH 40/44] =?UTF-8?q?Th=E1=BB=B1c=20=C4=91=C6=A1n:=20gi?=
  =?UTF-8?q?=E1=BB=9D=20=C4=83n=20g=E1=BB=A3i=20=C3=BD=20theo=20gi=E1=BB=9D?=
  =?UTF-8?q?=20d=E1=BA=ADy,=20gi=E1=BB=9D=20t=E1=BA=ADp,=20gi=E1=BB=9D=20ng?=
  =?UTF-8?q?=E1=BB=A7?=
@@ -46193,7 +46193,7 @@ index 5b6c168f..00433cf2 100644
 From 02b4ea79a85722d6022c4a54ec0c89587aaa323b Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Mon, 21 Dec 2026 01:19:21 +0700
-Subject: [PATCH 41/43] =?UTF-8?q?Th=E1=BB=B1c=20=C4=91=C6=A1n:=20n=C3=BAt?=
+Subject: [PATCH 41/44] =?UTF-8?q?Th=E1=BB=B1c=20=C4=91=C6=A1n:=20n=C3=BAt?=
  =?UTF-8?q?=20ch=E1=BB=8Dn=20nhanh=20gi=E1=BB=9D=20t=E1=BA=ADp=207:00,=201?=
  =?UTF-8?q?4:00,=2017:00;=20gi=E1=BB=9D=20=C4=83n=20t=E1=BB=B1=20t=C3=ADnh?=
  =?UTF-8?q?=20l=E1=BA=A1i?=
@@ -46451,7 +46451,7 @@ index 00433cf2..ac3bb8e4 100644
 From da51b82398856be0f2d66761aebb2f1e256af2f1 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Mon, 21 Dec 2026 01:30:57 +0700
-Subject: [PATCH 42/43] =?UTF-8?q?Th=E1=BB=B1c=20=C4=91=C6=A1n:=20m=C3=B3n?=
+Subject: [PATCH 42/44] =?UTF-8?q?Th=E1=BB=B1c=20=C4=91=C6=A1n:=20m=C3=B3n?=
  =?UTF-8?q?=20=C4=83n=20Vi=E1=BB=87t=20k=C3=A8m=20c=C3=A1ch=20n=E1=BA=A5u,?=
  =?UTF-8?q?=20d=E1=BA=A7u=20v=C3=A0=20nguy=C3=AAn=20li=E1=BB=87u=20ph?=
  =?UTF-8?q?=E1=BB=A5=20t=C3=ADnh=20v=C3=A0o=20macro,=20th=C3=AAm=20=C4=91?=
@@ -47035,7 +47035,7 @@ index ac3bb8e4..c0348d82 100644
 From 15b038ef83505f1c4d3b22e1cd35b1ce7bd97938 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Mon, 21 Dec 2026 01:31:24 +0700
-Subject: [PATCH 43/43] =?UTF-8?q?S=E1=BB=ADa=20m=E1=BA=B9o=20s=E1=BB=AFa?=
+Subject: [PATCH 43/44] =?UTF-8?q?S=E1=BB=ADa=20m=E1=BA=B9o=20s=E1=BB=AFa?=
  =?UTF-8?q?=20chua=20tr=C6=B0=E1=BB=9Bc=20ng=E1=BB=A7?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -47058,6 +47058,233 @@ index 1b851e38..32b3dd11 100644
    'd-whey': [D('whey', 'Whey lắc với nước hoặc sữa', [], 1, ['1 muỗng whey với 250–300 ml nước lạnh hoặc sữa tươi không đường, lắc đều.'], null)],
    's-yen-mach': [D('chao', 'Cháo yến mạch', [], 10, ['Nấu yến mạch với nước (hoặc sữa) gấp 4 lần, lửa nhỏ 5 phút, khuấy đều.', 'Ăn kèm trái cây.'], 'Yến mạch nhiều chất xơ hòa tan.')],
  }
+-- 
+2.43.0
+
+
+From 76c3854c3c1b05b71b51a3293251a4a8b533f102 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Mon, 21 Dec 2026 01:36:14 +0700
+Subject: [PATCH 44/44] =?UTF-8?q?Th=E1=BB=B1c=20=C4=91=C6=A1n:=20danh=20s?=
+ =?UTF-8?q?=C3=A1ch=20c=E1=BA=A7n=20mua=20trong=20ng=C3=A0y;=20gi=E1=BB=AF?=
+ =?UTF-8?q?=20th=E1=BB=B1c=20=C4=91=C6=A1n=20khi=20=C4=91=E1=BB=95i=20ng?=
+ =?UTF-8?q?=C3=A0y=20t=E1=BA=ADp=20hay=20=C4=91=C3=A1nh=20d=E1=BA=A5u?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+---
+ frontend/src/lib/shopping.js      | 70 +++++++++++++++++++++++++++++++
+ frontend/src/lib/shopping.test.js | 35 ++++++++++++++++
+ frontend/src/views/Nutrition.css  | 11 +++++
+ frontend/src/views/Nutrition.jsx  | 35 +++++++++++++++-
+ 4 files changed, 150 insertions(+), 1 deletion(-)
+ create mode 100644 frontend/src/lib/shopping.js
+ create mode 100644 frontend/src/lib/shopping.test.js
+
+diff --git a/frontend/src/lib/shopping.js b/frontend/src/lib/shopping.js
+new file mode 100644
+index 00000000..c9e725df
+--- /dev/null
++++ b/frontend/src/lib/shopping.js
+@@ -0,0 +1,70 @@
++// What a day's menu needs from the market (wrupni.ls, personal build). The menu weighs food the
++// way the plan does, cooked; the list turns it back into what is bought: raw meat and fish,
++// uncooked rice, whole vegetables, eggs by the egg. Ratios are the usual cooking yields (USDA
++// retention tables, rounded): meat and fish lose a fifth to a third of their weight, rice takes up
++// about one and a half times its weight in water, vegetables and roots lose a little to peeling.
++
++// raw = cooked × ratio, and the shelf it sits on.
++const RAW = {
++  's-uc-ga-chin': [1.35, 'protein', 'Ức gà'], 'c-dui-ga': [1.35, 'protein', 'Đùi gà bỏ da'], 'c-bo': [1.4, 'protein', 'Thịt bò nạc'],
++  'c-than-heo': [1.35, 'protein', 'Thăn heo'], 'c-ca-nuc': [1.25, 'protein', 'Cá nục (phần thịt)'], 'c-ca-thu': [1.25, 'protein', 'Cá thu (khúc)'],
++  'c-ca-moi': [1.25, 'protein', 'Cá mòi (phần thịt)'], 'c-ca-hoi': [1.25, 'protein', 'Cá hồi phi lê'], 'c-tom': [1.3, 'protein', 'Tôm (đã bóc)'],
++  'c-muc': [1.3, 'protein', 'Mực'], 's-dau-phu': [1, 'protein', 'Đậu phụ'],
++  's-com': [1 / 2.6, 'carb', 'Gạo trắng'], 'c-gao-lut': [1 / 2.7, 'carb', 'Gạo lứt'], 's-yen-mach': [1, 'carb', 'Yến mạch'],
++  's-khoai-lang': [1.1, 'carb', 'Khoai lang'], 's-khoai-tay': [1.1, 'carb', 'Khoai tây'], 'c-bi-do': [1.15, 'veg', 'Bí đỏ'],
++}
++const SHELF = [
++  { id: 'protein', label: 'Thịt, cá, trứng, đậu' },
++  { id: 'carb', label: 'Gạo, khoai' },
++  { id: 'veg', label: 'Rau củ' },
++  { id: 'fruit', label: 'Trái cây' },
++  { id: 'other', label: 'Khác' },
++]
++const FRUIT = new Set(['c-oi', 's-tao', 'c-kiwi', 'c-cam', 'c-dua', 'c-du-du', 'c-thanh-long', 'c-dau-tay', 's-chuoi', 'c-luu', 'c-viet-quat'])
++const VEG = new Set(['c-cai-thia', 'c-cai-bo-xoi', 's-bong-cai', 'c-ca-rot', 'c-cu-cai', 'c-ca-chua', 'c-ot-chuong', 'c-nam', 'c-ca-tim', 'c-cu-den', 'c-hanh-tay'])
++const plain = n => n.replace(/ \((chín|luộc|sống)\)/, '').replace(/ \(1 muỗng 30 g\)/, '')
++
++// Seasonings each dish asks for, by what its steps name.
++const SEASON = [['tỏi', 'Tỏi'], ['hành tím', 'Hành tím'], ['hành lá', 'Hành lá'], ['gừng', 'Gừng'], ['sả', 'Sả'], ['nghệ', 'Nghệ'], ['tiêu', 'Tiêu'],
++  ['chanh', 'Chanh'], ['ớt', 'Ớt'], ['nước mắm', 'Nước mắm'], ['xì dầu', 'Xì dầu'], ['dầu hào', 'Dầu hào'], ['ngò', 'Ngò'], ['me', 'Me'], ['cần tây', 'Cần tây'], ['lá chanh', 'Lá chanh']]
++
++/**
++ * The day's shopping list from a menu (lib/nutrition-plan.js buildMenu): one line per food, raw
++ * amounts summed over every dish, grouped by shelf; plus the seasonings the dishes call for.
++ * Returns { shelves: [{ id, label, items: [{ id, name, g, text }] }], seasonings: [name] }.
++ */
++export function shoppingList(menu) {
++  const by = new Map()
++  const steps = []
++  for (const meal of menu.meals) for (const d of meal.dishes || []) {
++    if (d.method) steps.push(...d.method.steps, d.method.name)
++    for (const i of [...d.items, ...d.extras]) {
++      const f = i.food
++      const cur = by.get(f.id) || { food: f, cooked: 0, count: 0, serving: 0 }
++      if (i.count) cur.count += i.count
++      else if (f.by === 'serving') cur.serving += i.qty
++      else cur.cooked += i.qty
++      by.set(f.id, cur)
++    }
++  }
++  const shelves = SHELF.map(s => ({ ...s, items: [] }))
++  for (const [id, x] of by) {
++    const raw = RAW[id]
++    const shelf = raw ? raw[1] : id === 's-trung' ? 'protein' : FRUIT.has(id) ? 'fruit' : VEG.has(id) ? 'veg' : 'other'
++    const name = raw ? raw[2] : plain(x.food.name)
++    let text, g = 0
++    if (x.count) text = x.count + ' quả'
++    else if (x.serving) text = x.serving + ' ' + (x.food.unit || 'suất')
++    else {
++      g = Math.round((x.cooked * (raw ? raw[0] : VEG.has(id) ? 1.1 : 1)) / 5) * 5
++      // By the piece when the food knows its size (fruit, tomatoes, peppers): "2 quả (200 g)".
++      const each = x.food.unitG
++      text = each && x.food.unit === 'quả' ? Math.max(1, Math.round(g / each)) + ' quả (' + g + ' g)' : g + ' g'
++    }
++    shelves.find(s => s.id === shelf).items.push({ id, name, g, text })
++  }
++  for (const s of shelves) s.items.sort((a, b) => b.g - a.g || a.name.localeCompare(b.name, 'vi'))
++  const words = steps.join(' ').toLowerCase()
++  const seasonings = SEASON.filter(([w]) => new RegExp('(^|[^\\p{L}])' + w + '($|[^\\p{L}])', 'u').test(words)).map(([, n]) => n)
++  return { shelves: shelves.filter(s => s.items.length), seasonings }
++}
+diff --git a/frontend/src/lib/shopping.test.js b/frontend/src/lib/shopping.test.js
+new file mode 100644
+index 00000000..75d09e36
+--- /dev/null
++++ b/frontend/src/lib/shopping.test.js
+@@ -0,0 +1,35 @@
++import { describe, it, expect } from 'vitest'
++import { FOODS } from './nutrition.js'
++import { planGoal, buildMenu } from './nutrition-plan.js'
++import { shoppingList } from './shopping.js'
++
++const goal = planGoal({ sex: 'male', kg: 70, cm: 175, age: 20, steps: 9000, phase: 'lean' })
++const menu = seed => buildMenu({ goal, kind: 'bulk', kg: 70, seed, foods: FOODS })
++
++describe('shopping list', () => {
++  it('has one line per food, every food of the menu on it', () => {
++    for (const seed of [1, 2, 3, 4]) {
++      const m = menu(seed)
++      const list = shoppingList(m)
++      const ids = list.shelves.flatMap(s => s.items.map(i => i.id))
++      expect(new Set(ids).size).toBe(ids.length)
++      for (const i of m.meals.flatMap(x => x.items)) expect(ids, i.food.id).toContain(i.food.id)
++    }
++  })
++  it('turns cooked weights back into what is bought', () => {
++    const m = { meals: [{ dishes: [
++      { method: { name: 'Ức gà luộc', steps: ['Luộc với gừng, hành lá.'] }, items: [{ food: FOODS.find(f => f.id === 's-uc-ga-chin'), qty: 100 }], extras: [] },
++      { method: null, items: [{ food: FOODS.find(f => f.id === 's-com'), qty: 260 }], extras: [] },
++      { method: null, items: [{ food: FOODS.find(f => f.id === 's-trung'), qty: 150, count: 3 }], extras: [] },
++      { method: { name: 'Rau xào tỏi', steps: ['Phi thơm tỏi.'] }, items: [{ food: FOODS.find(f => f.id === 'c-ca-chua'), qty: 100 }], extras: [{ food: FOODS.find(f => f.id === 'c-ca-chua'), qty: 100 }, { food: FOODS.find(f => f.id === 's-dau'), qty: 5 }] },
++    ] }] }
++    const list = shoppingList(m)
++    const line = id => list.shelves.flatMap(s => s.items).find(i => i.id === id)
++    expect(line('s-uc-ga-chin').text).toBe('135 g')
++    expect(line('s-com')).toMatchObject({ name: 'Gạo trắng', text: '100 g' })
++    expect(line('s-trung').text).toBe('3 quả')
++    expect(line('c-ca-chua').text).toBe('2 quả (220 g)') // the dish's tomato and the sauce's, summed
++    expect(list.seasonings).toEqual(expect.arrayContaining(['Tỏi', 'Gừng', 'Hành lá']))
++    expect(list.shelves.map(s => s.id)).toEqual(['protein', 'carb', 'veg', 'other'])
++  })
++})
+diff --git a/frontend/src/views/Nutrition.css b/frontend/src/views/Nutrition.css
+index 7df764f6..21c50d0f 100644
+--- a/frontend/src/views/Nutrition.css
++++ b/frontend/src/views/Nutrition.css
+@@ -125,3 +125,14 @@
+ .np-ways { margin-top: 12px }
+ .np-ing { margin: 6px 0 10px; padding-inline-start: 18px; display: grid; gap: 4px; line-height: 1.45 }
+ .np-steps { margin: 6px 0 12px; padding-inline-start: 20px; display: grid; gap: 6px; line-height: 1.5 }
++.np-shop { margin: 12px 0 14px; padding: 10px 12px 8px; border-radius: 14px; background: rgba(127,127,127,.12) }
++.np-shop-h { display: flex; justify-content: space-between; align-items: center; width: 100%; background: none; border: 0; padding: 2px 0; color: var(--label); font: inherit; font-weight: 600 }
++.np-shop-h > span { display: inline-flex; align-items: center; gap: 6px }
++.np-shelf { margin-top: 8px }
++.np-shelf-t { margin: 4px 0 2px }
++.np-buy { display: grid; grid-template-columns: 20px 1fr auto; align-items: center; gap: 10px; width: 100%; padding: 7px 0; background: none; border: 0; border-top: 0.5px solid var(--sep); color: var(--label); font: inherit; text-align: start }
++.np-box { width: 20px; height: 20px; border-radius: 6px; box-shadow: inset 0 0 0 1.5px var(--label-3); display: grid; place-items: center; color: var(--on-acc, #fff) }
++.np-buy.done .np-box { background: var(--acc); box-shadow: none }
++.np-buy.done .np-buy-n, .np-buy.done .np-buy-q { color: var(--label-3); text-decoration: line-through }
++.np-buy-q { font-weight: 600; font-variant-numeric: tabular-nums }
++.np-season { margin-top: 8px; line-height: 1.45 }
+diff --git a/frontend/src/views/Nutrition.jsx b/frontend/src/views/Nutrition.jsx
+index c0348d82..7056ba37 100644
+--- a/frontend/src/views/Nutrition.jsx
++++ b/frontend/src/views/Nutrition.jsx
+@@ -18,6 +18,7 @@ import { AI_PROVIDERS, aiConfig, saveAiConfig, readLabel, photoToJpeg, testKey }
+ import { cleanCode, ownFoodFor, lookupOff, validGtin } from '../lib/barcode-food.js'
+ import { FOOD_GROUPS, PHASES, MACRO_RANGES, phaseOf, planGoal, levelForSteps, clampDelta, rateOf, phaseAdvice, weeklyCheck, adjustGoal, buildMenu, menuQty, mealTimes, mealLabel, DEFAULT_TIMES, seedIndex } from '../lib/nutrition-plan.js'
+ import { methodsFor } from '../lib/dishes.js'
++import { shoppingList } from '../lib/shopping.js'
+ import { latestInbody } from '../lib/inbody.js'
+ import { addWeighIn, timeOf } from '../lib/weigh-ins.js'
+ import CameraScan from '../components/CameraScan.jsx'
+@@ -646,7 +647,7 @@ function saveMenuState(iso, patch) {
+   update(s => {
+     const n = withNutri(s)
+     const all = { ...(n.menus || {}) }
+-    all[iso] = { seed: 1, train: true, swaps: {}, ...(all[iso] || {}), ...patch }
++    all[iso] = { seed: seedFor(iso), train: true, swaps: {}, ...(all[iso] || {}), ...patch }
+     n.menus = Object.fromEntries(Object.entries(all).sort(([a], [b]) => (a < b ? 1 : -1)).slice(0, 21))
+   })
+ }
+@@ -718,6 +719,7 @@ function MenuSheet({ day, close }) {
+     <h3>Thực đơn {dayLabel(day).toLowerCase()}</h3>
+     <div className="muted small">Dựa trên danh sách thực phẩm của giáo án, khối lượng đồ đã nấu chín. Bấm vào tên món để xem cách nấu; nút mũi tên bên phải để đổi sang món khác.</div>
+     <div style={{ height: 10 }} />
++    <Shopping day={day} menu={menu} ms={ms} />
+     <Segmented options={[{ value: true, label: 'Ngày tập' }, { value: false, label: 'Ngày nghỉ' }]} value={train} onChange={v => saveMenuState(day, { train: v })} />
+     {train && <div className="np-train">
+       <div className="small dim">Giờ tập hôm nay</div>
+@@ -771,6 +773,37 @@ function MenuSheet({ day, close }) {
+ }
+ export const menuSheet = day => ui().openSheet(close => <MenuSheet day={day} close={close} />)
+ 
++/* ---------------- what to buy ---------------- */
++
++// The day's shopping list, at the top of the menu: raw amounts, ticked off as they are bought
++// (S.nutri.menus[iso].bought). Folded once everything is ticked.
++function Shopping({ day, menu, ms }) {
++  const list = shoppingList(menu)
++  const bought = new Set(ms.bought || [])
++  const all = list.shelves.flatMap(s => s.items)
++  const left = all.filter(i => !bought.has(i.id)).length
++  const [open, setOpen] = useState(true)
++  const tick = id => saveMenuState(day, { bought: bought.has(id) ? [...bought].filter(x => x !== id) : [...bought, id] })
++  return <div className="np-shop">
++    <button className="np-shop-h" onClick={() => setOpen(!open)} aria-expanded={open}>
++      <span><Icon name="list" size={16} /> Cần mua {dayLabel(day).toLowerCase()}</span>
++      <span className="small dim">{left ? left + '/' + all.length + ' món' : 'Đã mua đủ'} <Icon name={open ? 'chevronUp' : 'chevronDown'} size={14} /></span>
++    </button>
++    {open && <>
++      {list.shelves.map(s => <div key={s.id} className="np-shelf">
++        <div className="small dim np-shelf-t">{s.label}</div>
++        {s.items.map(i => <button key={i.id} className={'np-buy' + (bought.has(i.id) ? ' done' : '')} onClick={() => tick(i.id)} aria-pressed={bought.has(i.id)}>
++          <span className="np-box">{bought.has(i.id) && <Icon name="check" size={12} />}</span>
++          <span className="np-buy-n">{i.name}</span><span className="np-buy-q">{i.text}</span>
++        </button>)}
++      </div>)}
++      {list.seasonings.length > 0 && <div className="small dim np-season">Gia vị: {list.seasonings.join(', ').toLowerCase().replace(/^./, c => c.toUpperCase())}.</div>}
++      <div className="small dim np-season">Khối lượng sống, đã tính phần hao khi nấu. Cá nguyên con hoặc gà còn xương thì mua thêm khoảng một nửa.</div>
++      {bought.size > 0 && <button className="np-log small" onClick={() => saveMenuState(day, { bought: [] })}>Bỏ đánh dấu tất cả</button>}
++    </>}
++  </div>
++}
++
+ /* ---------------- how to cook a dish ---------------- */
+ 
+ function Recipe({ day, mealId, dishKey, close }) {
 -- 
 2.43.0
 
