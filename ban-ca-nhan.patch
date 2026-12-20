@@ -1,7 +1,7 @@
 From 92eb51501b89951eee0f26803ac469648077144d Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 13:47:58 +0700
-Subject: [PATCH 01/35] =?UTF-8?q?B=E1=BA=A3n=20c=C3=A1=20nh=C3=A2n=20ch?=
+Subject: [PATCH 01/36] =?UTF-8?q?B=E1=BA=A3n=20c=C3=A1=20nh=C3=A2n=20ch?=
  =?UTF-8?q?=E1=BA=A1y=20trong=20tr=C3=ACnh=20duy=E1=BB=87t:=20theme=20theo?=
  =?UTF-8?q?=20h=E1=BB=87=20th=E1=BB=91ng,=20m=C3=A0u=20nh=E1=BA=A5n=20?=
  =?UTF-8?q?=C4=91=E1=BB=8F=20neon,=20ti=E1=BA=BFng=20Vi=E1=BB=87t?=
@@ -431,7 +431,7 @@ index f939a8d4..baee96da 100644
 From 07671d6313a76dcadfa9c8fd9e94b13ac4068c43 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 14:42:40 +0700
-Subject: [PATCH 02/35] =?UTF-8?q?B=C3=A1nh=20xe=20m=C3=A0u,=20ki=E1=BB=83u?=
+Subject: [PATCH 02/36] =?UTF-8?q?B=C3=A1nh=20xe=20m=C3=A0u,=20ki=E1=BB=83u?=
  =?UTF-8?q?=20Neon,=20theme=20N=C4=83m=20m=E1=BB=9Bi,=20T=E1=BA=BFt=20v?=
  =?UTF-8?q?=C3=A0=20b=E1=BB=91n=20m=C3=B9a?=
 MIME-Version: 1.0
@@ -1691,7 +1691,7 @@ index baee96da..8dd5b26c 100644
 From 03e934711079e67d41144964c67405b93e353614 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 15:35:25 +0700
-Subject: [PATCH 03/35] =?UTF-8?q?wrupni.ls:=20t=C3=AAn=20v=C3=A0=20logo=20?=
+Subject: [PATCH 03/36] =?UTF-8?q?wrupni.ls:=20t=C3=AAn=20v=C3=A0=20logo=20?=
  =?UTF-8?q?m=E1=BB=9Bi,=20intro=20m=E1=BB=9F=20app=20v=C3=A0=20c=E1=BA=A3n?=
  =?UTF-8?q?h=20n=E1=BB=81n=20theo=20ng=C3=A0y=20l=E1=BB=85,=20m=C3=B9a?=
 MIME-Version: 1.0
@@ -6885,7 +6885,7 @@ index 8dd5b26c..bd94a417 100644
 From 645dcb05faa5eceb7189dbd4c8a3a744b5ef9fea Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 15:48:38 +0700
-Subject: [PATCH 04/35] =?UTF-8?q?V=E1=BA=BD=20l=E1=BA=A1i=208=20c=E1=BA=A3?=
+Subject: [PATCH 04/36] =?UTF-8?q?V=E1=BA=BD=20l=E1=BA=A1i=208=20c=E1=BA=A3?=
  =?UTF-8?q?nh=20theo=20=C3=BD=20t=C6=B0=E1=BB=9Fng=20ri=C3=AAng:=20v=C6=B0?=
  =?UTF-8?q?=E1=BB=9Dn=20th=C6=B0=E1=BB=A3ng,=20bi=E1=BB=83n=20Vi=E1=BB=87t?=
  =?UTF-8?q?,=20H=E1=BB=93=20T=C3=A2y,=20Sa=20Pa,=20dinh=20th=E1=BB=B1=20ma?=
@@ -7856,7 +7856,7 @@ index 547fa02c..31995f24 100644
 From 0e081f65c71e06b062b9bb311357c2f9b180c10f Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 15:51:19 +0700
-Subject: [PATCH 05/35] =?UTF-8?q?B=E1=BB=8F=20d=C3=B2ng=20ch=E1=BB=AF=20nh?=
+Subject: [PATCH 05/36] =?UTF-8?q?B=E1=BB=8F=20d=C3=B2ng=20ch=E1=BB=AF=20nh?=
  =?UTF-8?q?=E1=BB=8F=20d=C6=B0=E1=BB=9Bi=20logo=20trong=20intro?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -7894,7 +7894,7 @@ index 88c9c45c..18832c3b 100644
 From bdc482b908729d0a387390ee13da661ace4b4a2c Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 15:54:23 +0700
-Subject: [PATCH 06/35] =?UTF-8?q?Theme=2020/10=20Ng=C3=A0y=20Ph=E1=BB=A5?=
+Subject: [PATCH 06/36] =?UTF-8?q?Theme=2020/10=20Ng=C3=A0y=20Ph=E1=BB=A5?=
  =?UTF-8?q?=20n=E1=BB=AF=20Vi=E1=BB=87t=20Nam=20v=C3=A0=2020/11=20Ng=C3=A0?=
  =?UTF-8?q?y=20Nh=C3=A0=20gi=C3=A1o=20Vi=E1=BB=87t=20Nam?=
 MIME-Version: 1.0
@@ -8273,7 +8273,7 @@ index 00000000..87124076
 From 0e10045f28cba51426b6c7d8f9283b80eacd5a8e Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 15:59:34 +0700
-Subject: [PATCH 07/35] =?UTF-8?q?M=C3=B9a=20xu=C3=A2n=20d=C3=B9ng=20?=
+Subject: [PATCH 07/36] =?UTF-8?q?M=C3=B9a=20xu=C3=A2n=20d=C3=B9ng=20?=
  =?UTF-8?q?=E1=BA=A3nh=20Nano=20Banana=20v=E1=BB=9Bi=20l=E1=BB=9Bp=20neon:?=
  =?UTF-8?q?=20gi=C3=A0n=20t=E1=BA=A1,=20b=C3=A1nh=20t=E1=BA=A1,=20bi?=
  =?UTF-8?q?=E1=BB=83n=20hoa=20=C4=91=C3=A0o,=20di=E1=BB=81u,=20d=C3=A2y=20?=
@@ -11415,7 +11415,7 @@ index 3e042427..cd0ca707 100644
 From 5fe4e616197abbf19ccee5a40381886bf68adc2b Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:00:42 +0700
-Subject: [PATCH 08/35] =?UTF-8?q?Revert=20"M=C3=B9a=20xu=C3=A2n=20d=C3=B9n?=
+Subject: [PATCH 08/36] =?UTF-8?q?Revert=20"M=C3=B9a=20xu=C3=A2n=20d=C3=B9n?=
  =?UTF-8?q?g=20=E1=BA=A3nh=20Nano=20Banana=20v=E1=BB=9Bi=20l=E1=BB=9Bp=20n?=
  =?UTF-8?q?eon:=20gi=C3=A0n=20t=E1=BA=A1,=20b=C3=A1nh=20t=E1=BA=A1,=20bi?=
  =?UTF-8?q?=E1=BB=83n=20hoa=20=C4=91=C3=A0o,=20di=E1=BB=81u,=20d=C3=A2y=20?=
@@ -14559,7 +14559,7 @@ index cd0ca707..3e042427 100644
 From 9dca5dc3643fbff89be0869aa01d0385ce50b5fa Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:03:45 +0700
-Subject: [PATCH 09/35] =?UTF-8?q?Ph=C3=A1o=20hoa=20b=E1=BA=AFn=20t?=
+Subject: [PATCH 09/36] =?UTF-8?q?Ph=C3=A1o=20hoa=20b=E1=BA=AFn=20t?=
  =?UTF-8?q?=E1=BB=AB=20d=C6=B0=E1=BB=9Bi=20l=C3=AAn=20r=E1=BB=93i=20m?=
  =?UTF-8?q?=E1=BB=9Bi=20n=E1=BB=95,=20c=C3=B3=20ch=E1=BB=9Bp=20s=C3=A1ng?=
 MIME-Version: 1.0
@@ -14647,7 +14647,7 @@ index 3e042427..974eea86 100644
 From 2fb4dc0e555c2840cd6660511b77100a80849fe4 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:27:32 +0700
-Subject: [PATCH 10/35] =?UTF-8?q?C=E1=BA=A3nh=20s=E1=BB=91ng=20=C4=91?=
+Subject: [PATCH 10/36] =?UTF-8?q?C=E1=BA=A3nh=20s=E1=BB=91ng=20=C4=91?=
  =?UTF-8?q?=E1=BB=99ng:=20nh=C3=A2n=20v=E1=BA=ADt,=20th=C3=BA,=20gi=C3=B3,?=
  =?UTF-8?q?=20c=E1=BB=B1c=20quang,=20=C4=91=C3=B2=20s=C3=B4ng=20H=C6=B0?=
  =?UTF-8?q?=C6=A1ng,=20thu=20Hu=E1=BA=BF/H=C3=A0=20N=E1=BB=99i=20lu=C3=A2n?=
@@ -16175,7 +16175,7 @@ index 974eea86..43de8075 100644
 From 7e1b897a8c54c831f5a7d2ac04f719ee1dbfb194 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:40:20 +0700
-Subject: [PATCH 11/35] =?UTF-8?q?C=E1=BA=ADp=20nh=E1=BA=ADt=20ki=E1=BB=83m?=
+Subject: [PATCH 11/36] =?UTF-8?q?C=E1=BA=ADp=20nh=E1=BA=ADt=20ki=E1=BB=83m?=
  =?UTF-8?q?=20tra=20theo=20t=C3=AAn=20wrupni.ls?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -16237,7 +16237,7 @@ index af0385dd..1f0cb6f3 100644
 From e43c620445b336584841bfffb8180f4e63ac209a Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:41:55 +0700
-Subject: [PATCH 12/35] =?UTF-8?q?Halloween:=20ph=C3=B9=20th=E1=BB=A7y=20ba?=
+Subject: [PATCH 12/36] =?UTF-8?q?Halloween:=20ph=C3=B9=20th=E1=BB=A7y=20ba?=
  =?UTF-8?q?y=20=C4=91=C3=BAng=20chi=E1=BB=81u,=20v=E1=BB=87t=20kh=C3=B3i?=
  =?UTF-8?q?=20sau=20ch=E1=BB=95i,=20kh=C3=B3i=20m=E1=BB=8Fng=20tr=C3=B4i?=
  =?UTF-8?q?=20v=C3=A0=20cu=E1=BB=99n=20l=C3=AAn?=
@@ -16314,7 +16314,7 @@ index 43de8075..208b84ca 100644
 From 56d30504d4f4c73eae480eb2a230322fcb4146ed Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:42:29 +0700
-Subject: [PATCH 13/35] =?UTF-8?q?Ruy=20b=C4=83ng=20m=C3=B9a=20thu=20ch?=
+Subject: [PATCH 13/36] =?UTF-8?q?Ruy=20b=C4=83ng=20m=C3=B9a=20thu=20ch?=
  =?UTF-8?q?=E1=BB=89=20ghi=20M=C3=99A=20THU?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -16351,7 +16351,7 @@ index 6484295b..d8bad691 100644
 From 6eb1a9fd19248d855e355eef9dec0c7e332ff231 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:45:42 +0700
-Subject: [PATCH 14/35] =?UTF-8?q?Halloween:=20kh=C3=B3i=20xanh=20l=C3=A1,?=
+Subject: [PATCH 14/36] =?UTF-8?q?Halloween:=20kh=C3=B3i=20xanh=20l=C3=A1,?=
  =?UTF-8?q?=20d=C3=A0y,=20bay=20s=C3=A1t=20m=E1=BA=B7t=20=C4=91=E1=BA=A5t?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -16431,7 +16431,7 @@ index d0fd4bea..8b505ee7 100644
 From f8fcf9f48e5d8e690fd03dc1cf462fcf70a931cb Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:56:22 +0700
-Subject: [PATCH 15/35] =?UTF-8?q?20/11:=20l=E1=BB=9Bp=20h=E1=BB=8Dc=20nh?=
+Subject: [PATCH 15/36] =?UTF-8?q?20/11:=20l=E1=BB=9Bp=20h=E1=BB=8Dc=20nh?=
  =?UTF-8?q?=C3=ACn=20t=E1=BB=AB=20cu=E1=BB=91i=20l=E1=BB=9Bp,=20c=C3=B4=20?=
  =?UTF-8?q?gi=C3=A1o=20tr=C3=AAn=20b=E1=BB=A5c=20ch=E1=BB=89=20b=E1=BA=A3n?=
  =?UTF-8?q?g,=20h=E1=BB=8Dc=20sinh=20qu=C3=A0ng=20kh=C4=83n=20=C4=91?=
@@ -16623,7 +16623,7 @@ index 208b84ca..111da838 100644
 From 2485abf7c719398c37cf856103bd5a44545984e0 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 17:21:45 +0700
-Subject: [PATCH 16/35] =?UTF-8?q?Ng=C3=A0y=20l=E1=BB=85=20ch=E1=BB=89=20hi?=
+Subject: [PATCH 16/36] =?UTF-8?q?Ng=C3=A0y=20l=E1=BB=85=20ch=E1=BB=89=20hi?=
  =?UTF-8?q?=E1=BB=87n=20t=E1=BB=AB=201=20ng=C3=A0y=20tr=C6=B0=E1=BB=9Bc=20?=
  =?UTF-8?q?=C4=91=E1=BA=BFn=201=20ng=C3=A0y=20sau?=
 MIME-Version: 1.0
@@ -16755,7 +16755,7 @@ index 68e4c1fc..a50a2cae 100644
 From 76611528797b85ae0ef71eff6806eacc7e587cad Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 17:25:31 +0700
-Subject: [PATCH 17/35] =?UTF-8?q?T=E1=BB=B1=20t=E1=BA=A3i=20l=E1=BA=A1i=20?=
+Subject: [PATCH 17/36] =?UTF-8?q?T=E1=BB=B1=20t=E1=BA=A3i=20l=E1=BA=A1i=20?=
  =?UTF-8?q?m=E1=BB=99t=20l=E1=BA=A7n=20khi=20c=C3=B3=20b=E1=BA=A3n=20m?=
  =?UTF-8?q?=E1=BB=9Bi=20l=C3=BAc=20v=E1=BB=ABa=20m=E1=BB=9F=20app?=
 MIME-Version: 1.0
@@ -16800,7 +16800,7 @@ index 1f045141..75a41e50 100644
 From aadfbb251dba8580f1f866201db6261542ea3da0 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 17:26:19 +0700
-Subject: [PATCH 18/35] =?UTF-8?q?Ng=C3=A0y=20l=E1=BB=85=20hi=E1=BB=87n=20t?=
+Subject: [PATCH 18/36] =?UTF-8?q?Ng=C3=A0y=20l=E1=BB=85=20hi=E1=BB=87n=20t?=
  =?UTF-8?q?=E1=BB=AB=203=20ng=C3=A0y=20tr=C6=B0=E1=BB=9Bc=20=C4=91?=
  =?UTF-8?q?=E1=BA=BFn=203=20ng=C3=A0y=20sau?=
 MIME-Version: 1.0
@@ -16924,7 +16924,7 @@ index a50a2cae..33aa673d 100644
 From 9d95e66d78fc54e7d7f8519877a95e64c4ac4f5a Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 18:28:41 +0700
-Subject: [PATCH 19/35] =?UTF-8?q?Dinh=20d=C6=B0=E1=BB=A1ng:=20kcal=20v?=
+Subject: [PATCH 19/36] =?UTF-8?q?Dinh=20d=C6=B0=E1=BB=A1ng:=20kcal=20v?=
  =?UTF-8?q?=C3=A0=20macro=20theo=20b=E1=BB=AFa,=20m=C3=B3n=20Vi=E1=BB=87t,?=
  =?UTF-8?q?=20m=C3=B3n=20c=E1=BB=A7a=20t=C3=B4i,=20m=E1=BB=A5c=20ti=C3=AAu?=
 MIME-Version: 1.0
@@ -17705,7 +17705,7 @@ index 00000000..adb2280d
 From 159ffc19de269bb2e51ffdd7c72b0aafbebe6fde Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 18:40:07 +0700
-Subject: [PATCH 20/35] =?UTF-8?q?T=C4=83ng=20ti=E1=BA=BFn=20k=C3=A9p=20?=
+Subject: [PATCH 20/36] =?UTF-8?q?T=C4=83ng=20ti=E1=BA=BFn=20k=C3=A9p=20?=
  =?UTF-8?q?=C4=91=E1=BB=81u=20=C4=91=E1=BA=B7n:=20gi=E1=BB=AF=20m=E1=BB=97?=
  =?UTF-8?q?i=20m=E1=BB=A9c=20N=20bu=E1=BB=95i?=
 MIME-Version: 1.0
@@ -18239,7 +18239,7 @@ index bd94a417..487d0cb3 100644
 From 440df77de547010a451be6599fecf0421c64e23d Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 19:34:48 +0700
-Subject: [PATCH 21/35] =?UTF-8?q?Dinh=20d=C6=B0=E1=BB=A1ng:=20ch=E1=BB=A5p?=
+Subject: [PATCH 21/36] =?UTF-8?q?Dinh=20d=C6=B0=E1=BB=A1ng:=20ch=E1=BB=A5p?=
  =?UTF-8?q?=20b=E1=BA=A3ng=20dinh=20d=C6=B0=E1=BB=A1ng,=20AI=20=C4=91?=
  =?UTF-8?q?=E1=BB=8Dc=20nh=C3=A3n=20(Gemini=20ho=E1=BA=B7c=20Claude,=20kh?=
  =?UTF-8?q?=C3=B3a=20c=E1=BB=A7a=20ng=C6=B0=E1=BB=9Di=20d=C3=B9ng)?=
@@ -18697,7 +18697,7 @@ index adb2280d..10874b82 100644
 From a133523ff43236d41aaf3344bad001add8605981 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 19:50:53 +0700
-Subject: [PATCH 22/35] =?UTF-8?q?N=C3=BAt=20ch=E1=BB=A5p=20nh=C3=A3n=20tr?=
+Subject: [PATCH 22/36] =?UTF-8?q?N=C3=BAt=20ch=E1=BB=A5p=20nh=C3=A3n=20tr?=
  =?UTF-8?q?=C3=AAn=20trang=20Dinh=20d=C6=B0=E1=BB=A1ng;=20m=E1=BB=9F=20?=
  =?UTF-8?q?=E1=BA=A3nh=20ch=E1=BA=AFc=20ch=E1=BA=AFn=20h=C6=A1n=20tr=C3=AA?=
  =?UTF-8?q?n=20iPhone?=
@@ -18752,7 +18752,7 @@ index 10874b82..e7abf739 100644
 From 99e106a97cc6b8bd3549a9955df2ac89e66b31e5 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 19:55:46 +0700
-Subject: [PATCH 23/35] =?UTF-8?q?AI=20=C4=91=E1=BB=8Dc=20nh=C3=A3n:=20hi?=
+Subject: [PATCH 23/36] =?UTF-8?q?AI=20=C4=91=E1=BB=8Dc=20nh=C3=A3n:=20hi?=
  =?UTF-8?q?=E1=BB=87n=20l=C3=BD=20do=20l=E1=BB=97i=20th=E1=BA=ADt,=20n?=
  =?UTF-8?q?=C3=BAt=20ki=E1=BB=83m=20tra=20kh=C3=B3a?=
 MIME-Version: 1.0
@@ -18896,7 +18896,7 @@ index e7abf739..499957ff 100644
 From cf81c4eb880e5ef79c5041e624cc23b2268e61e8 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 20:08:54 +0700
-Subject: [PATCH 24/35] =?UTF-8?q?Dinh=20d=C6=B0=E1=BB=A1ng:=20qu=C3=A9t=20?=
+Subject: [PATCH 24/36] =?UTF-8?q?Dinh=20d=C6=B0=E1=BB=A1ng:=20qu=C3=A9t=20?=
  =?UTF-8?q?m=C3=A3=20v=E1=BA=A1ch=20(m=C3=B3n=20c=E1=BB=A7a=20t=C3=B4i,=20?=
  =?UTF-8?q?r=E1=BB=93i=20Open=20Food=20Facts)?=
 MIME-Version: 1.0
@@ -19159,7 +19159,7 @@ index 499957ff..49a71513 100644
 From bfe1f7d5a8cede1b891730548e9f5897f23ba68a Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 20:11:18 +0700
-Subject: [PATCH 25/35] =?UTF-8?q?Bi=E1=BB=83u=20t=C6=B0=E1=BB=A3ng=20m?=
+Subject: [PATCH 25/36] =?UTF-8?q?Bi=E1=BB=83u=20t=C6=B0=E1=BB=A3ng=20m?=
  =?UTF-8?q?=C3=A3=20v=E1=BA=A1ch=20cho=20n=C3=BAt=20qu=C3=A9t?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -19212,7 +19212,7 @@ index 49a71513..cf7cf624 100644
 From c0cf4c6d2e46c5706a64ba06972e5cfde0bd4580 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 20:21:09 +0700
-Subject: [PATCH 26/35] =?UTF-8?q?Nh=E1=BA=ADp=20s=E1=BB=91=20m=C3=A3=20v?=
+Subject: [PATCH 26/36] =?UTF-8?q?Nh=E1=BA=ADp=20s=E1=BB=91=20m=C3=A3=20v?=
  =?UTF-8?q?=E1=BA=A1ch=20b=E1=BA=B1ng=20tay,=20ki=E1=BB=83m=20tra=20ch?=
  =?UTF-8?q?=E1=BB=AF=20s=E1=BB=91=20cu=E1=BB=91i?=
 MIME-Version: 1.0
@@ -19341,7 +19341,7 @@ index cf7cf624..041a743c 100644
 From 5df694c2e27e4e8b8a462122f6a45c6f504f04f4 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 20:58:11 +0700
-Subject: [PATCH 27/35] =?UTF-8?q?InBody;=20=C4=91=E1=BB=8Dc=20nh=C3=A3n=20?=
+Subject: [PATCH 27/36] =?UTF-8?q?InBody;=20=C4=91=E1=BB=8Dc=20nh=C3=A3n=20?=
  =?UTF-8?q?d=C3=B9ng=20chung=20askVision;=20d=E1=BB=8Bch=20m=C3=B4=20t?=
  =?UTF-8?q?=E1=BA=A3=20b=C3=A0i=20t=E1=BA=ADp=20(ti=E1=BA=BFng=20Vi?=
  =?UTF-8?q?=E1=BB=87t,=20=C4=91=E1=BB=A3t=201)?=
@@ -21254,7 +21254,7 @@ index 86c12d82..18523e5b 100644
 From d8348486acab5939349026ce2a8124527f66e8d3 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 21:11:58 +0700
-Subject: [PATCH 28/35] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
+Subject: [PATCH 28/36] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
  =?UTF-8?q?=C3=A0i=20t=E1=BA=ADp:=20t=E1=BA=A1=20=C4=91=C3=B2n,=20t?=
  =?UTF-8?q?=E1=BA=A1=20=C4=91=C6=A1n,=20c=C3=A1p,=20m=C3=A1y,=20smith,=20t?=
  =?UTF-8?q?=E1=BA=A1=20=E1=BA=A5m=20(=C4=91=E1=BB=A3t=201)?=
@@ -29008,7 +29008,7 @@ index 04fb728d..7a513b23 100644
 From fe635229f2adbfea487e47f2b78d93448158cb70 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 21:16:23 +0700
-Subject: [PATCH 29/35] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
+Subject: [PATCH 29/36] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
  =?UTF-8?q?=C3=A0i=20t=E1=BA=ADp=20(=C4=91=E1=BB=A3t=202)?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -31271,7 +31271,7 @@ index 7a513b23..39d94974 100644
 From b44c068b07d0ee64ba4fb85732982556e8007a68 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 21:21:17 +0700
-Subject: [PATCH 30/35] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
+Subject: [PATCH 30/36] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
  =?UTF-8?q?=C3=A0i=20t=E1=BA=ADp=20(=C4=91=E1=BB=A3t=203)?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -34309,7 +34309,7 @@ index 39d94974..09a9e0cb 100644
 From 5d40df264bff2dcfd198f7ce3bdacbeba8e988b8 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 21:25:21 +0700
-Subject: [PATCH 31/35] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
+Subject: [PATCH 31/36] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
  =?UTF-8?q?=C3=A0i=20t=E1=BA=ADp=20(=C4=91=E1=BB=A3t=204)?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -36686,7 +36686,7 @@ index 09a9e0cb..67e628d2 100644
 From 062172e2255fd8fd04a5f1c6f7aa6893012b3a1f Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 21:28:35 +0700
-Subject: [PATCH 32/35] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
+Subject: [PATCH 32/36] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
  =?UTF-8?q?=C3=A0i=20t=E1=BA=ADp=20(=C4=91=E1=BB=A3t=205)?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -38560,7 +38560,7 @@ index 67e628d2..5c129249 100644
 From c221e0d49e007b7b238a391f064bb4ad49dddd48 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 21:31:54 +0700
-Subject: [PATCH 33/35] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
+Subject: [PATCH 33/36] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
  =?UTF-8?q?=C3=A0i=20t=E1=BA=ADp=20(=C4=91=E1=BB=A3t=206)?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -40458,7 +40458,7 @@ index 5c129249..381730fd 100644
 From 21f56070c550c78e631be4bc3689e5a71e09035d Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 21:34:09 +0700
-Subject: [PATCH 34/35] =?UTF-8?q?D=E1=BB=8Bch=20xong=20to=C3=A0n=20b?=
+Subject: [PATCH 34/36] =?UTF-8?q?D=E1=BB=8Bch=20xong=20to=C3=A0n=20b?=
  =?UTF-8?q?=E1=BB=99=20m=C3=B4=20t=E1=BA=A3=20b=C3=A0i=20t=E1=BA=ADp=20san?=
  =?UTF-8?q?g=20ti=E1=BA=BFng=20Vi=E1=BB=87t?=
 MIME-Version: 1.0
@@ -41524,7 +41524,7 @@ index 381730fd..e40d857a 100644
 From 990413b6e5a4acdcd49e13cecc48709b8eb7ed01 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 22:04:50 +0700
-Subject: [PATCH 35/35] =?UTF-8?q?Giao=20di=E1=BB=87n=20m=E1=BB=9Bi:=20th?=
+Subject: [PATCH 35/36] =?UTF-8?q?Giao=20di=E1=BB=87n=20m=E1=BB=9Bi:=20th?=
  =?UTF-8?q?=E1=BA=BB=20k=C3=ADnh=20m=E1=BB=9D,=20ch=E1=BB=AF=20th=E1=BB=83?=
  =?UTF-8?q?=20thao,=20th=E1=BA=BB=20bu=E1=BB=95i=20t=E1=BA=ADp=20h=C3=B4m?=
  =?UTF-8?q?=20nay=20n=E1=BB=95i=20b=E1=BA=ADt?=
@@ -44524,6 +44524,63 @@ index 00000000..dc912841
 +  :root[data-wr][data-theme="light"]{--wr-halo:rgba(255,45,85,.30);--wr-halo-soft:rgba(255,45,85,.10)}
 +  :root[data-wr] .card-head .lrow-i{box-shadow:0 4px 16px rgba(0,0,0,.25)}
 +  :root[data-wr] .wr-hero .today-row{background:var(--wr-glass-2);box-shadow:inset 0 0 0 1px rgba(255,45,85,.22)}
++}
+-- 
+2.43.0
+
+
+From 0609eceec56dd0bfd7225ebc0fb5ec2e03dced34 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Sun, 20 Dec 2026 07:03:54 +0700
+Subject: [PATCH 36/36] =?UTF-8?q?S=E1=BB=ADa=20n=C3=BAt=20B=E1=BA=AFt=20?=
+ =?UTF-8?q?=C4=91=E1=BA=A7u=20b=E1=BB=8B=20l=E1=BB=9Bp=20tuy=E1=BA=BFt=20c?=
+ =?UTF-8?q?he,=20n=C3=BAt=20T=C3=B9y=20ch=E1=BB=89nh=20d=E1=BB=85=20=C4=91?=
+ =?UTF-8?q?=E1=BB=8Dc=20h=C6=A1n?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+---
+ frontend/src/seasonal/scenes.css |  2 ++
+ frontend/src/wrupni-skin.css     | 16 ++++++++++++++++
+ 2 files changed, 18 insertions(+)
+
+diff --git a/frontend/src/seasonal/scenes.css b/frontend/src/seasonal/scenes.css
+index 111da838..46b9385c 100644
+--- a/frontend/src/seasonal/scenes.css
++++ b/frontend/src/seasonal/scenes.css
+@@ -292,6 +292,8 @@
+ :root[data-backdrop] #tabbar{border-top:2px solid var(--bd-edge, var(--sep-op))}
+ :root[data-backdrop] #tabbar::after{content:'';position:absolute;left:0;right:0;top:-12px;height:12px;pointer-events:none;
+   background-repeat:repeat-x;background-size:auto 12px;background-image:var(--bd-garland, none)}
++/* the garland is painted after the buttons; keep the raised Start circle above it, not cut by it */
++:root[data-backdrop] #tabbar button.start{position:relative;z-index:1}
+ :root[data-backdrop][data-season="tet"]{--bd-garland:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='12'%3E%3Cpath d='M0 1Q24 8 48 1' stroke='%23e8b54a' fill='none'/%3E%3Crect x='20' y='4' width='8' height='8' rx='3' fill='%23e3242b'/%3E%3C/svg%3E")}
+ :root[data-backdrop][data-season="christmas"]{--bd-garland:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='12'%3E%3Cpath d='M0 2Q20 9 40 2' stroke='%23333' fill='none'/%3E%3Ccircle cx='10' cy='7' r='3' fill='%23ffd75a'/%3E%3Ccircle cx='30' cy='7' r='3' fill='%23ff4a4a'/%3E%3C/svg%3E")}
+ :root[data-backdrop][data-season="spring"]{--bd-garland:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='12'%3E%3Cpath d='M0 12c3-6 5-10 6-12 1 4 2 8 3 12M12 12c2-5 5-8 8-9-2 3-3 6-3 9M24 12c1-4 3-7 6-10 0 4-1 7-2 10' fill='%234caf50'/%3E%3Ccircle cx='20' cy='3' r='2.5' fill='%23ff6f91'/%3E%3C/svg%3E")}
+diff --git a/frontend/src/wrupni-skin.css b/frontend/src/wrupni-skin.css
+index dc912841..76bb195b 100644
+--- a/frontend/src/wrupni-skin.css
++++ b/frontend/src/wrupni-skin.css
+@@ -147,3 +147,19 @@
+   :root[data-wr] .card-head .lrow-i{box-shadow:0 4px 16px rgba(0,0,0,.25)}
+   :root[data-wr] .wr-hero .today-row{background:var(--wr-glass-2);box-shadow:inset 0 0 0 1px rgba(255,45,85,.22)}
+ }
++
++/* ------------------------------------------------------------- Start button -- */
++:root[data-wr] #tabbar button.start .cir{
++  background: linear-gradient(135deg, var(--acc), var(--wr-acc-b));
++  box-shadow: 0 0 0 3px var(--bg-el), 0 6px 22px var(--wr-halo);
++}
++@supports not (color: color-mix(in srgb, red 50%, blue)){
++  :root[data-wr] #tabbar button.start .cir{box-shadow:0 0 0 3px var(--bg-el),0 6px 22px rgba(255,45,85,.42)}
++}
++
++/* "Customize" sits right over the bottom of the season scene: a small glass pill keeps it readable */
++:root[data-wr] .customize-link .btn{background-color: var(--wr-glass);-webkit-backdrop-filter: var(--wr-blur);backdrop-filter: var(--wr-blur);
++  box-shadow: inset 0 1px 0 var(--wr-hi), 0 0 0 1px var(--wr-edge); border-radius: 99px; padding-inline: 16px}
++@media (prefers-reduced-transparency: reduce){
++  :root[data-wr] .customize-link .btn{background-color: var(--surface);-webkit-backdrop-filter: none;backdrop-filter: none}
 +}
 -- 
 2.43.0
