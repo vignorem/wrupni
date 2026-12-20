@@ -1,1 +1,0 @@
-import{t as e}from"./scenes-Bn7vYDPx.js";var t=e(`teachers`),n=t.Layer,r=t.Deco;export{r as Deco,n as Layer};

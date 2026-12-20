@@ -1,7 +1,7 @@
 From 92eb51501b89951eee0f26803ac469648077144d Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 13:47:58 +0700
-Subject: [PATCH 01/39] =?UTF-8?q?B=E1=BA=A3n=20c=C3=A1=20nh=C3=A2n=20ch?=
+Subject: [PATCH 01/40] =?UTF-8?q?B=E1=BA=A3n=20c=C3=A1=20nh=C3=A2n=20ch?=
  =?UTF-8?q?=E1=BA=A1y=20trong=20tr=C3=ACnh=20duy=E1=BB=87t:=20theme=20theo?=
  =?UTF-8?q?=20h=E1=BB=87=20th=E1=BB=91ng,=20m=C3=A0u=20nh=E1=BA=A5n=20?=
  =?UTF-8?q?=C4=91=E1=BB=8F=20neon,=20ti=E1=BA=BFng=20Vi=E1=BB=87t?=
@@ -431,7 +431,7 @@ index f939a8d4..baee96da 100644
 From 07671d6313a76dcadfa9c8fd9e94b13ac4068c43 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 14:42:40 +0700
-Subject: [PATCH 02/39] =?UTF-8?q?B=C3=A1nh=20xe=20m=C3=A0u,=20ki=E1=BB=83u?=
+Subject: [PATCH 02/40] =?UTF-8?q?B=C3=A1nh=20xe=20m=C3=A0u,=20ki=E1=BB=83u?=
  =?UTF-8?q?=20Neon,=20theme=20N=C4=83m=20m=E1=BB=9Bi,=20T=E1=BA=BFt=20v?=
  =?UTF-8?q?=C3=A0=20b=E1=BB=91n=20m=C3=B9a?=
 MIME-Version: 1.0
@@ -1691,7 +1691,7 @@ index baee96da..8dd5b26c 100644
 From 03e934711079e67d41144964c67405b93e353614 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 15:35:25 +0700
-Subject: [PATCH 03/39] =?UTF-8?q?wrupni.ls:=20t=C3=AAn=20v=C3=A0=20logo=20?=
+Subject: [PATCH 03/40] =?UTF-8?q?wrupni.ls:=20t=C3=AAn=20v=C3=A0=20logo=20?=
  =?UTF-8?q?m=E1=BB=9Bi,=20intro=20m=E1=BB=9F=20app=20v=C3=A0=20c=E1=BA=A3n?=
  =?UTF-8?q?h=20n=E1=BB=81n=20theo=20ng=C3=A0y=20l=E1=BB=85,=20m=C3=B9a?=
 MIME-Version: 1.0
@@ -6885,7 +6885,7 @@ index 8dd5b26c..bd94a417 100644
 From 645dcb05faa5eceb7189dbd4c8a3a744b5ef9fea Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 15:48:38 +0700
-Subject: [PATCH 04/39] =?UTF-8?q?V=E1=BA=BD=20l=E1=BA=A1i=208=20c=E1=BA=A3?=
+Subject: [PATCH 04/40] =?UTF-8?q?V=E1=BA=BD=20l=E1=BA=A1i=208=20c=E1=BA=A3?=
  =?UTF-8?q?nh=20theo=20=C3=BD=20t=C6=B0=E1=BB=9Fng=20ri=C3=AAng:=20v=C6=B0?=
  =?UTF-8?q?=E1=BB=9Dn=20th=C6=B0=E1=BB=A3ng,=20bi=E1=BB=83n=20Vi=E1=BB=87t?=
  =?UTF-8?q?,=20H=E1=BB=93=20T=C3=A2y,=20Sa=20Pa,=20dinh=20th=E1=BB=B1=20ma?=
@@ -7856,7 +7856,7 @@ index 547fa02c..31995f24 100644
 From 0e081f65c71e06b062b9bb311357c2f9b180c10f Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 15:51:19 +0700
-Subject: [PATCH 05/39] =?UTF-8?q?B=E1=BB=8F=20d=C3=B2ng=20ch=E1=BB=AF=20nh?=
+Subject: [PATCH 05/40] =?UTF-8?q?B=E1=BB=8F=20d=C3=B2ng=20ch=E1=BB=AF=20nh?=
  =?UTF-8?q?=E1=BB=8F=20d=C6=B0=E1=BB=9Bi=20logo=20trong=20intro?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -7894,7 +7894,7 @@ index 88c9c45c..18832c3b 100644
 From bdc482b908729d0a387390ee13da661ace4b4a2c Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 15:54:23 +0700
-Subject: [PATCH 06/39] =?UTF-8?q?Theme=2020/10=20Ng=C3=A0y=20Ph=E1=BB=A5?=
+Subject: [PATCH 06/40] =?UTF-8?q?Theme=2020/10=20Ng=C3=A0y=20Ph=E1=BB=A5?=
  =?UTF-8?q?=20n=E1=BB=AF=20Vi=E1=BB=87t=20Nam=20v=C3=A0=2020/11=20Ng=C3=A0?=
  =?UTF-8?q?y=20Nh=C3=A0=20gi=C3=A1o=20Vi=E1=BB=87t=20Nam?=
 MIME-Version: 1.0
@@ -8273,7 +8273,7 @@ index 00000000..87124076
 From 0e10045f28cba51426b6c7d8f9283b80eacd5a8e Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 15:59:34 +0700
-Subject: [PATCH 07/39] =?UTF-8?q?M=C3=B9a=20xu=C3=A2n=20d=C3=B9ng=20?=
+Subject: [PATCH 07/40] =?UTF-8?q?M=C3=B9a=20xu=C3=A2n=20d=C3=B9ng=20?=
  =?UTF-8?q?=E1=BA=A3nh=20Nano=20Banana=20v=E1=BB=9Bi=20l=E1=BB=9Bp=20neon:?=
  =?UTF-8?q?=20gi=C3=A0n=20t=E1=BA=A1,=20b=C3=A1nh=20t=E1=BA=A1,=20bi?=
  =?UTF-8?q?=E1=BB=83n=20hoa=20=C4=91=C3=A0o,=20di=E1=BB=81u,=20d=C3=A2y=20?=
@@ -11415,7 +11415,7 @@ index 3e042427..cd0ca707 100644
 From 5fe4e616197abbf19ccee5a40381886bf68adc2b Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:00:42 +0700
-Subject: [PATCH 08/39] =?UTF-8?q?Revert=20"M=C3=B9a=20xu=C3=A2n=20d=C3=B9n?=
+Subject: [PATCH 08/40] =?UTF-8?q?Revert=20"M=C3=B9a=20xu=C3=A2n=20d=C3=B9n?=
  =?UTF-8?q?g=20=E1=BA=A3nh=20Nano=20Banana=20v=E1=BB=9Bi=20l=E1=BB=9Bp=20n?=
  =?UTF-8?q?eon:=20gi=C3=A0n=20t=E1=BA=A1,=20b=C3=A1nh=20t=E1=BA=A1,=20bi?=
  =?UTF-8?q?=E1=BB=83n=20hoa=20=C4=91=C3=A0o,=20di=E1=BB=81u,=20d=C3=A2y=20?=
@@ -14559,7 +14559,7 @@ index cd0ca707..3e042427 100644
 From 9dca5dc3643fbff89be0869aa01d0385ce50b5fa Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:03:45 +0700
-Subject: [PATCH 09/39] =?UTF-8?q?Ph=C3=A1o=20hoa=20b=E1=BA=AFn=20t?=
+Subject: [PATCH 09/40] =?UTF-8?q?Ph=C3=A1o=20hoa=20b=E1=BA=AFn=20t?=
  =?UTF-8?q?=E1=BB=AB=20d=C6=B0=E1=BB=9Bi=20l=C3=AAn=20r=E1=BB=93i=20m?=
  =?UTF-8?q?=E1=BB=9Bi=20n=E1=BB=95,=20c=C3=B3=20ch=E1=BB=9Bp=20s=C3=A1ng?=
 MIME-Version: 1.0
@@ -14647,7 +14647,7 @@ index 3e042427..974eea86 100644
 From 2fb4dc0e555c2840cd6660511b77100a80849fe4 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:27:32 +0700
-Subject: [PATCH 10/39] =?UTF-8?q?C=E1=BA=A3nh=20s=E1=BB=91ng=20=C4=91?=
+Subject: [PATCH 10/40] =?UTF-8?q?C=E1=BA=A3nh=20s=E1=BB=91ng=20=C4=91?=
  =?UTF-8?q?=E1=BB=99ng:=20nh=C3=A2n=20v=E1=BA=ADt,=20th=C3=BA,=20gi=C3=B3,?=
  =?UTF-8?q?=20c=E1=BB=B1c=20quang,=20=C4=91=C3=B2=20s=C3=B4ng=20H=C6=B0?=
  =?UTF-8?q?=C6=A1ng,=20thu=20Hu=E1=BA=BF/H=C3=A0=20N=E1=BB=99i=20lu=C3=A2n?=
@@ -16175,7 +16175,7 @@ index 974eea86..43de8075 100644
 From 7e1b897a8c54c831f5a7d2ac04f719ee1dbfb194 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:40:20 +0700
-Subject: [PATCH 11/39] =?UTF-8?q?C=E1=BA=ADp=20nh=E1=BA=ADt=20ki=E1=BB=83m?=
+Subject: [PATCH 11/40] =?UTF-8?q?C=E1=BA=ADp=20nh=E1=BA=ADt=20ki=E1=BB=83m?=
  =?UTF-8?q?=20tra=20theo=20t=C3=AAn=20wrupni.ls?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -16237,7 +16237,7 @@ index af0385dd..1f0cb6f3 100644
 From e43c620445b336584841bfffb8180f4e63ac209a Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:41:55 +0700
-Subject: [PATCH 12/39] =?UTF-8?q?Halloween:=20ph=C3=B9=20th=E1=BB=A7y=20ba?=
+Subject: [PATCH 12/40] =?UTF-8?q?Halloween:=20ph=C3=B9=20th=E1=BB=A7y=20ba?=
  =?UTF-8?q?y=20=C4=91=C3=BAng=20chi=E1=BB=81u,=20v=E1=BB=87t=20kh=C3=B3i?=
  =?UTF-8?q?=20sau=20ch=E1=BB=95i,=20kh=C3=B3i=20m=E1=BB=8Fng=20tr=C3=B4i?=
  =?UTF-8?q?=20v=C3=A0=20cu=E1=BB=99n=20l=C3=AAn?=
@@ -16314,7 +16314,7 @@ index 43de8075..208b84ca 100644
 From 56d30504d4f4c73eae480eb2a230322fcb4146ed Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:42:29 +0700
-Subject: [PATCH 13/39] =?UTF-8?q?Ruy=20b=C4=83ng=20m=C3=B9a=20thu=20ch?=
+Subject: [PATCH 13/40] =?UTF-8?q?Ruy=20b=C4=83ng=20m=C3=B9a=20thu=20ch?=
  =?UTF-8?q?=E1=BB=89=20ghi=20M=C3=99A=20THU?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -16351,7 +16351,7 @@ index 6484295b..d8bad691 100644
 From 6eb1a9fd19248d855e355eef9dec0c7e332ff231 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:45:42 +0700
-Subject: [PATCH 14/39] =?UTF-8?q?Halloween:=20kh=C3=B3i=20xanh=20l=C3=A1,?=
+Subject: [PATCH 14/40] =?UTF-8?q?Halloween:=20kh=C3=B3i=20xanh=20l=C3=A1,?=
  =?UTF-8?q?=20d=C3=A0y,=20bay=20s=C3=A1t=20m=E1=BA=B7t=20=C4=91=E1=BA=A5t?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -16431,7 +16431,7 @@ index d0fd4bea..8b505ee7 100644
 From f8fcf9f48e5d8e690fd03dc1cf462fcf70a931cb Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:56:22 +0700
-Subject: [PATCH 15/39] =?UTF-8?q?20/11:=20l=E1=BB=9Bp=20h=E1=BB=8Dc=20nh?=
+Subject: [PATCH 15/40] =?UTF-8?q?20/11:=20l=E1=BB=9Bp=20h=E1=BB=8Dc=20nh?=
  =?UTF-8?q?=C3=ACn=20t=E1=BB=AB=20cu=E1=BB=91i=20l=E1=BB=9Bp,=20c=C3=B4=20?=
  =?UTF-8?q?gi=C3=A1o=20tr=C3=AAn=20b=E1=BB=A5c=20ch=E1=BB=89=20b=E1=BA=A3n?=
  =?UTF-8?q?g,=20h=E1=BB=8Dc=20sinh=20qu=C3=A0ng=20kh=C4=83n=20=C4=91?=
@@ -16623,7 +16623,7 @@ index 208b84ca..111da838 100644
 From 2485abf7c719398c37cf856103bd5a44545984e0 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 17:21:45 +0700
-Subject: [PATCH 16/39] =?UTF-8?q?Ng=C3=A0y=20l=E1=BB=85=20ch=E1=BB=89=20hi?=
+Subject: [PATCH 16/40] =?UTF-8?q?Ng=C3=A0y=20l=E1=BB=85=20ch=E1=BB=89=20hi?=
  =?UTF-8?q?=E1=BB=87n=20t=E1=BB=AB=201=20ng=C3=A0y=20tr=C6=B0=E1=BB=9Bc=20?=
  =?UTF-8?q?=C4=91=E1=BA=BFn=201=20ng=C3=A0y=20sau?=
 MIME-Version: 1.0
@@ -16755,7 +16755,7 @@ index 68e4c1fc..a50a2cae 100644
 From 76611528797b85ae0ef71eff6806eacc7e587cad Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 17:25:31 +0700
-Subject: [PATCH 17/39] =?UTF-8?q?T=E1=BB=B1=20t=E1=BA=A3i=20l=E1=BA=A1i=20?=
+Subject: [PATCH 17/40] =?UTF-8?q?T=E1=BB=B1=20t=E1=BA=A3i=20l=E1=BA=A1i=20?=
  =?UTF-8?q?m=E1=BB=99t=20l=E1=BA=A7n=20khi=20c=C3=B3=20b=E1=BA=A3n=20m?=
  =?UTF-8?q?=E1=BB=9Bi=20l=C3=BAc=20v=E1=BB=ABa=20m=E1=BB=9F=20app?=
 MIME-Version: 1.0
@@ -16800,7 +16800,7 @@ index 1f045141..75a41e50 100644
 From aadfbb251dba8580f1f866201db6261542ea3da0 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 17:26:19 +0700
-Subject: [PATCH 18/39] =?UTF-8?q?Ng=C3=A0y=20l=E1=BB=85=20hi=E1=BB=87n=20t?=
+Subject: [PATCH 18/40] =?UTF-8?q?Ng=C3=A0y=20l=E1=BB=85=20hi=E1=BB=87n=20t?=
  =?UTF-8?q?=E1=BB=AB=203=20ng=C3=A0y=20tr=C6=B0=E1=BB=9Bc=20=C4=91?=
  =?UTF-8?q?=E1=BA=BFn=203=20ng=C3=A0y=20sau?=
 MIME-Version: 1.0
@@ -16924,7 +16924,7 @@ index a50a2cae..33aa673d 100644
 From 9d95e66d78fc54e7d7f8519877a95e64c4ac4f5a Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 18:28:41 +0700
-Subject: [PATCH 19/39] =?UTF-8?q?Dinh=20d=C6=B0=E1=BB=A1ng:=20kcal=20v?=
+Subject: [PATCH 19/40] =?UTF-8?q?Dinh=20d=C6=B0=E1=BB=A1ng:=20kcal=20v?=
  =?UTF-8?q?=C3=A0=20macro=20theo=20b=E1=BB=AFa,=20m=C3=B3n=20Vi=E1=BB=87t,?=
  =?UTF-8?q?=20m=C3=B3n=20c=E1=BB=A7a=20t=C3=B4i,=20m=E1=BB=A5c=20ti=C3=AAu?=
 MIME-Version: 1.0
@@ -17705,7 +17705,7 @@ index 00000000..adb2280d
 From 159ffc19de269bb2e51ffdd7c72b0aafbebe6fde Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 18:40:07 +0700
-Subject: [PATCH 20/39] =?UTF-8?q?T=C4=83ng=20ti=E1=BA=BFn=20k=C3=A9p=20?=
+Subject: [PATCH 20/40] =?UTF-8?q?T=C4=83ng=20ti=E1=BA=BFn=20k=C3=A9p=20?=
  =?UTF-8?q?=C4=91=E1=BB=81u=20=C4=91=E1=BA=B7n:=20gi=E1=BB=AF=20m=E1=BB=97?=
  =?UTF-8?q?i=20m=E1=BB=A9c=20N=20bu=E1=BB=95i?=
 MIME-Version: 1.0
@@ -18239,7 +18239,7 @@ index bd94a417..487d0cb3 100644
 From 440df77de547010a451be6599fecf0421c64e23d Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 19:34:48 +0700
-Subject: [PATCH 21/39] =?UTF-8?q?Dinh=20d=C6=B0=E1=BB=A1ng:=20ch=E1=BB=A5p?=
+Subject: [PATCH 21/40] =?UTF-8?q?Dinh=20d=C6=B0=E1=BB=A1ng:=20ch=E1=BB=A5p?=
  =?UTF-8?q?=20b=E1=BA=A3ng=20dinh=20d=C6=B0=E1=BB=A1ng,=20AI=20=C4=91?=
  =?UTF-8?q?=E1=BB=8Dc=20nh=C3=A3n=20(Gemini=20ho=E1=BA=B7c=20Claude,=20kh?=
  =?UTF-8?q?=C3=B3a=20c=E1=BB=A7a=20ng=C6=B0=E1=BB=9Di=20d=C3=B9ng)?=
@@ -18697,7 +18697,7 @@ index adb2280d..10874b82 100644
 From a133523ff43236d41aaf3344bad001add8605981 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 19:50:53 +0700
-Subject: [PATCH 22/39] =?UTF-8?q?N=C3=BAt=20ch=E1=BB=A5p=20nh=C3=A3n=20tr?=
+Subject: [PATCH 22/40] =?UTF-8?q?N=C3=BAt=20ch=E1=BB=A5p=20nh=C3=A3n=20tr?=
  =?UTF-8?q?=C3=AAn=20trang=20Dinh=20d=C6=B0=E1=BB=A1ng;=20m=E1=BB=9F=20?=
  =?UTF-8?q?=E1=BA=A3nh=20ch=E1=BA=AFc=20ch=E1=BA=AFn=20h=C6=A1n=20tr=C3=AA?=
  =?UTF-8?q?n=20iPhone?=
@@ -18752,7 +18752,7 @@ index 10874b82..e7abf739 100644
 From 99e106a97cc6b8bd3549a9955df2ac89e66b31e5 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 19:55:46 +0700
-Subject: [PATCH 23/39] =?UTF-8?q?AI=20=C4=91=E1=BB=8Dc=20nh=C3=A3n:=20hi?=
+Subject: [PATCH 23/40] =?UTF-8?q?AI=20=C4=91=E1=BB=8Dc=20nh=C3=A3n:=20hi?=
  =?UTF-8?q?=E1=BB=87n=20l=C3=BD=20do=20l=E1=BB=97i=20th=E1=BA=ADt,=20n?=
  =?UTF-8?q?=C3=BAt=20ki=E1=BB=83m=20tra=20kh=C3=B3a?=
 MIME-Version: 1.0
@@ -18896,7 +18896,7 @@ index e7abf739..499957ff 100644
 From cf81c4eb880e5ef79c5041e624cc23b2268e61e8 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 20:08:54 +0700
-Subject: [PATCH 24/39] =?UTF-8?q?Dinh=20d=C6=B0=E1=BB=A1ng:=20qu=C3=A9t=20?=
+Subject: [PATCH 24/40] =?UTF-8?q?Dinh=20d=C6=B0=E1=BB=A1ng:=20qu=C3=A9t=20?=
  =?UTF-8?q?m=C3=A3=20v=E1=BA=A1ch=20(m=C3=B3n=20c=E1=BB=A7a=20t=C3=B4i,=20?=
  =?UTF-8?q?r=E1=BB=93i=20Open=20Food=20Facts)?=
 MIME-Version: 1.0
@@ -19159,7 +19159,7 @@ index 499957ff..49a71513 100644
 From bfe1f7d5a8cede1b891730548e9f5897f23ba68a Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 20:11:18 +0700
-Subject: [PATCH 25/39] =?UTF-8?q?Bi=E1=BB=83u=20t=C6=B0=E1=BB=A3ng=20m?=
+Subject: [PATCH 25/40] =?UTF-8?q?Bi=E1=BB=83u=20t=C6=B0=E1=BB=A3ng=20m?=
  =?UTF-8?q?=C3=A3=20v=E1=BA=A1ch=20cho=20n=C3=BAt=20qu=C3=A9t?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -19212,7 +19212,7 @@ index 49a71513..cf7cf624 100644
 From c0cf4c6d2e46c5706a64ba06972e5cfde0bd4580 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 20:21:09 +0700
-Subject: [PATCH 26/39] =?UTF-8?q?Nh=E1=BA=ADp=20s=E1=BB=91=20m=C3=A3=20v?=
+Subject: [PATCH 26/40] =?UTF-8?q?Nh=E1=BA=ADp=20s=E1=BB=91=20m=C3=A3=20v?=
  =?UTF-8?q?=E1=BA=A1ch=20b=E1=BA=B1ng=20tay,=20ki=E1=BB=83m=20tra=20ch?=
  =?UTF-8?q?=E1=BB=AF=20s=E1=BB=91=20cu=E1=BB=91i?=
 MIME-Version: 1.0
@@ -19341,7 +19341,7 @@ index cf7cf624..041a743c 100644
 From 5df694c2e27e4e8b8a462122f6a45c6f504f04f4 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 20:58:11 +0700
-Subject: [PATCH 27/39] =?UTF-8?q?InBody;=20=C4=91=E1=BB=8Dc=20nh=C3=A3n=20?=
+Subject: [PATCH 27/40] =?UTF-8?q?InBody;=20=C4=91=E1=BB=8Dc=20nh=C3=A3n=20?=
  =?UTF-8?q?d=C3=B9ng=20chung=20askVision;=20d=E1=BB=8Bch=20m=C3=B4=20t?=
  =?UTF-8?q?=E1=BA=A3=20b=C3=A0i=20t=E1=BA=ADp=20(ti=E1=BA=BFng=20Vi?=
  =?UTF-8?q?=E1=BB=87t,=20=C4=91=E1=BB=A3t=201)?=
@@ -21254,7 +21254,7 @@ index 86c12d82..18523e5b 100644
 From d8348486acab5939349026ce2a8124527f66e8d3 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 21:11:58 +0700
-Subject: [PATCH 28/39] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
+Subject: [PATCH 28/40] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
  =?UTF-8?q?=C3=A0i=20t=E1=BA=ADp:=20t=E1=BA=A1=20=C4=91=C3=B2n,=20t?=
  =?UTF-8?q?=E1=BA=A1=20=C4=91=C6=A1n,=20c=C3=A1p,=20m=C3=A1y,=20smith,=20t?=
  =?UTF-8?q?=E1=BA=A1=20=E1=BA=A5m=20(=C4=91=E1=BB=A3t=201)?=
@@ -29008,7 +29008,7 @@ index 04fb728d..7a513b23 100644
 From fe635229f2adbfea487e47f2b78d93448158cb70 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 21:16:23 +0700
-Subject: [PATCH 29/39] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
+Subject: [PATCH 29/40] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
  =?UTF-8?q?=C3=A0i=20t=E1=BA=ADp=20(=C4=91=E1=BB=A3t=202)?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -31271,7 +31271,7 @@ index 7a513b23..39d94974 100644
 From b44c068b07d0ee64ba4fb85732982556e8007a68 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 21:21:17 +0700
-Subject: [PATCH 30/39] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
+Subject: [PATCH 30/40] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
  =?UTF-8?q?=C3=A0i=20t=E1=BA=ADp=20(=C4=91=E1=BB=A3t=203)?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -34309,7 +34309,7 @@ index 39d94974..09a9e0cb 100644
 From 5d40df264bff2dcfd198f7ce3bdacbeba8e988b8 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 21:25:21 +0700
-Subject: [PATCH 31/39] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
+Subject: [PATCH 31/40] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
  =?UTF-8?q?=C3=A0i=20t=E1=BA=ADp=20(=C4=91=E1=BB=A3t=204)?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -36686,7 +36686,7 @@ index 09a9e0cb..67e628d2 100644
 From 062172e2255fd8fd04a5f1c6f7aa6893012b3a1f Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 21:28:35 +0700
-Subject: [PATCH 32/39] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
+Subject: [PATCH 32/40] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
  =?UTF-8?q?=C3=A0i=20t=E1=BA=ADp=20(=C4=91=E1=BB=A3t=205)?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -38560,7 +38560,7 @@ index 67e628d2..5c129249 100644
 From c221e0d49e007b7b238a391f064bb4ad49dddd48 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 21:31:54 +0700
-Subject: [PATCH 33/39] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
+Subject: [PATCH 33/40] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
  =?UTF-8?q?=C3=A0i=20t=E1=BA=ADp=20(=C4=91=E1=BB=A3t=206)?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -40458,7 +40458,7 @@ index 5c129249..381730fd 100644
 From 21f56070c550c78e631be4bc3689e5a71e09035d Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 21:34:09 +0700
-Subject: [PATCH 34/39] =?UTF-8?q?D=E1=BB=8Bch=20xong=20to=C3=A0n=20b?=
+Subject: [PATCH 34/40] =?UTF-8?q?D=E1=BB=8Bch=20xong=20to=C3=A0n=20b?=
  =?UTF-8?q?=E1=BB=99=20m=C3=B4=20t=E1=BA=A3=20b=C3=A0i=20t=E1=BA=ADp=20san?=
  =?UTF-8?q?g=20ti=E1=BA=BFng=20Vi=E1=BB=87t?=
 MIME-Version: 1.0
@@ -41524,7 +41524,7 @@ index 381730fd..e40d857a 100644
 From 990413b6e5a4acdcd49e13cecc48709b8eb7ed01 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 22:04:50 +0700
-Subject: [PATCH 35/39] =?UTF-8?q?Giao=20di=E1=BB=87n=20m=E1=BB=9Bi:=20th?=
+Subject: [PATCH 35/40] =?UTF-8?q?Giao=20di=E1=BB=87n=20m=E1=BB=9Bi:=20th?=
  =?UTF-8?q?=E1=BA=BB=20k=C3=ADnh=20m=E1=BB=9D,=20ch=E1=BB=AF=20th=E1=BB=83?=
  =?UTF-8?q?=20thao,=20th=E1=BA=BB=20bu=E1=BB=95i=20t=E1=BA=ADp=20h=C3=B4m?=
  =?UTF-8?q?=20nay=20n=E1=BB=95i=20b=E1=BA=ADt?=
@@ -44532,7 +44532,7 @@ index 00000000..dc912841
 From 0609eceec56dd0bfd7225ebc0fb5ec2e03dced34 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sun, 20 Dec 2026 07:03:54 +0700
-Subject: [PATCH 36/39] =?UTF-8?q?S=E1=BB=ADa=20n=C3=BAt=20B=E1=BA=AFt=20?=
+Subject: [PATCH 36/40] =?UTF-8?q?S=E1=BB=ADa=20n=C3=BAt=20B=E1=BA=AFt=20?=
  =?UTF-8?q?=C4=91=E1=BA=A7u=20b=E1=BB=8B=20l=E1=BB=9Bp=20tuy=E1=BA=BFt=20c?=
  =?UTF-8?q?he,=20n=C3=BAt=20T=C3=B9y=20ch=E1=BB=89nh=20d=E1=BB=85=20=C4=91?=
  =?UTF-8?q?=E1=BB=8Dc=20h=C6=A1n?=
@@ -44589,7 +44589,7 @@ index dc912841..76bb195b 100644
 From 535c360925fc359b0c25329f2c2abe1466887d6f Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sun, 20 Dec 2026 23:05:53 +0700
-Subject: [PATCH 37/39] =?UTF-8?q?Nh=E1=BA=ADp=20t=E1=BB=87p=20k=E1=BA=BF?=
+Subject: [PATCH 37/40] =?UTF-8?q?Nh=E1=BA=ADp=20t=E1=BB=87p=20k=E1=BA=BF?=
  =?UTF-8?q?=20ho=E1=BA=A1ch:=20d=C3=B9ng=20lu=C3=B4n=20chu=20k=E1=BB=B3=20?=
  =?UTF-8?q?lu=C3=A2n=20phi=C3=AAn=20trong=20t=E1=BB=87p?=
 MIME-Version: 1.0
@@ -44772,7 +44772,7 @@ index f3c4f818..ca235359 100644
 From 4d0330f754d02c3b5faca911876ae19f80fafc40 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Mon, 21 Dec 2026 00:57:08 +0700
-Subject: [PATCH 38/39] =?UTF-8?q?Dinh=20d=C6=B0=E1=BB=A1ng:=20m=E1=BB=A5c?=
+Subject: [PATCH 38/40] =?UTF-8?q?Dinh=20d=C6=B0=E1=BB=A1ng:=20m=E1=BB=A5c?=
  =?UTF-8?q?=20ti=C3=AAu=20theo=20gi=C3=A1o=20=C3=A1n=20Foundation,=20theo?=
  =?UTF-8?q?=20d=C3=B5i=20c=C3=A2n=20n=E1=BA=B7ng=20tu=E1=BA=A7n,=20th?=
  =?UTF-8?q?=E1=BB=B1c=20=C4=91=C6=A1n=20t=E1=BB=B1=20l=E1=BA=ADp?=
@@ -45747,7 +45747,7 @@ index cc5d23bb..2c85d4e3 100644
 From 586eb21b60fd0c6dcdc1c2d66469aa805fea97b7 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Mon, 21 Dec 2026 01:08:56 +0700
-Subject: [PATCH 39/39] =?UTF-8?q?Th=E1=BB=B1c=20=C4=91=C6=A1n:=20ch?=
+Subject: [PATCH 39/40] =?UTF-8?q?Th=E1=BB=B1c=20=C4=91=C6=A1n:=20ch?=
  =?UTF-8?q?=E1=BB=8Dn=20th=E1=BB=B1c=20ph=E1=BA=A9m=20kh=C3=B4ng=20=C4=83n?=
  =?UTF-8?q?=20ho=E1=BA=B7c=20kh=C3=B4ng=20c=C3=B3?=
 MIME-Version: 1.0
@@ -45954,6 +45954,238 @@ index 2c85d4e3..5b6c168f 100644
 +  </>
 +}
 +export const foodPrefsSheet = day => ui().openSheet(close => <FoodPrefs day={day} close={close} />)
+-- 
+2.43.0
+
+
+From 57b2825af8dc57dc1b5d4f23252909c058f7d228 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Mon, 21 Dec 2026 01:15:43 +0700
+Subject: [PATCH 40/40] =?UTF-8?q?Th=E1=BB=B1c=20=C4=91=C6=A1n:=20gi?=
+ =?UTF-8?q?=E1=BB=9D=20=C4=83n=20g=E1=BB=A3i=20=C3=BD=20theo=20gi=E1=BB=9D?=
+ =?UTF-8?q?=20d=E1=BA=ADy,=20gi=E1=BB=9D=20t=E1=BA=ADp,=20gi=E1=BB=9D=20ng?=
+ =?UTF-8?q?=E1=BB=A7?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+---
+ frontend/src/lib/nutrition-plan.js      | 51 +++++++++++++++++++++++++
+ frontend/src/lib/nutrition-plan.test.js | 36 ++++++++++++++++-
+ frontend/src/views/Nutrition.css        |  6 +++
+ frontend/src/views/Nutrition.jsx        | 33 +++++++++++++---
+ 4 files changed, 119 insertions(+), 7 deletions(-)
+
+diff --git a/frontend/src/lib/nutrition-plan.js b/frontend/src/lib/nutrition-plan.js
+index 7c8b97e6..90200a68 100644
+--- a/frontend/src/lib/nutrition-plan.js
++++ b/frontend/src/lib/nutrition-plan.js
+@@ -404,3 +404,54 @@ export function menuQty(item) {
+   if (item.food.id === 's-bo-qua') return ({ 50: '1/4 quả', 100: '1/2 quả', 150: '3/4 quả' })[item.qty] || item.qty + ' g'
+   return item.qty + ' g'
+ }
++
++/* ---------------- when to eat ---------------- */
++
++const toMin = hhmm => { const m = /^(\d{1,2}):(\d{2})$/.exec(String(hhmm || '')); return m ? +m[1] * 60 + +m[2] : null }
++export const hhmm = min => { const v = ((Math.round(min / 15) * 15) % 1440 + 1440) % 1440; return String(Math.floor(v / 60)).padStart(2, '0') + ':' + String(v % 60).padStart(2, '0') }
++export const DEFAULT_TIMES = { wake: '06:30', train: '17:30', bed: '23:00', len: 90 }
++
++/**
++ * Suggested times for a day's meals (ids in the menu's order), from waking, training and bed time.
++ * Breakfast half an hour after waking, the last meal two and a half hours before bed, the rest
++ * spread evenly between. On a training day, the plan's timing: a main meal (slow carbs) about
++ * 3.5 hours before training, the training meal's fast carbs 45 minutes before and the rest within
++ * the hour after. Training too early for that (before breakfast) makes the training meal a small
++ * bite on waking and moves breakfast to after training.
++ * Returns { order: [id], at: { [id]: 'HH:MM' }, post: 'HH:MM' | null, early, withLast } (`withLast`:
++ * the rest of the training meal is eaten with the last meal, training being late).
++ */
++export function mealTimes(ids, { train = false, wake, train: trainAt, bed, len } = {}, isTrain = train) {
++  const W = toMin(wake) ?? toMin(DEFAULT_TIMES.wake)
++  let B = toMin(bed) ?? toMin(DEFAULT_TIMES.bed)
++  if (B <= W + 8 * 60) B += 1440 // bed after midnight
++  let T = isTrain ? toMin(trainAt) ?? toMin(DEFAULT_TIMES.train) : null
++  if (T != null && T < W - 60) T += 1440
++  const L = +len > 0 ? +len : DEFAULT_TIMES.len
++  const at = {}
++  const first = ids[0], last = ids[ids.length - 1]
++  const tap = ids.includes('tap') && T != null ? 'tap' : null
++  const early = !!tap && T < W + 90
++  let start = W + 30
++  if (early) { at.tap = Math.max(W + 10, T - 30); start = T + L + 30 }
++  at[first] = start
++  at[last] = Math.max(start + 6 * 60, B - 150)
++  const middle = ids.filter(id => id !== first && id !== last && id !== tap)
++  middle.forEach((id, i) => { at[id] = start + (at[last] - start) * (i + 1) / (middle.length + 1) })
++  if (tap && !early) {
++    at.tap = T - 45
++    // The meal before training: the main one nearest 3.5 h ahead goes there if the day has room.
++    const main = ['trua', 'toi', 'sang'].filter(id => at[id] != null && at[id] < at.tap)
++      .sort((a, b) => Math.abs(at[a] - (T - 210)) - Math.abs(at[b] - (T - 210)))[0]
++    if (main && main !== first) at[main] = Math.min(Math.max(T - 210, start + 150), at.tap - 120)
++    // A meal that would land inside the session or right on top of the training meal moves after it.
++    for (const id of ids) if (id !== 'tap' && at[id] > at.tap - 60 && at[id] < T + L + 45) at[id] = T + L + 45
++    if (at[last] < T + L + 45) at[last] = T + L + 45
++  }
++  let post = tap ? T + L + (early ? 30 : 15) : null
++  // Training late in the evening: the last meal is the one after training, not a second one.
++  let withLast = false
++  if (post != null && !early && at[last] - post < 75) { at[last] = post; withLast = true }
++  const order = ids.slice().sort((a, b) => at[a] - at[b])
++  return { order, at: Object.fromEntries(Object.entries(at).map(([k, v]) => [k, hhmm(v)])), post: post != null ? hhmm(post) : null, early, withLast }
++}
+diff --git a/frontend/src/lib/nutrition-plan.test.js b/frontend/src/lib/nutrition-plan.test.js
+index d18b39c7..35d28c02 100644
+--- a/frontend/src/lib/nutrition-plan.test.js
++++ b/frontend/src/lib/nutrition-plan.test.js
+@@ -1,6 +1,6 @@
+ import { describe, it, expect } from 'vitest'
+ import { FOODS, bmr } from './nutrition.js'
+-import { planGoal, levelForSteps, clampDelta, phaseOf, phaseAdvice, weeklyCheck, adjustGoal, buildMenu, menuQty, FOOD_GROUPS } from './nutrition-plan.js'
++import { planGoal, levelForSteps, clampDelta, phaseOf, phaseAdvice, weeklyCheck, adjustGoal, buildMenu, menuQty, FOOD_GROUPS, mealTimes } from './nutrition-plan.js'
+ 
+ const body = { sex: 'male', kg: 70, cm: 175, age: 20 }
+ 
+@@ -134,3 +134,37 @@ describe('the menu', () => {
+     for (const g of FOOD_GROUPS) for (const id of g.ids) expect(FOODS.some(f => f.id === id), id).toBe(true)
+   })
+ })
++
++describe('meal times', () => {
++  const t = { wake: '06:30', train: '17:30', bed: '23:00', len: 90 }
++  const min = s => +s.slice(0, 2) * 60 + +s.slice(3)
++  it('spreads a rest day from breakfast to two and a half hours before bed', () => {
++    const r = mealTimes(['sang', 'trua', 'phu-chieu', 'toi'], t, false)
++    expect(r.at.sang).toBe('07:00')
++    expect(r.at.toi).toBe('20:30')
++    expect(r.order).toEqual(['sang', 'trua', 'phu-chieu', 'toi'])
++    expect(r.post).toBeNull()
++  })
++  it('on an evening training day puts a main meal about 3.5 h before and fast carbs 45 min before', () => {
++    const r = mealTimes(['sang', 'trua', 'tap', 'toi'], t, true)
++    expect(r.at.tap).toBe('16:45')
++    expect(min('17:30') - min(r.at.trua)).toBeGreaterThanOrEqual(150)
++    expect(min('17:30') - min(r.at.trua)).toBeLessThanOrEqual(240)
++    expect(min(r.post)).toBeGreaterThan(min('19:00'))
++    expect(min(r.at.toi)).toBeGreaterThan(min(r.post))
++  })
++  it('a morning session reorders the day', () => {
++    const r = mealTimes(['sang', 'trua', 'tap', 'toi'], { ...t, train: '10:00' }, true)
++    expect(r.order).toEqual(['sang', 'tap', 'trua', 'toi'])
++    const early = mealTimes(['sang', 'trua', 'tap', 'toi'], { ...t, wake: '05:30', train: '06:00' }, true)
++    expect(early.early).toBe(true)
++    expect(early.order[0]).toBe('tap')
++    expect(min(early.at.sang)).toBeGreaterThan(min('07:30'))
++  })
++  it('a late session folds the meal after training into the last one', () => {
++    const r = mealTimes(['sang', 'trua', 'tap', 'toi'], { ...t, train: '20:00', bed: '00:30' }, true)
++    expect(r.withLast).toBe(true)
++    expect(r.at.toi).toBe(r.post)
++    for (const id of r.order) expect(r.at[id]).toMatch(/^\d\d:\d\d$/)
++  })
++})
+diff --git a/frontend/src/views/Nutrition.css b/frontend/src/views/Nutrition.css
+index 90874e6f..4989d3a9 100644
+--- a/frontend/src/views/Nutrition.css
++++ b/frontend/src/views/Nutrition.css
+@@ -107,3 +107,9 @@
+ .np-chips { display: flex; flex-wrap: wrap; gap: 6px }
+ .np-chip { display: inline-flex; align-items: center; gap: 4px; padding: 7px 12px; border-radius: 999px; border: 0; background: rgba(127,127,127,.14); color: var(--label-2); font: inherit; font-size: var(--fs-subhead); text-decoration: line-through; text-decoration-color: rgba(127,127,127,.6) }
+ .np-chip.on { background: var(--acc-soft, rgba(255,40,90,.16)); color: var(--label); text-decoration: none; box-shadow: inset 0 0 0 1.5px var(--acc) }
++.np-at { display: inline-block; min-width: 3.2em; margin-inline-end: 6px; color: var(--acc); font-weight: 700; font-variant-numeric: tabular-nums }
++.np-tag { margin-inline-start: 8px; padding: 2px 8px; border-radius: 999px; background: rgba(127,127,127,.16); font-size: var(--fs-caption, 12px); font-weight: 500; color: var(--label-2); vertical-align: middle }
++.np-times-b { margin-top: 10px; border-top: 0 }
++.np-times-b > span:first-child { display: inline-flex; align-items: center; gap: 6px; font-weight: 500 }
++.np-times { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 4px 0 8px }
++.np-times input[type=time] { width: 100% }
+diff --git a/frontend/src/views/Nutrition.jsx b/frontend/src/views/Nutrition.jsx
+index 5b6c168f..00433cf2 100644
+--- a/frontend/src/views/Nutrition.jsx
++++ b/frontend/src/views/Nutrition.jsx
+@@ -16,7 +16,7 @@ import {
+ } from '../lib/nutrition.js'
+ import { AI_PROVIDERS, aiConfig, saveAiConfig, readLabel, photoToJpeg, testKey } from '../lib/label-scan.js'
+ import { cleanCode, ownFoodFor, lookupOff, validGtin } from '../lib/barcode-food.js'
+-import { FOOD_GROUPS, PHASES, MACRO_RANGES, phaseOf, planGoal, levelForSteps, clampDelta, rateOf, phaseAdvice, weeklyCheck, adjustGoal, buildMenu, menuQty } from '../lib/nutrition-plan.js'
++import { FOOD_GROUPS, PHASES, MACRO_RANGES, phaseOf, planGoal, levelForSteps, clampDelta, rateOf, phaseAdvice, weeklyCheck, adjustGoal, buildMenu, menuQty, mealTimes, DEFAULT_TIMES } from '../lib/nutrition-plan.js'
+ import { latestInbody } from '../lib/inbody.js'
+ import { addWeighIn, timeOf } from '../lib/weigh-ins.js'
+ import CameraScan from '../components/CameraScan.jsx'
+@@ -657,7 +657,12 @@ function menuFor(st, iso) {
+   const ms = menuStateOf(st, iso) || {}
+   const kind = phaseOf(nutriOf(st).prof?.phase).kind
+   const kg = bodyKg(st) || 0
+-  return { ms, kind, menu: buildMenu({ goal, kind, train: ms.train ?? true, kg, seed: ms.seed ?? seedFor(iso), swaps: ms.swaps || {}, foods: FOODS, exclude: nutriOf(st).exclude || [] }) }
++  const times = { ...DEFAULT_TIMES, ...(nutriOf(st).times || {}) }
++  const train = ms.train ?? true
++  const built = buildMenu({ goal, kind, train: ms.train ?? true, kg, seed: ms.seed ?? seedFor(iso), swaps: ms.swaps || {}, foods: FOODS, exclude: nutriOf(st).exclude || [] })
++  const when = mealTimes(built.meals.map(x => x.id), times, train)
++  const meals = when.order.map(id => built.meals.find(x => x.id === id))
++  return { ms, kind, times, when, menu: { ...built, meals } }
+ }
+ 
+ function MenuCard({ st, day }) {
+@@ -669,17 +674,22 @@ function MenuCard({ st, day }) {
+       <div className="nutri-meal-t">Thực đơn theo mục tiêu</div>
+       <div className="small dim">{menu.meals.length} bữa · {nf(menu.total.kcal)} kcal · Đ {menu.total.p} · TB {menu.total.c} · B {menu.total.f}</div>
+     </div><Icon name="chevronRight" /></div>
+-    <div className="np-menu-peek small">{menu.meals.map(x => <div key={x.id}><b>{x.label}</b> {x.items.filter(i => i.food.p >= 8 || i.food.c >= 15).map(i => i.food.name.replace(/ \(.*\)/, '')).join(', ')}</div>)}</div>
++    <div className="np-menu-peek small">{menu.meals.map(x => <div key={x.id}><span className="np-at">{m.when.at[x.id]}</span><b>{x.label}</b> {x.items.filter(i => i.food.p >= 8 || i.food.c >= 15).map(i => i.food.name.replace(/ \(.*\)/, '')).join(', ')}</div>)}</div>
+   </div>
+ }
+ 
+ function MenuSheet({ day, close }) {
+   const st = useStore(s => s.S)
+   const m = menuFor(st, day)
++  const [editTimes, setEditTimes] = useState(false)
+   if (!m) return <div className="small dim">Đặt mục tiêu trước.</div>
+-  const { ms, menu } = m
++  const { ms, menu, times, when } = m
+   const goal = goalOf(st)
+   const train = ms.train ?? true
++  const setTime = (k, v) => update(s => { const n = withNutri(s); n.times = { ...DEFAULT_TIMES, ...(n.times || {}), [k]: v } })
++  const T = h => +h.slice(0, 2) * 60 + +h.slice(3)
++  // The main meal that lands 2–4 hours before training carries the slow carbs.
++  const before = train && when.at.tap && !when.early ? menu.meals.find(x => x.id !== 'tap' && T(times.train) - T(when.at[x.id]) >= 120 && T(times.train) - T(when.at[x.id]) <= 270) : null
+   const swap = key => saveMenuState(day, { seed: ms.seed ?? seedFor(day), swaps: { ...(ms.swaps || {}), [key]: ((ms.swaps || {})[key] || 0) + 1 } })
+   const shuffle = () => saveMenuState(day, { seed: (ms.seed ?? seedFor(day)) + 1, swaps: {} })
+   const logMeals = meals => {
+@@ -698,6 +708,15 @@ function MenuSheet({ day, close }) {
+     <div className="muted small">Theo danh sách thực phẩm của giáo án, khối lượng đồ đã nấu chín. Bấm nút mũi tên bên phải một món để đổi sang món khác.</div>
+     <div style={{ height: 10 }} />
+     <Segmented options={[{ value: true, label: 'Ngày tập' }, { value: false, label: 'Ngày nghỉ' }]} value={train} onChange={v => saveMenuState(day, { train: v })} />
++    <button className="np-fold np-times-b" onClick={() => setEditTimes(!editTimes)} aria-expanded={editTimes}>
++      <span><Icon name="clock" size={16} /> Dậy {times.wake}{train ? ' · Tập ' + times.train : ''} · Ngủ {times.bed}</span>
++      <span className="small" style={{ color: 'var(--acc)' }}>{editTimes ? 'Xong' : 'Sửa giờ'}</span></button>
++    {editTimes && <div className="np-times">
++      <label className="nutri-field"><span>Giờ dậy</span><input type="time" className="field" value={times.wake} onChange={e => e.target.value && setTime('wake', e.target.value)} /></label>
++      <label className="nutri-field"><span>Giờ tập</span><input type="time" className="field" value={times.train} onChange={e => e.target.value && setTime('train', e.target.value)} /></label>
++      <label className="nutri-field"><span>Tập bao lâu (phút)</span><NumberField className="field" value={times.len} onChange={v => v > 0 && setTime('len', Math.min(240, v))} decimal={false} inputMode="numeric" /></label>
++      <label className="nutri-field"><span>Giờ ngủ</span><input type="time" className="field" value={times.bed} onChange={e => e.target.value && setTime('bed', e.target.value)} /></label>
++    </div>}
+     <div className="np-total">
+       <div><b>{nf(menu.total.kcal)}</b><span>/ {nf(goal.kcal)} kcal</span></div>
+       <div><b>{menu.total.p}</b><span>/ {goal.p} g đạm</span></div>
+@@ -707,14 +726,16 @@ function MenuSheet({ day, close }) {
+     {off.length > 0 && <div className="small" style={{ color: 'var(--orange)', marginBottom: 8 }}>
+       Lệch mục tiêu: {off.map(k => ({ p: 'đạm', c: 'tinh bột', f: 'béo' })[k] + ' ' + (gap(k) > 0 ? '+' : '') + gap(k) + ' g').join(', ')}. Thử đổi món hoặc đổi thực đơn khác.</div>}
+     {menu.meals.map(meal => <div className="np-meal" key={meal.id}>
+-      <div className="np-meal-h"><span className="nutri-meal-t">{meal.label}</span><span className="small dim">{nf(meal.total.kcal)} kcal · Đ {meal.total.p} · TB {meal.total.c} · B {meal.total.f}</span></div>
++      <div className="np-meal-h"><span className="nutri-meal-t"><span className="np-at">{when.at[meal.id]}</span>{meal.label}{before?.id === meal.id && <span className="np-tag">carb chậm trước tập</span>}</span><span className="small dim">{nf(meal.total.kcal)} kcal · Đ {meal.total.p} · TB {meal.total.c} · B {meal.total.f}</span></div>
+       {meal.items.map(i => <div className="np-item" key={i.key + i.food.id}>
+         <span className="np-q">{menuQty(i)}</span>
+         <span className="np-n">{i.food.name}</span>
+         <span className="np-k small dim">{i.kcal}</span>
+         {i.swappable ? <button className="iconbtn np-swap" aria-label={'Đổi ' + i.food.name} onClick={() => swap(i.key)}><Icon name="swap" size={16} /></button> : <span className="np-swap" />}
+       </div>)}
+-      {meal.id === 'tap' && <div className="small dim np-hint">Carb nhanh khoảng {menu.preCarb} g ngay trước tập (0,5 g/kg); phần còn lại ăn sau tập.</div>}
++      {meal.id === 'tap' && <div className="small dim np-hint">{when.early
++        ? <>Vừa dậy ({when.at.tap}): ăn nhẹ trái cây và một ít tinh bột của bữa này cho đủ khoảng {menu.preCarb} g carb nhanh. Phần còn lại ăn sau tập, khoảng {when.post}.</>
++        : <>{when.at.tap}: ăn trái cây và một phần tinh bột của bữa này cho đủ khoảng {menu.preCarb} g carb nhanh (0,5 g/kg). Phần còn lại {when.withLast ? 'ăn cùng bữa cuối, khoảng ' + when.post : 'ăn sau tập, khoảng ' + when.post}.</>}</div>}
+       <button className="np-log small" onClick={() => logMeals([meal])}>Ghi bữa này vào nhật ký</button>
+     </div>)}
+     <div style={{ height: 6 }} />
 -- 
 2.43.0
 
