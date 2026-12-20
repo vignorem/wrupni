@@ -1,1 +1,0 @@
-import{t as e}from"./scenes-CjfbPq7e.js";var t=e(`autumn`),n=t.Layer,r=t.Deco;export{r as Deco,n as Layer};
