@@ -1,0 +1,1 @@
+import{t as e}from"./scenes-C3QMCaVI.js";var t=e(`newyear`),n=t.Layer,r=t.Deco;export{r as Deco,n as Layer};

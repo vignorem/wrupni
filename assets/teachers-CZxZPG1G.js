@@ -1,1 +1,0 @@
-import{t as e}from"./scenes-DkfKyNr3.js";var t=e(`teachers`),n=t.Layer,r=t.Deco;export{r as Deco,n as Layer};
