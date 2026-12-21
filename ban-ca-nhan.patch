@@ -1,7 +1,7 @@
 From 92eb51501b89951eee0f26803ac469648077144d Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 13:47:58 +0700
-Subject: [PATCH 01/55] =?UTF-8?q?B=E1=BA=A3n=20c=C3=A1=20nh=C3=A2n=20ch?=
+Subject: [PATCH 01/56] =?UTF-8?q?B=E1=BA=A3n=20c=C3=A1=20nh=C3=A2n=20ch?=
  =?UTF-8?q?=E1=BA=A1y=20trong=20tr=C3=ACnh=20duy=E1=BB=87t:=20theme=20theo?=
  =?UTF-8?q?=20h=E1=BB=87=20th=E1=BB=91ng,=20m=C3=A0u=20nh=E1=BA=A5n=20?=
  =?UTF-8?q?=C4=91=E1=BB=8F=20neon,=20ti=E1=BA=BFng=20Vi=E1=BB=87t?=
@@ -431,7 +431,7 @@ index f939a8d4..baee96da 100644
 From 07671d6313a76dcadfa9c8fd9e94b13ac4068c43 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 14:42:40 +0700
-Subject: [PATCH 02/55] =?UTF-8?q?B=C3=A1nh=20xe=20m=C3=A0u,=20ki=E1=BB=83u?=
+Subject: [PATCH 02/56] =?UTF-8?q?B=C3=A1nh=20xe=20m=C3=A0u,=20ki=E1=BB=83u?=
  =?UTF-8?q?=20Neon,=20theme=20N=C4=83m=20m=E1=BB=9Bi,=20T=E1=BA=BFt=20v?=
  =?UTF-8?q?=C3=A0=20b=E1=BB=91n=20m=C3=B9a?=
 MIME-Version: 1.0
@@ -1691,7 +1691,7 @@ index baee96da..8dd5b26c 100644
 From 03e934711079e67d41144964c67405b93e353614 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 15:35:25 +0700
-Subject: [PATCH 03/55] =?UTF-8?q?wrupni.ls:=20t=C3=AAn=20v=C3=A0=20logo=20?=
+Subject: [PATCH 03/56] =?UTF-8?q?wrupni.ls:=20t=C3=AAn=20v=C3=A0=20logo=20?=
  =?UTF-8?q?m=E1=BB=9Bi,=20intro=20m=E1=BB=9F=20app=20v=C3=A0=20c=E1=BA=A3n?=
  =?UTF-8?q?h=20n=E1=BB=81n=20theo=20ng=C3=A0y=20l=E1=BB=85,=20m=C3=B9a?=
 MIME-Version: 1.0
@@ -6885,7 +6885,7 @@ index 8dd5b26c..bd94a417 100644
 From 645dcb05faa5eceb7189dbd4c8a3a744b5ef9fea Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 15:48:38 +0700
-Subject: [PATCH 04/55] =?UTF-8?q?V=E1=BA=BD=20l=E1=BA=A1i=208=20c=E1=BA=A3?=
+Subject: [PATCH 04/56] =?UTF-8?q?V=E1=BA=BD=20l=E1=BA=A1i=208=20c=E1=BA=A3?=
  =?UTF-8?q?nh=20theo=20=C3=BD=20t=C6=B0=E1=BB=9Fng=20ri=C3=AAng:=20v=C6=B0?=
  =?UTF-8?q?=E1=BB=9Dn=20th=C6=B0=E1=BB=A3ng,=20bi=E1=BB=83n=20Vi=E1=BB=87t?=
  =?UTF-8?q?,=20H=E1=BB=93=20T=C3=A2y,=20Sa=20Pa,=20dinh=20th=E1=BB=B1=20ma?=
@@ -7856,7 +7856,7 @@ index 547fa02c..31995f24 100644
 From 0e081f65c71e06b062b9bb311357c2f9b180c10f Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 15:51:19 +0700
-Subject: [PATCH 05/55] =?UTF-8?q?B=E1=BB=8F=20d=C3=B2ng=20ch=E1=BB=AF=20nh?=
+Subject: [PATCH 05/56] =?UTF-8?q?B=E1=BB=8F=20d=C3=B2ng=20ch=E1=BB=AF=20nh?=
  =?UTF-8?q?=E1=BB=8F=20d=C6=B0=E1=BB=9Bi=20logo=20trong=20intro?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -7894,7 +7894,7 @@ index 88c9c45c..18832c3b 100644
 From bdc482b908729d0a387390ee13da661ace4b4a2c Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 15:54:23 +0700
-Subject: [PATCH 06/55] =?UTF-8?q?Theme=2020/10=20Ng=C3=A0y=20Ph=E1=BB=A5?=
+Subject: [PATCH 06/56] =?UTF-8?q?Theme=2020/10=20Ng=C3=A0y=20Ph=E1=BB=A5?=
  =?UTF-8?q?=20n=E1=BB=AF=20Vi=E1=BB=87t=20Nam=20v=C3=A0=2020/11=20Ng=C3=A0?=
  =?UTF-8?q?y=20Nh=C3=A0=20gi=C3=A1o=20Vi=E1=BB=87t=20Nam?=
 MIME-Version: 1.0
@@ -8273,7 +8273,7 @@ index 00000000..87124076
 From 0e10045f28cba51426b6c7d8f9283b80eacd5a8e Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 15:59:34 +0700
-Subject: [PATCH 07/55] =?UTF-8?q?M=C3=B9a=20xu=C3=A2n=20d=C3=B9ng=20?=
+Subject: [PATCH 07/56] =?UTF-8?q?M=C3=B9a=20xu=C3=A2n=20d=C3=B9ng=20?=
  =?UTF-8?q?=E1=BA=A3nh=20Nano=20Banana=20v=E1=BB=9Bi=20l=E1=BB=9Bp=20neon:?=
  =?UTF-8?q?=20gi=C3=A0n=20t=E1=BA=A1,=20b=C3=A1nh=20t=E1=BA=A1,=20bi?=
  =?UTF-8?q?=E1=BB=83n=20hoa=20=C4=91=C3=A0o,=20di=E1=BB=81u,=20d=C3=A2y=20?=
@@ -11415,7 +11415,7 @@ index 3e042427..cd0ca707 100644
 From 5fe4e616197abbf19ccee5a40381886bf68adc2b Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:00:42 +0700
-Subject: [PATCH 08/55] =?UTF-8?q?Revert=20"M=C3=B9a=20xu=C3=A2n=20d=C3=B9n?=
+Subject: [PATCH 08/56] =?UTF-8?q?Revert=20"M=C3=B9a=20xu=C3=A2n=20d=C3=B9n?=
  =?UTF-8?q?g=20=E1=BA=A3nh=20Nano=20Banana=20v=E1=BB=9Bi=20l=E1=BB=9Bp=20n?=
  =?UTF-8?q?eon:=20gi=C3=A0n=20t=E1=BA=A1,=20b=C3=A1nh=20t=E1=BA=A1,=20bi?=
  =?UTF-8?q?=E1=BB=83n=20hoa=20=C4=91=C3=A0o,=20di=E1=BB=81u,=20d=C3=A2y=20?=
@@ -14559,7 +14559,7 @@ index cd0ca707..3e042427 100644
 From 9dca5dc3643fbff89be0869aa01d0385ce50b5fa Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:03:45 +0700
-Subject: [PATCH 09/55] =?UTF-8?q?Ph=C3=A1o=20hoa=20b=E1=BA=AFn=20t?=
+Subject: [PATCH 09/56] =?UTF-8?q?Ph=C3=A1o=20hoa=20b=E1=BA=AFn=20t?=
  =?UTF-8?q?=E1=BB=AB=20d=C6=B0=E1=BB=9Bi=20l=C3=AAn=20r=E1=BB=93i=20m?=
  =?UTF-8?q?=E1=BB=9Bi=20n=E1=BB=95,=20c=C3=B3=20ch=E1=BB=9Bp=20s=C3=A1ng?=
 MIME-Version: 1.0
@@ -14647,7 +14647,7 @@ index 3e042427..974eea86 100644
 From 2fb4dc0e555c2840cd6660511b77100a80849fe4 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:27:32 +0700
-Subject: [PATCH 10/55] =?UTF-8?q?C=E1=BA=A3nh=20s=E1=BB=91ng=20=C4=91?=
+Subject: [PATCH 10/56] =?UTF-8?q?C=E1=BA=A3nh=20s=E1=BB=91ng=20=C4=91?=
  =?UTF-8?q?=E1=BB=99ng:=20nh=C3=A2n=20v=E1=BA=ADt,=20th=C3=BA,=20gi=C3=B3,?=
  =?UTF-8?q?=20c=E1=BB=B1c=20quang,=20=C4=91=C3=B2=20s=C3=B4ng=20H=C6=B0?=
  =?UTF-8?q?=C6=A1ng,=20thu=20Hu=E1=BA=BF/H=C3=A0=20N=E1=BB=99i=20lu=C3=A2n?=
@@ -16175,7 +16175,7 @@ index 974eea86..43de8075 100644
 From 7e1b897a8c54c831f5a7d2ac04f719ee1dbfb194 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:40:20 +0700
-Subject: [PATCH 11/55] =?UTF-8?q?C=E1=BA=ADp=20nh=E1=BA=ADt=20ki=E1=BB=83m?=
+Subject: [PATCH 11/56] =?UTF-8?q?C=E1=BA=ADp=20nh=E1=BA=ADt=20ki=E1=BB=83m?=
  =?UTF-8?q?=20tra=20theo=20t=C3=AAn=20wrupni.ls?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -16237,7 +16237,7 @@ index af0385dd..1f0cb6f3 100644
 From e43c620445b336584841bfffb8180f4e63ac209a Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:41:55 +0700
-Subject: [PATCH 12/55] =?UTF-8?q?Halloween:=20ph=C3=B9=20th=E1=BB=A7y=20ba?=
+Subject: [PATCH 12/56] =?UTF-8?q?Halloween:=20ph=C3=B9=20th=E1=BB=A7y=20ba?=
  =?UTF-8?q?y=20=C4=91=C3=BAng=20chi=E1=BB=81u,=20v=E1=BB=87t=20kh=C3=B3i?=
  =?UTF-8?q?=20sau=20ch=E1=BB=95i,=20kh=C3=B3i=20m=E1=BB=8Fng=20tr=C3=B4i?=
  =?UTF-8?q?=20v=C3=A0=20cu=E1=BB=99n=20l=C3=AAn?=
@@ -16314,7 +16314,7 @@ index 43de8075..208b84ca 100644
 From 56d30504d4f4c73eae480eb2a230322fcb4146ed Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:42:29 +0700
-Subject: [PATCH 13/55] =?UTF-8?q?Ruy=20b=C4=83ng=20m=C3=B9a=20thu=20ch?=
+Subject: [PATCH 13/56] =?UTF-8?q?Ruy=20b=C4=83ng=20m=C3=B9a=20thu=20ch?=
  =?UTF-8?q?=E1=BB=89=20ghi=20M=C3=99A=20THU?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -16351,7 +16351,7 @@ index 6484295b..d8bad691 100644
 From 6eb1a9fd19248d855e355eef9dec0c7e332ff231 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:45:42 +0700
-Subject: [PATCH 14/55] =?UTF-8?q?Halloween:=20kh=C3=B3i=20xanh=20l=C3=A1,?=
+Subject: [PATCH 14/56] =?UTF-8?q?Halloween:=20kh=C3=B3i=20xanh=20l=C3=A1,?=
  =?UTF-8?q?=20d=C3=A0y,=20bay=20s=C3=A1t=20m=E1=BA=B7t=20=C4=91=E1=BA=A5t?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -16431,7 +16431,7 @@ index d0fd4bea..8b505ee7 100644
 From f8fcf9f48e5d8e690fd03dc1cf462fcf70a931cb Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:56:22 +0700
-Subject: [PATCH 15/55] =?UTF-8?q?20/11:=20l=E1=BB=9Bp=20h=E1=BB=8Dc=20nh?=
+Subject: [PATCH 15/56] =?UTF-8?q?20/11:=20l=E1=BB=9Bp=20h=E1=BB=8Dc=20nh?=
  =?UTF-8?q?=C3=ACn=20t=E1=BB=AB=20cu=E1=BB=91i=20l=E1=BB=9Bp,=20c=C3=B4=20?=
  =?UTF-8?q?gi=C3=A1o=20tr=C3=AAn=20b=E1=BB=A5c=20ch=E1=BB=89=20b=E1=BA=A3n?=
  =?UTF-8?q?g,=20h=E1=BB=8Dc=20sinh=20qu=C3=A0ng=20kh=C4=83n=20=C4=91?=
@@ -16623,7 +16623,7 @@ index 208b84ca..111da838 100644
 From 2485abf7c719398c37cf856103bd5a44545984e0 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 17:21:45 +0700
-Subject: [PATCH 16/55] =?UTF-8?q?Ng=C3=A0y=20l=E1=BB=85=20ch=E1=BB=89=20hi?=
+Subject: [PATCH 16/56] =?UTF-8?q?Ng=C3=A0y=20l=E1=BB=85=20ch=E1=BB=89=20hi?=
  =?UTF-8?q?=E1=BB=87n=20t=E1=BB=AB=201=20ng=C3=A0y=20tr=C6=B0=E1=BB=9Bc=20?=
  =?UTF-8?q?=C4=91=E1=BA=BFn=201=20ng=C3=A0y=20sau?=
 MIME-Version: 1.0
@@ -16755,7 +16755,7 @@ index 68e4c1fc..a50a2cae 100644
 From 76611528797b85ae0ef71eff6806eacc7e587cad Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 17:25:31 +0700
-Subject: [PATCH 17/55] =?UTF-8?q?T=E1=BB=B1=20t=E1=BA=A3i=20l=E1=BA=A1i=20?=
+Subject: [PATCH 17/56] =?UTF-8?q?T=E1=BB=B1=20t=E1=BA=A3i=20l=E1=BA=A1i=20?=
  =?UTF-8?q?m=E1=BB=99t=20l=E1=BA=A7n=20khi=20c=C3=B3=20b=E1=BA=A3n=20m?=
  =?UTF-8?q?=E1=BB=9Bi=20l=C3=BAc=20v=E1=BB=ABa=20m=E1=BB=9F=20app?=
 MIME-Version: 1.0
@@ -16800,7 +16800,7 @@ index 1f045141..75a41e50 100644
 From aadfbb251dba8580f1f866201db6261542ea3da0 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 17:26:19 +0700
-Subject: [PATCH 18/55] =?UTF-8?q?Ng=C3=A0y=20l=E1=BB=85=20hi=E1=BB=87n=20t?=
+Subject: [PATCH 18/56] =?UTF-8?q?Ng=C3=A0y=20l=E1=BB=85=20hi=E1=BB=87n=20t?=
  =?UTF-8?q?=E1=BB=AB=203=20ng=C3=A0y=20tr=C6=B0=E1=BB=9Bc=20=C4=91?=
  =?UTF-8?q?=E1=BA=BFn=203=20ng=C3=A0y=20sau?=
 MIME-Version: 1.0
@@ -16924,7 +16924,7 @@ index a50a2cae..33aa673d 100644
 From 9d95e66d78fc54e7d7f8519877a95e64c4ac4f5a Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 18:28:41 +0700
-Subject: [PATCH 19/55] =?UTF-8?q?Dinh=20d=C6=B0=E1=BB=A1ng:=20kcal=20v?=
+Subject: [PATCH 19/56] =?UTF-8?q?Dinh=20d=C6=B0=E1=BB=A1ng:=20kcal=20v?=
  =?UTF-8?q?=C3=A0=20macro=20theo=20b=E1=BB=AFa,=20m=C3=B3n=20Vi=E1=BB=87t,?=
  =?UTF-8?q?=20m=C3=B3n=20c=E1=BB=A7a=20t=C3=B4i,=20m=E1=BB=A5c=20ti=C3=AAu?=
 MIME-Version: 1.0
@@ -17705,7 +17705,7 @@ index 00000000..adb2280d
 From 159ffc19de269bb2e51ffdd7c72b0aafbebe6fde Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 18:40:07 +0700
-Subject: [PATCH 20/55] =?UTF-8?q?T=C4=83ng=20ti=E1=BA=BFn=20k=C3=A9p=20?=
+Subject: [PATCH 20/56] =?UTF-8?q?T=C4=83ng=20ti=E1=BA=BFn=20k=C3=A9p=20?=
  =?UTF-8?q?=C4=91=E1=BB=81u=20=C4=91=E1=BA=B7n:=20gi=E1=BB=AF=20m=E1=BB=97?=
  =?UTF-8?q?i=20m=E1=BB=A9c=20N=20bu=E1=BB=95i?=
 MIME-Version: 1.0
@@ -18239,7 +18239,7 @@ index bd94a417..487d0cb3 100644
 From 440df77de547010a451be6599fecf0421c64e23d Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 19:34:48 +0700
-Subject: [PATCH 21/55] =?UTF-8?q?Dinh=20d=C6=B0=E1=BB=A1ng:=20ch=E1=BB=A5p?=
+Subject: [PATCH 21/56] =?UTF-8?q?Dinh=20d=C6=B0=E1=BB=A1ng:=20ch=E1=BB=A5p?=
  =?UTF-8?q?=20b=E1=BA=A3ng=20dinh=20d=C6=B0=E1=BB=A1ng,=20AI=20=C4=91?=
  =?UTF-8?q?=E1=BB=8Dc=20nh=C3=A3n=20(Gemini=20ho=E1=BA=B7c=20Claude,=20kh?=
  =?UTF-8?q?=C3=B3a=20c=E1=BB=A7a=20ng=C6=B0=E1=BB=9Di=20d=C3=B9ng)?=
@@ -18697,7 +18697,7 @@ index adb2280d..10874b82 100644
 From a133523ff43236d41aaf3344bad001add8605981 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 19:50:53 +0700
-Subject: [PATCH 22/55] =?UTF-8?q?N=C3=BAt=20ch=E1=BB=A5p=20nh=C3=A3n=20tr?=
+Subject: [PATCH 22/56] =?UTF-8?q?N=C3=BAt=20ch=E1=BB=A5p=20nh=C3=A3n=20tr?=
  =?UTF-8?q?=C3=AAn=20trang=20Dinh=20d=C6=B0=E1=BB=A1ng;=20m=E1=BB=9F=20?=
  =?UTF-8?q?=E1=BA=A3nh=20ch=E1=BA=AFc=20ch=E1=BA=AFn=20h=C6=A1n=20tr=C3=AA?=
  =?UTF-8?q?n=20iPhone?=
@@ -18752,7 +18752,7 @@ index 10874b82..e7abf739 100644
 From 99e106a97cc6b8bd3549a9955df2ac89e66b31e5 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 19:55:46 +0700
-Subject: [PATCH 23/55] =?UTF-8?q?AI=20=C4=91=E1=BB=8Dc=20nh=C3=A3n:=20hi?=
+Subject: [PATCH 23/56] =?UTF-8?q?AI=20=C4=91=E1=BB=8Dc=20nh=C3=A3n:=20hi?=
  =?UTF-8?q?=E1=BB=87n=20l=C3=BD=20do=20l=E1=BB=97i=20th=E1=BA=ADt,=20n?=
  =?UTF-8?q?=C3=BAt=20ki=E1=BB=83m=20tra=20kh=C3=B3a?=
 MIME-Version: 1.0
@@ -18896,7 +18896,7 @@ index e7abf739..499957ff 100644
 From cf81c4eb880e5ef79c5041e624cc23b2268e61e8 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 20:08:54 +0700
-Subject: [PATCH 24/55] =?UTF-8?q?Dinh=20d=C6=B0=E1=BB=A1ng:=20qu=C3=A9t=20?=
+Subject: [PATCH 24/56] =?UTF-8?q?Dinh=20d=C6=B0=E1=BB=A1ng:=20qu=C3=A9t=20?=
  =?UTF-8?q?m=C3=A3=20v=E1=BA=A1ch=20(m=C3=B3n=20c=E1=BB=A7a=20t=C3=B4i,=20?=
  =?UTF-8?q?r=E1=BB=93i=20Open=20Food=20Facts)?=
 MIME-Version: 1.0
@@ -19159,7 +19159,7 @@ index 499957ff..49a71513 100644
 From bfe1f7d5a8cede1b891730548e9f5897f23ba68a Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 20:11:18 +0700
-Subject: [PATCH 25/55] =?UTF-8?q?Bi=E1=BB=83u=20t=C6=B0=E1=BB=A3ng=20m?=
+Subject: [PATCH 25/56] =?UTF-8?q?Bi=E1=BB=83u=20t=C6=B0=E1=BB=A3ng=20m?=
  =?UTF-8?q?=C3=A3=20v=E1=BA=A1ch=20cho=20n=C3=BAt=20qu=C3=A9t?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -19212,7 +19212,7 @@ index 49a71513..cf7cf624 100644
 From c0cf4c6d2e46c5706a64ba06972e5cfde0bd4580 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 20:21:09 +0700
-Subject: [PATCH 26/55] =?UTF-8?q?Nh=E1=BA=ADp=20s=E1=BB=91=20m=C3=A3=20v?=
+Subject: [PATCH 26/56] =?UTF-8?q?Nh=E1=BA=ADp=20s=E1=BB=91=20m=C3=A3=20v?=
  =?UTF-8?q?=E1=BA=A1ch=20b=E1=BA=B1ng=20tay,=20ki=E1=BB=83m=20tra=20ch?=
  =?UTF-8?q?=E1=BB=AF=20s=E1=BB=91=20cu=E1=BB=91i?=
 MIME-Version: 1.0
@@ -19341,7 +19341,7 @@ index cf7cf624..041a743c 100644
 From 5df694c2e27e4e8b8a462122f6a45c6f504f04f4 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 20:58:11 +0700
-Subject: [PATCH 27/55] =?UTF-8?q?InBody;=20=C4=91=E1=BB=8Dc=20nh=C3=A3n=20?=
+Subject: [PATCH 27/56] =?UTF-8?q?InBody;=20=C4=91=E1=BB=8Dc=20nh=C3=A3n=20?=
  =?UTF-8?q?d=C3=B9ng=20chung=20askVision;=20d=E1=BB=8Bch=20m=C3=B4=20t?=
  =?UTF-8?q?=E1=BA=A3=20b=C3=A0i=20t=E1=BA=ADp=20(ti=E1=BA=BFng=20Vi?=
  =?UTF-8?q?=E1=BB=87t,=20=C4=91=E1=BB=A3t=201)?=
@@ -21254,7 +21254,7 @@ index 86c12d82..18523e5b 100644
 From d8348486acab5939349026ce2a8124527f66e8d3 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 21:11:58 +0700
-Subject: [PATCH 28/55] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
+Subject: [PATCH 28/56] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
  =?UTF-8?q?=C3=A0i=20t=E1=BA=ADp:=20t=E1=BA=A1=20=C4=91=C3=B2n,=20t?=
  =?UTF-8?q?=E1=BA=A1=20=C4=91=C6=A1n,=20c=C3=A1p,=20m=C3=A1y,=20smith,=20t?=
  =?UTF-8?q?=E1=BA=A1=20=E1=BA=A5m=20(=C4=91=E1=BB=A3t=201)?=
@@ -29008,7 +29008,7 @@ index 04fb728d..7a513b23 100644
 From fe635229f2adbfea487e47f2b78d93448158cb70 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 21:16:23 +0700
-Subject: [PATCH 29/55] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
+Subject: [PATCH 29/56] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
  =?UTF-8?q?=C3=A0i=20t=E1=BA=ADp=20(=C4=91=E1=BB=A3t=202)?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -31271,7 +31271,7 @@ index 7a513b23..39d94974 100644
 From b44c068b07d0ee64ba4fb85732982556e8007a68 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 21:21:17 +0700
-Subject: [PATCH 30/55] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
+Subject: [PATCH 30/56] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
  =?UTF-8?q?=C3=A0i=20t=E1=BA=ADp=20(=C4=91=E1=BB=A3t=203)?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -34309,7 +34309,7 @@ index 39d94974..09a9e0cb 100644
 From 5d40df264bff2dcfd198f7ce3bdacbeba8e988b8 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 21:25:21 +0700
-Subject: [PATCH 31/55] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
+Subject: [PATCH 31/56] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
  =?UTF-8?q?=C3=A0i=20t=E1=BA=ADp=20(=C4=91=E1=BB=A3t=204)?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -36686,7 +36686,7 @@ index 09a9e0cb..67e628d2 100644
 From 062172e2255fd8fd04a5f1c6f7aa6893012b3a1f Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 21:28:35 +0700
-Subject: [PATCH 32/55] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
+Subject: [PATCH 32/56] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
  =?UTF-8?q?=C3=A0i=20t=E1=BA=ADp=20(=C4=91=E1=BB=A3t=205)?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -38560,7 +38560,7 @@ index 67e628d2..5c129249 100644
 From c221e0d49e007b7b238a391f064bb4ad49dddd48 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 21:31:54 +0700
-Subject: [PATCH 33/55] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
+Subject: [PATCH 33/56] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
  =?UTF-8?q?=C3=A0i=20t=E1=BA=ADp=20(=C4=91=E1=BB=A3t=206)?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -40458,7 +40458,7 @@ index 5c129249..381730fd 100644
 From 21f56070c550c78e631be4bc3689e5a71e09035d Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 21:34:09 +0700
-Subject: [PATCH 34/55] =?UTF-8?q?D=E1=BB=8Bch=20xong=20to=C3=A0n=20b?=
+Subject: [PATCH 34/56] =?UTF-8?q?D=E1=BB=8Bch=20xong=20to=C3=A0n=20b?=
  =?UTF-8?q?=E1=BB=99=20m=C3=B4=20t=E1=BA=A3=20b=C3=A0i=20t=E1=BA=ADp=20san?=
  =?UTF-8?q?g=20ti=E1=BA=BFng=20Vi=E1=BB=87t?=
 MIME-Version: 1.0
@@ -41524,7 +41524,7 @@ index 381730fd..e40d857a 100644
 From 990413b6e5a4acdcd49e13cecc48709b8eb7ed01 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 22:04:50 +0700
-Subject: [PATCH 35/55] =?UTF-8?q?Giao=20di=E1=BB=87n=20m=E1=BB=9Bi:=20th?=
+Subject: [PATCH 35/56] =?UTF-8?q?Giao=20di=E1=BB=87n=20m=E1=BB=9Bi:=20th?=
  =?UTF-8?q?=E1=BA=BB=20k=C3=ADnh=20m=E1=BB=9D,=20ch=E1=BB=AF=20th=E1=BB=83?=
  =?UTF-8?q?=20thao,=20th=E1=BA=BB=20bu=E1=BB=95i=20t=E1=BA=ADp=20h=C3=B4m?=
  =?UTF-8?q?=20nay=20n=E1=BB=95i=20b=E1=BA=ADt?=
@@ -44532,7 +44532,7 @@ index 00000000..dc912841
 From 0609eceec56dd0bfd7225ebc0fb5ec2e03dced34 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sun, 20 Dec 2026 07:03:54 +0700
-Subject: [PATCH 36/55] =?UTF-8?q?S=E1=BB=ADa=20n=C3=BAt=20B=E1=BA=AFt=20?=
+Subject: [PATCH 36/56] =?UTF-8?q?S=E1=BB=ADa=20n=C3=BAt=20B=E1=BA=AFt=20?=
  =?UTF-8?q?=C4=91=E1=BA=A7u=20b=E1=BB=8B=20l=E1=BB=9Bp=20tuy=E1=BA=BFt=20c?=
  =?UTF-8?q?he,=20n=C3=BAt=20T=C3=B9y=20ch=E1=BB=89nh=20d=E1=BB=85=20=C4=91?=
  =?UTF-8?q?=E1=BB=8Dc=20h=C6=A1n?=
@@ -44589,7 +44589,7 @@ index dc912841..76bb195b 100644
 From 535c360925fc359b0c25329f2c2abe1466887d6f Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sun, 20 Dec 2026 23:05:53 +0700
-Subject: [PATCH 37/55] =?UTF-8?q?Nh=E1=BA=ADp=20t=E1=BB=87p=20k=E1=BA=BF?=
+Subject: [PATCH 37/56] =?UTF-8?q?Nh=E1=BA=ADp=20t=E1=BB=87p=20k=E1=BA=BF?=
  =?UTF-8?q?=20ho=E1=BA=A1ch:=20d=C3=B9ng=20lu=C3=B4n=20chu=20k=E1=BB=B3=20?=
  =?UTF-8?q?lu=C3=A2n=20phi=C3=AAn=20trong=20t=E1=BB=87p?=
 MIME-Version: 1.0
@@ -44772,7 +44772,7 @@ index f3c4f818..ca235359 100644
 From 4d0330f754d02c3b5faca911876ae19f80fafc40 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Mon, 21 Dec 2026 00:57:08 +0700
-Subject: [PATCH 38/55] =?UTF-8?q?Dinh=20d=C6=B0=E1=BB=A1ng:=20m=E1=BB=A5c?=
+Subject: [PATCH 38/56] =?UTF-8?q?Dinh=20d=C6=B0=E1=BB=A1ng:=20m=E1=BB=A5c?=
  =?UTF-8?q?=20ti=C3=AAu=20theo=20gi=C3=A1o=20=C3=A1n=20Foundation,=20theo?=
  =?UTF-8?q?=20d=C3=B5i=20c=C3=A2n=20n=E1=BA=B7ng=20tu=E1=BA=A7n,=20th?=
  =?UTF-8?q?=E1=BB=B1c=20=C4=91=C6=A1n=20t=E1=BB=B1=20l=E1=BA=ADp?=
@@ -45747,7 +45747,7 @@ index cc5d23bb..2c85d4e3 100644
 From 586eb21b60fd0c6dcdc1c2d66469aa805fea97b7 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Mon, 21 Dec 2026 01:08:56 +0700
-Subject: [PATCH 39/55] =?UTF-8?q?Th=E1=BB=B1c=20=C4=91=C6=A1n:=20ch?=
+Subject: [PATCH 39/56] =?UTF-8?q?Th=E1=BB=B1c=20=C4=91=C6=A1n:=20ch?=
  =?UTF-8?q?=E1=BB=8Dn=20th=E1=BB=B1c=20ph=E1=BA=A9m=20kh=C3=B4ng=20=C4=83n?=
  =?UTF-8?q?=20ho=E1=BA=B7c=20kh=C3=B4ng=20c=C3=B3?=
 MIME-Version: 1.0
@@ -45961,7 +45961,7 @@ index 2c85d4e3..5b6c168f 100644
 From 57b2825af8dc57dc1b5d4f23252909c058f7d228 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Mon, 21 Dec 2026 01:15:43 +0700
-Subject: [PATCH 40/55] =?UTF-8?q?Th=E1=BB=B1c=20=C4=91=C6=A1n:=20gi?=
+Subject: [PATCH 40/56] =?UTF-8?q?Th=E1=BB=B1c=20=C4=91=C6=A1n:=20gi?=
  =?UTF-8?q?=E1=BB=9D=20=C4=83n=20g=E1=BB=A3i=20=C3=BD=20theo=20gi=E1=BB=9D?=
  =?UTF-8?q?=20d=E1=BA=ADy,=20gi=E1=BB=9D=20t=E1=BA=ADp,=20gi=E1=BB=9D=20ng?=
  =?UTF-8?q?=E1=BB=A7?=
@@ -46193,7 +46193,7 @@ index 5b6c168f..00433cf2 100644
 From 02b4ea79a85722d6022c4a54ec0c89587aaa323b Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Mon, 21 Dec 2026 01:19:21 +0700
-Subject: [PATCH 41/55] =?UTF-8?q?Th=E1=BB=B1c=20=C4=91=C6=A1n:=20n=C3=BAt?=
+Subject: [PATCH 41/56] =?UTF-8?q?Th=E1=BB=B1c=20=C4=91=C6=A1n:=20n=C3=BAt?=
  =?UTF-8?q?=20ch=E1=BB=8Dn=20nhanh=20gi=E1=BB=9D=20t=E1=BA=ADp=207:00,=201?=
  =?UTF-8?q?4:00,=2017:00;=20gi=E1=BB=9D=20=C4=83n=20t=E1=BB=B1=20t=C3=ADnh?=
  =?UTF-8?q?=20l=E1=BA=A1i?=
@@ -46451,7 +46451,7 @@ index 00433cf2..ac3bb8e4 100644
 From da51b82398856be0f2d66761aebb2f1e256af2f1 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Mon, 21 Dec 2026 01:30:57 +0700
-Subject: [PATCH 42/55] =?UTF-8?q?Th=E1=BB=B1c=20=C4=91=C6=A1n:=20m=C3=B3n?=
+Subject: [PATCH 42/56] =?UTF-8?q?Th=E1=BB=B1c=20=C4=91=C6=A1n:=20m=C3=B3n?=
  =?UTF-8?q?=20=C4=83n=20Vi=E1=BB=87t=20k=C3=A8m=20c=C3=A1ch=20n=E1=BA=A5u,?=
  =?UTF-8?q?=20d=E1=BA=A7u=20v=C3=A0=20nguy=C3=AAn=20li=E1=BB=87u=20ph?=
  =?UTF-8?q?=E1=BB=A5=20t=C3=ADnh=20v=C3=A0o=20macro,=20th=C3=AAm=20=C4=91?=
@@ -47035,7 +47035,7 @@ index ac3bb8e4..c0348d82 100644
 From 15b038ef83505f1c4d3b22e1cd35b1ce7bd97938 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Mon, 21 Dec 2026 01:31:24 +0700
-Subject: [PATCH 43/55] =?UTF-8?q?S=E1=BB=ADa=20m=E1=BA=B9o=20s=E1=BB=AFa?=
+Subject: [PATCH 43/56] =?UTF-8?q?S=E1=BB=ADa=20m=E1=BA=B9o=20s=E1=BB=AFa?=
  =?UTF-8?q?=20chua=20tr=C6=B0=E1=BB=9Bc=20ng=E1=BB=A7?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -47065,7 +47065,7 @@ index 1b851e38..32b3dd11 100644
 From 76c3854c3c1b05b71b51a3293251a4a8b533f102 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Mon, 21 Dec 2026 01:36:14 +0700
-Subject: [PATCH 44/55] =?UTF-8?q?Th=E1=BB=B1c=20=C4=91=C6=A1n:=20danh=20s?=
+Subject: [PATCH 44/56] =?UTF-8?q?Th=E1=BB=B1c=20=C4=91=C6=A1n:=20danh=20s?=
  =?UTF-8?q?=C3=A1ch=20c=E1=BA=A7n=20mua=20trong=20ng=C3=A0y;=20gi=E1=BB=AF?=
  =?UTF-8?q?=20th=E1=BB=B1c=20=C4=91=C6=A1n=20khi=20=C4=91=E1=BB=95i=20ng?=
  =?UTF-8?q?=C3=A0y=20t=E1=BA=ADp=20hay=20=C4=91=C3=A1nh=20d=E1=BA=A5u?=
@@ -47292,7 +47292,7 @@ index c0348d82..7056ba37 100644
 From 768902b6cc11b3c84aa25ce4e54210741284adff Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Mon, 21 Dec 2026 09:56:34 +0700
-Subject: [PATCH 45/55] =?UTF-8?q?=C4=90i=20ch=E1=BB=A3=20cho=20nhi?=
+Subject: [PATCH 45/56] =?UTF-8?q?=C4=90i=20ch=E1=BB=A3=20cho=20nhi?=
  =?UTF-8?q?=E1=BB=81u=20ng=C3=A0y:=20ch=E1=BB=8Dn=20ng=C3=A0y=20b=E1=BA=AF?=
  =?UTF-8?q?t=20=C4=91=E1=BA=A7u,=20s=E1=BB=91=20ng=C3=A0y,=20b=E1=BB=8F=20?=
  =?UTF-8?q?b=E1=BB=9Bt=20ng=C3=A0y;=20ng=C3=A0y=20t=E1=BA=ADp/ngh=E1=BB=89?=
@@ -47547,7 +47547,7 @@ index 7056ba37..916c29da 100644
 From bd84631572d6d4c0cf80ea7e9e102c4fc441b74b Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Mon, 21 Dec 2026 10:07:11 +0700
-Subject: [PATCH 46/55] =?UTF-8?q?Th=C3=AAm=20kho=E1=BA=A3ng=2040=20nguy?=
+Subject: [PATCH 46/56] =?UTF-8?q?Th=C3=AAm=20kho=E1=BA=A3ng=2040=20nguy?=
  =?UTF-8?q?=C3=AAn=20li=E1=BB=87u=20Vi=E1=BB=87t=20(c=C3=A1=20basa,=20c?=
  =?UTF-8?q?=C3=A1=20l=C3=B3c,=20ngh=C3=AAu,=20v=E1=BB=8Bt,=20b=C3=BAn,=20p?=
  =?UTF-8?q?h=E1=BB=9F,=20khoai=20m=C3=B4n,=20b=E1=BA=AFp,=20=C4=91?=
@@ -47956,7 +47956,7 @@ index 916c29da..a5822946 100644
 From b97587ee7bdace555748da2e4c83af5ebc5a51ba Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Mon, 21 Dec 2026 10:14:49 +0700
-Subject: [PATCH 47/55] =?UTF-8?q?Ch=E1=BB=8Dn=20th=E1=BB=B1c=20ph=E1=BA=A9?=
+Subject: [PATCH 47/56] =?UTF-8?q?Ch=E1=BB=8Dn=20th=E1=BB=B1c=20ph=E1=BA=A9?=
  =?UTF-8?q?m:=20th=C3=AAm=20m=E1=BB=A9c=20=C3=8Dt=20=C4=83n=20(th=C6=B0a?=
  =?UTF-8?q?=20h=C6=A1n,=20t=E1=BB=91i=20=C4=91a=201=20l=E1=BA=A7n=20m?=
  =?UTF-8?q?=E1=BB=97i=20ng=C3=A0y)?=
@@ -48168,7 +48168,7 @@ index a5822946..e2326905 100644
 From 13bfad1f64e004019e9674df561785df01fa00d1 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Mon, 21 Dec 2026 11:44:02 +0700
-Subject: [PATCH 48/55] =?UTF-8?q?InBody=20t=E1=BB=B1=20=C4=91=E1=BA=B7t=20?=
+Subject: [PATCH 48/56] =?UTF-8?q?InBody=20t=E1=BB=B1=20=C4=91=E1=BA=B7t=20?=
  =?UTF-8?q?m=E1=BB=A5c=20ti=C3=AAu=20dinh=20d=C6=B0=E1=BB=A1ng=20theo=20ng?=
  =?UTF-8?q?hi=C3=AAn=20c=E1=BB=A9u:=20recomp,=20cut=20ch=E1=BA=ADm,=20lean?=
  =?UTF-8?q?=20bulk=20theo=20tr=C3=ACnh=20=C4=91=E1=BB=99;=20so=20s=C3=A1nh?=
@@ -48813,7 +48813,7 @@ index e2326905..54ee1541 100644
 From 7a883ffab0dfe3960fd1746d79ffc0873f409844 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Mon, 21 Dec 2026 11:46:01 +0700
-Subject: [PATCH 49/55] =?UTF-8?q?Ch=C6=B0a=20c=C3=B3=20s=E1=BB=91=20b?=
+Subject: [PATCH 49/56] =?UTF-8?q?Ch=C6=B0a=20c=C3=B3=20s=E1=BB=91=20b?=
  =?UTF-8?q?=C6=B0=E1=BB=9Bc:=20t=E1=BA=A1m=20t=C3=ADnh=20V=E1=BA=ADn=20?=
  =?UTF-8?q?=C4=91=E1=BB=99ng=20nh=E1=BA=B9,=20h=C6=B0=E1=BB=9Bng=20d?=
  =?UTF-8?q?=E1=BA=ABn=20l=E1=BA=A5y=20s=E1=BB=91=20b=C6=B0=E1=BB=9Bc=20tr?=
@@ -48893,7 +48893,7 @@ index 54ee1541..d2a0ec64 100644
 From e2b5020696e31c0140743190223713dcc5f52e60 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Mon, 21 Dec 2026 12:03:01 +0700
-Subject: [PATCH 50/55] =?UTF-8?q?Logo=20m=E1=BB=9Bi:=20W=20=C4=91=E1=BA=A9?=
+Subject: [PATCH 50/56] =?UTF-8?q?Logo=20m=E1=BB=9Bi:=20W=20=C4=91=E1=BA=A9?=
  =?UTF-8?q?y=20t=E1=BA=A1,=20=C4=91=E1=BA=A7u=20l=C3=A0=20b=C3=A1nh=20t?=
  =?UTF-8?q?=E1=BA=A1,=20.ls=20m=C3=A0u=20t=C3=ADm,=20by=20Vignorem?=
 MIME-Version: 1.0
@@ -49046,7 +49046,7 @@ index 46b9385c..d4a139ff 100644
 From 478854f8ba00b8ca98dcfcb62e5f51b726bc72d3 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Mon, 21 Dec 2026 12:04:19 +0700
-Subject: [PATCH 51/55] =?UTF-8?q?Logo:=20=C4=91=E1=BA=A7u=20l=C3=A0=20b?=
+Subject: [PATCH 51/56] =?UTF-8?q?Logo:=20=C4=91=E1=BA=A7u=20l=C3=A0=20b?=
  =?UTF-8?q?=C3=A1nh=20t=E1=BA=A1=20gang=20in=2045=20LBS?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -49119,7 +49119,7 @@ index a9eab3c2..ec0390ec 100644
 From 9119e5eaad4b0549862aeba3c3e921ba130b7f12 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Mon, 21 Dec 2026 12:08:22 +0700
-Subject: [PATCH 52/55] =?UTF-8?q?Ch=E1=BB=AF=20logo=20s=C3=A1ng=20h=C6=A1n?=
+Subject: [PATCH 52/56] =?UTF-8?q?Ch=E1=BB=AF=20logo=20s=C3=A1ng=20h=C6=A1n?=
  =?UTF-8?q?=20c=C3=B3=20qu=E1=BA=A7ng=20neon,=20b=E1=BA=A3ng=20neon=20c?=
  =?UTF-8?q?=C3=B3=20m=E1=BA=B7t=20s=C3=A0n=20ph=E1=BA=A3n=20chi=E1=BA=BFu?=
 MIME-Version: 1.0
@@ -49155,7 +49155,7 @@ index d4a139ff..e267d675 100644
 From 73fd893f879012f3349f094cc342f2da6ba7a0e7 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Mon, 21 Dec 2026 12:47:33 +0700
-Subject: [PATCH 53/55] =?UTF-8?q?AI:=20t=E1=BB=B1=20th=E1=BB=AD=20l?=
+Subject: [PATCH 53/56] =?UTF-8?q?AI:=20t=E1=BB=B1=20th=E1=BB=AD=20l?=
  =?UTF-8?q?=E1=BA=A1i=20khi=20m=C3=A1y=20ch=E1=BB=A7=20qu=C3=A1=20t?=
  =?UTF-8?q?=E1=BA=A3i,=20=C4=91=E1=BB=95i=20sang=20model=20Flash=20kh?=
  =?UTF-8?q?=C3=A1c?=
@@ -49307,7 +49307,7 @@ index 9fa8b789..77ee7c45 100644
 From c2b42b0eabf7965b0c52ff0fb99fa6543d1103b0 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Mon, 21 Dec 2026 13:00:13 +0700
-Subject: [PATCH 54/55] =?UTF-8?q?Intro:=20th=C3=AAm=204=20nh=C3=A3n=20t?=
+Subject: [PATCH 54/56] =?UTF-8?q?Intro:=20th=C3=AAm=204=20nh=C3=A3n=20t?=
  =?UTF-8?q?=C3=ADnh=20n=C4=83ng=20neon=20d=C6=B0=E1=BB=9Bi=20logo?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -49368,7 +49368,7 @@ index e267d675..6821ac72 100644
 From 9eec648c86022a260aa24009d559d3ac5a035fd4 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Mon, 21 Dec 2026 13:10:32 +0700
-Subject: [PATCH 55/55] =?UTF-8?q?Ch=E1=BB=A7=20=C4=91=E1=BB=81=20intro=20?=
+Subject: [PATCH 55/56] =?UTF-8?q?Ch=E1=BB=A7=20=C4=91=E1=BB=81=20intro=20?=
  =?UTF-8?q?=C4=90=C3=AAm=20th=C3=A0nh=20ph=E1=BB=91:=20l=C3=A1i=20xe=20qua?=
  =?UTF-8?q?=20ph=E1=BB=91=20=C4=91=C3=AAm=20t=E1=BB=9Bi=20ph=C3=B2ng=20gym?=
 MIME-Version: 1.0
@@ -50077,6 +50077,485 @@ index 487d0cb3..fa5e043d 100644
          <Row icon="image" iconTint="var(--blue)" title="Cảnh nền đầu màn hình" subtitle="Tranh của dịp đang diễn ra, mờ dần xuống trang">
            <Switch aria-label="Cảnh nền đầu màn hình" checked={S.seasonal?.backdrop !== false}
              onChange={v => update(s => { s.seasonal = { ...(s.seasonal || {}), backdrop: v } })} />
+-- 
+2.43.0
+
+
+From 786b5e27d340b941cfc7a85975e450a686245a80 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Mon, 21 Dec 2026 16:45:05 +0700
+Subject: [PATCH 56/56] =?UTF-8?q?T=C4=83ng=20ti=E1=BA=BFn=20k=C3=A9p:=20tu?=
+ =?UTF-8?q?=E1=BB=B3=20ch=E1=BB=8Dn=20ch=E1=BB=89=20t=C4=83ng=20t=E1=BA=A1?=
+ =?UTF-8?q?=20sau=20N=20bu=E1=BB=95i=20li=E1=BB=81n=20ch=E1=BA=A1m=20?=
+ =?UTF-8?q?=C4=91=E1=BB=89nh=20kho=E1=BA=A3ng=20rep?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+---
+ .../src/lib/progression.steady-hold.test.js   | 34 +++++++++++++++++++
+ frontend/src/lib/progression.ts               |  8 +++++
+ frontend/src/locales/ar.js                    |  1 +
+ frontend/src/locales/bn.js                    |  1 +
+ frontend/src/locales/ca.js                    |  1 +
+ frontend/src/locales/cs.js                    |  1 +
+ frontend/src/locales/da.js                    |  1 +
+ frontend/src/locales/de.js                    |  1 +
+ frontend/src/locales/es.js                    |  1 +
+ frontend/src/locales/fa.js                    |  1 +
+ frontend/src/locales/fi.js                    |  1 +
+ frontend/src/locales/fr.js                    |  1 +
+ frontend/src/locales/he.js                    |  1 +
+ frontend/src/locales/hi.js                    |  1 +
+ frontend/src/locales/hu.js                    |  1 +
+ frontend/src/locales/id.js                    |  1 +
+ frontend/src/locales/it.js                    |  1 +
+ frontend/src/locales/ja.js                    |  1 +
+ frontend/src/locales/ko.js                    |  1 +
+ frontend/src/locales/lt.js                    |  1 +
+ frontend/src/locales/pl.js                    |  1 +
+ frontend/src/locales/pt-BR.js                 |  1 +
+ frontend/src/locales/pt.js                    |  1 +
+ frontend/src/locales/ru.js                    |  1 +
+ frontend/src/locales/sv.js                    |  1 +
+ frontend/src/locales/th.js                    |  1 +
+ frontend/src/locales/tr.js                    |  1 +
+ frontend/src/locales/uk.js                    |  1 +
+ frontend/src/locales/vi.js                    |  1 +
+ frontend/src/locales/zh-TW.js                 |  1 +
+ frontend/src/locales/zh.js                    |  1 +
+ frontend/src/views/Settings.jsx               |  8 ++---
+ 32 files changed, 75 insertions(+), 4 deletions(-)
+
+diff --git a/frontend/src/lib/progression.steady-hold.test.js b/frontend/src/lib/progression.steady-hold.test.js
+index 464a89e4..468f7685 100644
+--- a/frontend/src/lib/progression.steady-hold.test.js
++++ b/frontend/src/lib/progression.steady-hold.test.js
+@@ -48,3 +48,37 @@ describe('steady double progression, held N sessions per level', () => {
+     expect(next(3, sess(6, 42.5, [6, 6, 6]), sess(6, 42.5, [6, 6, 6]), sess(6, 42.5, [6, 6, 6]))).toMatchObject({ kind: 'hold', weight: 42.5, reps: 7 })
+   })
+ })
++
++// The same patience for plain double progression: the reps climb freely, the weight waits.
++const dcfg = { id: LIFT, sets: 2, reps: 8, repsMin: 6, weight: 60, prog: 'double' }
++const dplan = { sets: 2, reps: 8, repsMin: 6, weight: 60 }
++const dsess = (goal, w, reps) => ({
++  d: '2026-05-' + String(++day).padStart(2, '0'), routineIds: ['r'],
++  entries: [{ id: LIFT, planned: { ...dplan }, target: { ...dplan, reps: goal }, sets: reps.map(r => ({ w, r, done: true })) }],
++})
++const dnext = (hold, ...workouts) => nextPrescription({ unit: 'kg', steadyHold: hold, workouts }, dcfg, R)
++
++describe('double progression, top of the range held N sessions', () => {
++  it('with 1, adds weight right after every set reaches the top, as before', () => {
++    day = 0
++    expect(dnext(1, dsess(8, 60, [8, 8]))).toMatchObject({ kind: 'up', weight: 62.5, reps: 6 })
++  })
++  it('with 2, holds the weight once more after the first time at the top', () => {
++    day = 0
++    const r = dnext(2, dsess(7, 60, [7, 6]), dsess(8, 60, [8, 8]))
++    expect(r).toMatchObject({ kind: 'hold', weight: 60, reps: 8 })
++    expect(r.why).toEqual(['Top of the rep range in every set, {0} of {1} sessions at this weight. Same weight once more.', 1, 2])
++  })
++  it('adds weight after two sessions in a row at the top', () => {
++    day = 0
++    expect(dnext(2, dsess(7, 60, [7, 7]), dsess(8, 60, [8, 8]), dsess(8, 60, [8, 8]))).toMatchObject({ kind: 'up', weight: 62.5, reps: 6 })
++  })
++  it('a session short of the top in between starts the count again', () => {
++    day = 0
++    expect(dnext(2, dsess(8, 60, [8, 8]), dsess(8, 60, [8, 7]), dsess(8, 60, [8, 8]))).toMatchObject({ kind: 'hold', weight: 60, reps: 8 })
++  })
++  it('below the top the reps still climb freely', () => {
++    day = 0
++    expect(dnext(2, dsess(6, 60, [7, 7]))).toMatchObject({ kind: 'hold', weight: 60, reps: 8 })
++  })
++})
+diff --git a/frontend/src/lib/progression.ts b/frontend/src/lib/progression.ts
+index e07f31dc..72ad7c4b 100644
+--- a/frontend/src/lib/progression.ts
++++ b/frontend/src/lib/progression.ts
+@@ -972,6 +972,14 @@ export function nextPrescription(S: State, cfg: ExerciseCfg, routine?: Routine |
+     // session, not "reached the top". Double progression must not add weight until every set
+     // actually reaches the top of the range (issue #278).
+     if (last.ok && last.low! >= top) {
++      // wrupni.ls: with a hold of N (S.steadyHold), the top of the range has to come in every set
++      // N sessions in a row at this weight before the weight goes up; 1 is the rule as it was.
++      const hold = steadyHoldOf(S)
++      if (hold > 1) {
++        let clean = 0
++        for (let i = sessions.length - 1; i >= 0 && sessions[i]!.weight === last.weight && sessions[i]!.low! >= top; i--) clean++
++        if (clean < hold) return { policy, kind: 'hold', weight: w, reps: top, why: ['Top of the rep range in every set, {0} of {1} sessions at this weight. Same weight once more.', clean, hold] }
++      }
+       if (topped(w)) return toppedOut(w, { reps: top })
+       const up = harder(w, inc)
+       // Over owned bells the step is whatever the next one is: 9 → 11 is 2 kg, 18 → 19 is 1.
+diff --git a/frontend/src/locales/ar.js b/frontend/src/locales/ar.js
+index 551ad1a9..fb6fa252 100644
+--- a/frontend/src/locales/ar.js
++++ b/frontend/src/locales/ar.js
+@@ -5113,6 +5113,7 @@ export default {
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "الوزن نفسه، وراحة أقل قليلًا كلما كانت كل المجموعات نظيفة. عند أقصر راحة يزيد الوزن وتبدأ الراحة من جديد.",
+   "Every set hit {0}. Same weight, {1} reps this time.": "كل مجموعة وصلت إلى {0}. الوزن نفسه، {1} تكرارات هذه المرة.",
+   "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "وصلت كل المجموعات إلى {0}، {1} من {2} جلسات في هذا المستوى. نفس الوزن والتكرارات مرة أخرى.",
++  "Top of the rep range in every set, {0} of {1} sessions at this weight. Same weight once more.": "وصلت كل مجموعة إلى أعلى نطاق التكرارات، {0} من {1} جلسات بهذا الوزن. نفس الوزن مرة أخرى.",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "لم تصل كل المجموعات إلى {0} بعد. الوزن والهدف نفسهما مرة أخرى (بقي {1} من {2}).",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "كل المجموعات نظيفة. الوزن نفسه مع راحة أقل بـ {0} ث: {1} ث.",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "نظيف عند أقصر راحة. مساعدة أقل بـ {0} {1}، والراحة تعود إلى {2} ث.",
+diff --git a/frontend/src/locales/bn.js b/frontend/src/locales/bn.js
+index 4b377675..ed02fe34 100644
+--- a/frontend/src/locales/bn.js
++++ b/frontend/src/locales/bn.js
+@@ -5137,6 +5137,7 @@ export default {
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "একই ওজন, প্রতিবার সব সেট পরিষ্কার হলে একটু কম বিরতি। সবচেয়ে ছোট বিরতিতে ওজন বাড়ে আর বিরতি আবার শুরু হয়।",
+   "Every set hit {0}. Same weight, {1} reps this time.": "প্রতিটি সেট {0} করেছে। একই ওজন, এবার {1} রেপ।",
+   "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "প্রতিটি সেটে {0} হয়েছে, এই স্তরে {2}টির মধ্যে {1}টি সেশন। আরও একবার একই ওজন ও রেপ।",
++  "Top of the rep range in every set, {0} of {1} sessions at this weight. Same weight once more.": "প্রতিটি সেটে রেপ রেঞ্জের শীর্ষে পৌঁছেছেন, এই ওজনে {1}টির মধ্যে {0}টি সেশন। আরও একবার একই ওজন।",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "এখনো সব সেট {0}-এ পৌঁছায়নি। একই ওজন ও লক্ষ্য আবার ({2}-এর মধ্যে {1} বাকি)।",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "সব সেট পরিষ্কার। একই ওজন, {0} সেকেন্ড কম বিরতি: {1} সেকেন্ড।",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "সবচেয়ে ছোট বিরতিতে পরিষ্কার। {0} {1} কম সহায়তা, বিরতি আবার {2} সেকেন্ড।",
+diff --git a/frontend/src/locales/ca.js b/frontend/src/locales/ca.js
+index ad16658b..cd0e428e 100644
+--- a/frontend/src/locales/ca.js
++++ b/frontend/src/locales/ca.js
+@@ -4332,6 +4332,7 @@ export default {
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "Mateix pes i una mica menys de descans cada cop que totes les sèries siguin netes. Quan arribis al descans mínim, puja el pes i es reinicia el temps de descans.",
+   "Every set hit {0}. Same weight, {1} reps this time.": "Totes les sèries han arribat a {0}. Mateix pes i {1} repeticions aquesta vegada.",
+   "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "Totes les sèries han arribat a {0}, {1} de {2} sessions en aquest nivell. Mateix pes i repeticions un cop més.",
++  "Top of the rep range in every set, {0} of {1} sessions at this weight. Same weight once more.": "Totes les sèries al màxim del rang de repeticions, {0} de {1} sessions amb aquest pes. El mateix pes una vegada més.",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "Encara no totes les sèries han assolit {0}. Es repeteix el mateix pes i objectiu (en falten {1} de {2}).",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "Totes les sèries netes. Mateix pes amb {0} s menys de descans: {1} s.",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "Net amb el descans mínim. {0} {1} menys d'ajuda i el descans torna a {2} s.",
+diff --git a/frontend/src/locales/cs.js b/frontend/src/locales/cs.js
+index b96785f8..34fa6d59 100644
+--- a/frontend/src/locales/cs.js
++++ b/frontend/src/locales/cs.js
+@@ -5024,6 +5024,7 @@ export default {
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "Stejná váha, o něco kratší pauza pokaždé, když jsou všechny série čisté. U nejkratší pauzy jde váha nahoru a pauza začíná znovu.",
+   "Every set hit {0}. Same weight, {1} reps this time.": "Každá série dala {0}. Stejná váha, tentokrát {1} opakování.",
+   "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "Všechny série dosáhly {0}, {1} z {2} tréninků na této úrovni. Ještě jednou stejná váha i opakování.",
++  "Top of the rep range in every set, {0} of {1} sessions at this weight. Same weight once more.": "Horní hranice rozsahu opakování v každé sérii, {0} z {1} tréninků s touto váhou. Ještě jednou stejná váha.",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "Ještě ne každá série dala {0}. Stejná váha a cíl ještě jednou (zbývá {1} z {2}).",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "Všechny série čisté. Stejná váha s pauzou o {0} s kratší: {1} s.",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "Čistě při nejkratší pauze. O {0} {1} méně pomoci, pauza zpět na {2} s.",
+diff --git a/frontend/src/locales/da.js b/frontend/src/locales/da.js
+index 3a7e32eb..07afb855 100644
+--- a/frontend/src/locales/da.js
++++ b/frontend/src/locales/da.js
+@@ -5010,6 +5010,7 @@ export default {
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "Samme vægt, lidt kortere pause hver gang alle sæt er rene. Ved din korteste pause går vægten op, og pausen starter forfra.",
+   "Every set hit {0}. Same weight, {1} reps this time.": "Hvert sæt ramte {0}. Samme vægt, {1} reps denne gang.",
+   "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "Alle sæt nåede {0}, {1} af {2} træninger på dette niveau. Samme vægt og gentagelser én gang til.",
++  "Top of the rep range in every set, {0} of {1} sessions at this weight. Same weight once more.": "Toppen af gentagelsesintervallet i alle sæt, {0} af {1} træninger med denne vægt. Samme vægt én gang til.",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "Ikke alle sæt har nået {0} endnu. Samme vægt og mål igen ({1} af {2} tilbage).",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "Alle sæt rene. Samme vægt med {0} s kortere pause: {1} s.",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "Rent ved din korteste pause. {0} {1} mindre hjælp, pausen tilbage til {2} s.",
+diff --git a/frontend/src/locales/de.js b/frontend/src/locales/de.js
+index a69cf35c..4a61f216 100644
+--- a/frontend/src/locales/de.js
++++ b/frontend/src/locales/de.js
+@@ -5078,6 +5078,7 @@ export default {
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "Gleiches Gewicht, jedes Mal etwas weniger Pause, wenn jeder Satz sauber war. Bei der kürzesten Pause geht das Gewicht hoch und die Pause fängt von vorn an.",
+   "Every set hit {0}. Same weight, {1} reps this time.": "Jeder Satz hat {0} geschafft. Gleiches Gewicht, diesmal {1} Wiederholungen.",
+   "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "Jeder Satz hat {0} geschafft, {1} von {2} Einheiten auf dieser Stufe. Noch einmal gleiches Gewicht und gleiche Wiederholungen.",
++  "Top of the rep range in every set, {0} of {1} sessions at this weight. Same weight once more.": "Obere Grenze des Wiederholungsbereichs in jedem Satz, {0} von {1} Einheiten mit diesem Gewicht. Noch einmal gleiches Gewicht.",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "Noch nicht jeder Satz hat {0} erreicht. Gleiches Gewicht und Ziel noch einmal (noch {1} von {2}).",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "Jeder Satz sauber. Gleiches Gewicht mit {0} s weniger Pause: {1} s.",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "Sauber bei der kürzesten Pause. {0} {1} weniger Hilfe, Pause zurück auf {2} s.",
+diff --git a/frontend/src/locales/es.js b/frontend/src/locales/es.js
+index 03fd0b7d..6fa04b50 100644
+--- a/frontend/src/locales/es.js
++++ b/frontend/src/locales/es.js
+@@ -5058,6 +5058,7 @@ export default {
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "Mismo peso, un poco menos de descanso cada vez que todas las series salen limpias. En tu descanso más corto sube el peso y el descanso empieza de nuevo.",
+   "Every set hit {0}. Same weight, {1} reps this time.": "Todas las series llegaron a {0}. Mismo peso, {1} repeticiones esta vez.",
+   "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "Todas las series llegaron a {0}, {1} de {2} sesiones en este nivel. Mismo peso y repeticiones una vez más.",
++  "Top of the rep range in every set, {0} of {1} sessions at this weight. Same weight once more.": "Tope del rango de repeticiones en todas las series, {0} de {1} sesiones con este peso. El mismo peso una vez más.",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "No todas las series llegaron a {0} todavía. Mismo peso y objetivo otra vez (quedan {1} de {2}).",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "Todas las series limpias. Mismo peso con {0} s menos de descanso: {1} s.",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "Limpio con tu descanso más corto. {0} {1} menos de ayuda, descanso de vuelta a {2} s.",
+diff --git a/frontend/src/locales/fa.js b/frontend/src/locales/fa.js
+index 17d8dad7..5abde372 100644
+--- a/frontend/src/locales/fa.js
++++ b/frontend/src/locales/fa.js
+@@ -5024,6 +5024,7 @@ export default {
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "همان وزنه، هر بار که همه ست‌ها تمیز بودند کمی استراحت کمتر. در کوتاه‌ترین استراحت وزنه بیشتر می‌شود و استراحت از اول شروع می‌شود.",
+   "Every set hit {0}. Same weight, {1} reps this time.": "همه ست‌ها به {0} رسیدند. همان وزنه، این بار {1} تکرار.",
+   "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "همه ست‌ها به {0} رسیدند، {1} از {2} جلسه در این سطح. یک بار دیگر همان وزنه و تکرار.",
++  "Top of the rep range in every set, {0} of {1} sessions at this weight. Same weight once more.": "در همه ست‌ها به سقف بازه تکرار رسیدید، {0} از {1} جلسه با این وزنه. یک بار دیگر همین وزنه.",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "هنوز همه ست‌ها به {0} نرسیده‌اند. همان وزنه و هدف دوباره ({1} از {2} مانده).",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "همه ست‌ها تمیز. همان وزنه با {0} ثانیه استراحت کمتر: {1} ثانیه.",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "تمیز در کوتاه‌ترین استراحت. {0} {1} کمک کمتر، استراحت دوباره {2} ثانیه.",
+diff --git a/frontend/src/locales/fi.js b/frontend/src/locales/fi.js
+index a3dc9c39..be39bee5 100644
+--- a/frontend/src/locales/fi.js
++++ b/frontend/src/locales/fi.js
+@@ -4999,6 +4999,7 @@ export default {
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "Sama paino, hieman lyhyempi tauko joka kerta, kun kaikki sarjat ovat puhtaita. Kun lyhin tauko saavutetaan, paino nousee ja tauon pituus palaa alkuun.",
+   "Every set hit {0}. Same weight, {1} reps this time.": "Jokainen sarja ylsi {0} toistoon. Sama paino, tällä kertaa {1} toistoa.",
+   "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "Jokainen sarja yltti {0}, {1}/{2} treeniä tällä tasolla. Sama paino ja toistot vielä kerran.",
++  "Top of the rep range in every set, {0} of {1} sessions at this weight. Same weight once more.": "Toistoalueen yläpää joka sarjassa, {0}/{1} treeniä tällä painolla. Sama paino vielä kerran.",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "Kaikki sarjat eivät vielä yltäneet {0} toistoon. Sama paino ja tavoite uudelleen ({1}/{2} jäljellä).",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "Kaikki sarjat puhtaita. Sama paino, {0} s lyhyempi tauko: {1} s.",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "Puhtaasti lyhimmälläkin tauolla. {0} {1} vähemmän avustusta, tauko takaisin: {2} s.",
+diff --git a/frontend/src/locales/fr.js b/frontend/src/locales/fr.js
+index 96ac2866..ee58eaa0 100644
+--- a/frontend/src/locales/fr.js
++++ b/frontend/src/locales/fr.js
+@@ -5058,6 +5058,7 @@ export default {
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "Même charge, un peu moins de repos chaque fois que toutes les séries sont propres. Au repos le plus court, la charge augmente et le repos repart de zéro.",
+   "Every set hit {0}. Same weight, {1} reps this time.": "Chaque série a fait {0}. Même charge, {1} répétitions cette fois.",
+   "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "Chaque série a atteint {0}, {1} séance(s) sur {2} à ce niveau. Même charge et mêmes répétitions une fois de plus.",
++  "Top of the rep range in every set, {0} of {1} sessions at this weight. Same weight once more.": "Haut de la plage de répétitions à chaque série, {0} séance(s) sur {1} à cette charge. Même charge une fois de plus.",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "Toutes les séries n’ont pas encore atteint {0}. Même charge et même objectif ({1} sur {2} restants).",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "Toutes les séries propres. Même charge avec {0} s de repos en moins : {1} s.",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "Propre au repos le plus court. {0} {1} d’aide en moins, repos de retour à {2} s.",
+diff --git a/frontend/src/locales/he.js b/frontend/src/locales/he.js
+index f9396662..623ba1a5 100644
+--- a/frontend/src/locales/he.js
++++ b/frontend/src/locales/he.js
+@@ -4999,6 +4999,7 @@ export default {
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "אותו משקל, קצת פחות מנוחה בכל פעם שכל הסטים נקיים. במנוחה הקצרה ביותר המשקל עולה והמנוחה מתחילה מחדש.",
+   "Every set hit {0}. Same weight, {1} reps this time.": "כל הסטים הגיעו ל-{0}. אותו משקל, {1} חזרות הפעם.",
+   "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "כל הסטים הגיעו ל־{0}, {1} מתוך {2} אימונים ברמה הזו. אותו משקל ואותן חזרות פעם נוספת.",
++  "Top of the rep range in every set, {0} of {1} sessions at this weight. Same weight once more.": "הגעת לראש טווח החזרות בכל סט, {0} מתוך {1} אימונים במשקל הזה. אותו משקל פעם נוספת.",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "לא כל הסטים הגיעו עדיין ל-{0}. אותו משקל ואותו יעד שוב (נותרו {1} מתוך {2}).",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "כל הסטים נקיים. אותו משקל עם {0} שנ׳ פחות מנוחה: {1} שנ׳.",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "נקי במנוחה הקצרה ביותר. {0} {1} פחות עזרה, המנוחה חוזרת ל-{2} שנ׳.",
+diff --git a/frontend/src/locales/hi.js b/frontend/src/locales/hi.js
+index 3e0b2d10..deb08a17 100644
+--- a/frontend/src/locales/hi.js
++++ b/frontend/src/locales/hi.js
+@@ -5058,6 +5058,7 @@ export default {
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "वही वज़न, हर बार सभी सेट साफ़ होने पर थोड़ा कम आराम। सबसे छोटे आराम पर वज़न बढ़ता है और आराम फिर से शुरू होता है।",
+   "Every set hit {0}. Same weight, {1} reps this time.": "हर सेट ने {0} किए। वही वज़न, इस बार {1} रेप्स।",
+   "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "हर सेट में {0} हुए, इस स्तर पर {2} में से {1} सेशन। एक बार और वही वज़न और रेप्स।",
++  "Top of the rep range in every set, {0} of {1} sessions at this weight. Same weight once more.": "हर सेट में रेप रेंज के शीर्ष तक पहुँचे, इस वज़न पर {1} में से {0} सत्र। एक बार और वही वज़न।",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "अभी हर सेट {0} तक नहीं पहुँचा। वही वज़न और लक्ष्य फिर से ({2} में से {1} बाकी)।",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "सभी सेट साफ़। वही वज़न, {0} सेकंड कम आराम: {1} सेकंड।",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "सबसे छोटे आराम पर साफ़। {0} {1} कम सहायता, आराम वापस {2} सेकंड।",
+diff --git a/frontend/src/locales/hu.js b/frontend/src/locales/hu.js
+index 9ecd0a42..ca3cba27 100644
+--- a/frontend/src/locales/hu.js
++++ b/frontend/src/locales/hu.js
+@@ -5061,6 +5061,7 @@ export default {
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "Ugyanaz a súly, kicsit kevesebb pihenő minden alkalommal, ha minden sorozat tiszta. A legrövidebb pihenőnél nő a súly, és a pihenő újraindul.",
+   "Every set hit {0}. Same weight, {1} reps this time.": "Minden sorozat elérte a(z) {0}-t. Ugyanaz a súly, most {1} ismétlés.",
+   "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "Minden sorozat elérte a(z) {0} ismétlést, {1}/{2} edzés ezen a szinten. Még egyszer ugyanaz a súly és ismétlés.",
++  "Top of the rep range in every set, {0} of {1} sessions at this weight. Same weight once more.": "Minden sorozatban az ismétlési tartomány teteje, {0}/{1} edzés ezzel a súllyal. Még egyszer ugyanaz a súly.",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "Még nem minden sorozat érte el a(z) {0}-t. Ugyanaz a súly és cél még egyszer (még {1}/{2}).",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "Minden sorozat tiszta. Ugyanaz a súly {0} mp-cel kevesebb pihenővel: {1} mp.",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "Tiszta a legrövidebb pihenővel. {0} {1}-mal kevesebb segítség, pihenő vissza {2} mp-re.",
+diff --git a/frontend/src/locales/id.js b/frontend/src/locales/id.js
+index 1499f5d0..3ca71c3f 100644
+--- a/frontend/src/locales/id.js
++++ b/frontend/src/locales/id.js
+@@ -5023,6 +5023,7 @@ export default {
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "Beban sama, istirahat sedikit lebih singkat setiap kali semua set bersih. Di istirahat tersingkat bebannya naik dan istirahat mulai lagi dari awal.",
+   "Every set hit {0}. Same weight, {1} reps this time.": "Setiap set mencapai {0}. Beban sama, {1} repetisi kali ini.",
+   "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "Semua set mencapai {0}, {1} dari {2} sesi di level ini. Beban dan repetisi yang sama sekali lagi.",
++  "Top of the rep range in every set, {0} of {1} sessions at this weight. Same weight once more.": "Puncak rentang repetisi di setiap set, {0} dari {1} sesi dengan beban ini. Beban yang sama sekali lagi.",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "Belum semua set mencapai {0}. Beban dan target sama lagi ({1} dari {2} tersisa).",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "Semua set bersih. Beban sama dengan istirahat {0} dtk lebih singkat: {1} dtk.",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "Bersih di istirahat tersingkat. Bantuan {0} {1} lebih sedikit, istirahat kembali ke {2} dtk.",
+diff --git a/frontend/src/locales/it.js b/frontend/src/locales/it.js
+index 28d99763..5900e243 100644
+--- a/frontend/src/locales/it.js
++++ b/frontend/src/locales/it.js
+@@ -5068,6 +5068,7 @@ export default {
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "Stesso peso, un po’ meno recupero ogni volta che tutte le serie sono pulite. Al recupero più breve il peso sale e il recupero ricomincia.",
+   "Every set hit {0}. Same weight, {1} reps this time.": "Ogni serie ha fatto {0}. Stesso peso, {1} ripetizioni questa volta.",
+   "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "Ogni serie ha raggiunto {0}, {1} di {2} sedute a questo livello. Stesso peso e ripetizioni ancora una volta.",
++  "Top of the rep range in every set, {0} of {1} sessions at this weight. Same weight once more.": "Cima del range di ripetizioni in ogni serie, {0} sessioni su {1} con questo peso. Stesso peso ancora una volta.",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "Non tutte le serie hanno ancora fatto {0}. Stesso peso e stesso obiettivo (ne mancano {1} di {2}).",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "Tutte le serie pulite. Stesso peso con {0} s di recupero in meno: {1} s.",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "Pulito al recupero più breve. {0} {1} di aiuto in meno, recupero di nuovo a {2} s.",
+diff --git a/frontend/src/locales/ja.js b/frontend/src/locales/ja.js
+index 36ece46a..8a67a3dd 100644
+--- a/frontend/src/locales/ja.js
++++ b/frontend/src/locales/ja.js
+@@ -5004,6 +5004,7 @@ export default {
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "すべてのセットを達成できたら、同じ重量で休憩を少しずつ短くします。最短の休憩に達したら重量を上げ、休憩は元に戻ります。",
+   "Every set hit {0}. Same weight, {1} reps this time.": "すべてのセットで{0}を達成しました。重量は同じまま、今回は{1}回です。",
+   "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "全セットで{0}回達成、このレベルで{2}回中{1}回目。もう一度同じ重量と回数で。",
++  "Top of the rep range in every set, {0} of {1} sessions at this weight. Same weight once more.": "全セットでレップ範囲の上限に到達、この重量で{1}回中{0}回。もう一度同じ重量で。",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "まだすべてのセットが{0}に届いていません。同じ重量と目標でもう一度行いましょう（あと{1}／{2}）。",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "すべてのセットを達成しました。同じ重量で休憩を{0}秒短縮し、{1}秒にします。",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "最短の休憩で達成しました。補助を{0} {1}減らし、休憩は{2}秒に戻します。",
+diff --git a/frontend/src/locales/ko.js b/frontend/src/locales/ko.js
+index efb2691c..f3446e88 100644
+--- a/frontend/src/locales/ko.js
++++ b/frontend/src/locales/ko.js
+@@ -5058,6 +5058,7 @@ export default {
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "같은 무게로, 모든 세트가 깔끔할 때마다 휴식을 조금씩 줄여요. 가장 짧은 휴식에 닿으면 무게가 오르고 휴식은 처음부터 다시 시작해요.",
+   "Every set hit {0}. Same weight, {1} reps this time.": "모든 세트가 {0}회를 채웠어요. 같은 무게로 이번엔 {1}회.",
+   "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "모든 세트가 {0}회 달성, 이 단계에서 {2}회 중 {1}회째. 한 번 더 같은 무게와 횟수로.",
++  "Top of the rep range in every set, {0} of {1} sessions at this weight. Same weight once more.": "모든 세트에서 반복 범위 최상단 도달, 이 무게로 {1}회 중 {0}회. 같은 무게로 한 번 더.",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "아직 모든 세트가 {0}회를 채우지 못했어요. 같은 무게와 목표로 한 번 더 ({2}번 중 {1}번 남음).",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "모든 세트 깔끔. 같은 무게에 휴식 {0}초 줄여서: {1}초.",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "가장 짧은 휴식에서 깔끔. 보조 {0} {1} 줄이고 휴식은 다시 {2}초.",
+diff --git a/frontend/src/locales/lt.js b/frontend/src/locales/lt.js
+index 8c70d2c5..60d22a5c 100644
+--- a/frontend/src/locales/lt.js
++++ b/frontend/src/locales/lt.js
+@@ -5054,6 +5054,7 @@ export default {
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "Tas pats svoris, šiek tiek mažiau poilsio kaskart, kai visi priėjimai švarūs. Ties trumpiausiu poilsiu svoris didėja, o poilsis prasideda iš naujo.",
+   "Every set hit {0}. Same weight, {1} reps this time.": "Kiekvienas priėjimas pasiekė {0}. Tas pats svoris, šįkart {1} kartojimai.",
+   "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "Visi priėjimai pasiekė {0}, {1} iš {2} treniruočių šiame lygyje. Dar kartą tas pats svoris ir kartojimai.",
++  "Top of the rep range in every set, {0} of {1} sessions at this weight. Same weight once more.": "Kiekviename sete pasiekta pakartojimų intervalo viršutinė riba, {0} iš {1} treniruočių su šiuo svoriu. Dar kartą tas pats svoris.",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "Dar ne visi priėjimai pasiekė {0}. Tas pats svoris ir tikslas dar kartą (liko {1} iš {2}).",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "Visi priėjimai švarūs. Tas pats svoris ir {0} s trumpesnis poilsis: {1} s.",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "Švariai su trumpiausiu poilsiu. {0} {1} mažiau pagalbos, poilsis vėl {2} s.",
+diff --git a/frontend/src/locales/pl.js b/frontend/src/locales/pl.js
+index f5f568b9..a0c92e70 100644
+--- a/frontend/src/locales/pl.js
++++ b/frontend/src/locales/pl.js
+@@ -5058,6 +5058,7 @@ export default {
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "Ten sam ciężar, trochę krótsza przerwa za każdym razem, gdy wszystkie serie są czyste. Przy najkrótszej przerwie ciężar rośnie, a przerwa zaczyna się od nowa.",
+   "Every set hit {0}. Same weight, {1} reps this time.": "Każda seria zrobiła {0}. Ten sam ciężar, tym razem {1} powtórzeń.",
+   "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "Każda seria osiągnęła {0}, {1} z {2} treningów na tym poziomie. Jeszcze raz ten sam ciężar i powtórzenia.",
++  "Top of the rep range in every set, {0} of {1} sessions at this weight. Same weight once more.": "Górna granica zakresu powtórzeń w każdej serii, {0} z {1} treningów z tym ciężarem. Jeszcze raz ten sam ciężar.",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "Jeszcze nie każda seria zrobiła {0}. Ten sam ciężar i cel jeszcze raz (zostało {1} z {2}).",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "Wszystkie serie czyste. Ten sam ciężar i {0} s krótsza przerwa: {1} s.",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "Czysto przy najkrótszej przerwie. {0} {1} mniej pomocy, przerwa wraca do {2} s.",
+diff --git a/frontend/src/locales/pt-BR.js b/frontend/src/locales/pt-BR.js
+index e36b5203..5895cb1a 100644
+--- a/frontend/src/locales/pt-BR.js
++++ b/frontend/src/locales/pt-BR.js
+@@ -3977,6 +3977,7 @@ export const PT_BR_OVERRIDES = {
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "Mesmo peso, um pouco menos de descanso toda vez que todas as séries saem limpas. No descanso mais curto o peso sobe e o descanso recomeça.",
+   "Every set hit {0}. Same weight, {1} reps this time.": "Todas as séries chegaram a {0}. Mesmo peso, {1} repetições desta vez.",
+   "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "Todas as séries chegaram a {0}, {1} de {2} sessões neste nível. Mesma carga e repetições mais uma vez.",
++  "Top of the rep range in every set, {0} of {1} sessions at this weight. Same weight once more.": "Topo da faixa de repetições em todas as séries, {0} de {1} sessões com esta carga. A mesma carga mais uma vez.",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "Nem todas as séries chegaram a {0} ainda. Mesmo peso e objetivo de novo (faltam {1} de {2}).",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "Todas as séries limpas. Mesmo peso com {0} s a menos de descanso: {1} s.",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "Limpo no descanso mais curto. {0} {1} a menos de ajuda, descanso de volta a {2} s.",
+diff --git a/frontend/src/locales/pt.js b/frontend/src/locales/pt.js
+index 5263c896..61e99d9d 100644
+--- a/frontend/src/locales/pt.js
++++ b/frontend/src/locales/pt.js
+@@ -5058,6 +5058,7 @@ export default {
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "Mesmo peso, um pouco menos de descanso sempre que todas as séries saem limpas. No descanso mais curto o peso sobe e o descanso recomeça.",
+   "Every set hit {0}. Same weight, {1} reps this time.": "Todas as séries chegaram a {0}. Mesmo peso, {1} repetições desta vez.",
+   "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "Todas as séries chegaram a {0}, {1} de {2} sessões neste nível. Mesma carga e repetições mais uma vez.",
++  "Top of the rep range in every set, {0} of {1} sessions at this weight. Same weight once more.": "Topo da amplitude de repetições em todas as séries, {0} de {1} sessões com este peso. O mesmo peso mais uma vez.",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "Nem todas as séries chegaram a {0} ainda. Mesmo peso e objetivo outra vez (faltam {1} de {2}).",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "Todas as séries limpas. Mesmo peso com menos {0} s de descanso: {1} s.",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "Limpo no descanso mais curto. Menos {0} {1} de ajuda, descanso de volta a {2} s.",
+diff --git a/frontend/src/locales/ru.js b/frontend/src/locales/ru.js
+index cc6c371a..e373ba2d 100644
+--- a/frontend/src/locales/ru.js
++++ b/frontend/src/locales/ru.js
+@@ -5062,6 +5062,7 @@ export default {
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "Тот же вес, чуть меньше отдыха каждый раз, когда все подходы чистые. На самом коротком отдыхе вес растёт, а отдых начинается заново.",
+   "Every set hit {0}. Same weight, {1} reps this time.": "Каждый подход взял {0}. Тот же вес, в этот раз {1} повторений.",
+   "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "Все подходы дошли до {0}, {1} из {2} тренировок на этом уровне. Ещё раз тот же вес и повторения.",
++  "Top of the rep range in every set, {0} of {1} sessions at this weight. Same weight once more.": "Верх диапазона повторений в каждом подходе, {0} из {1} тренировок с этим весом. Ещё раз тот же вес.",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "Ещё не каждый подход взял {0}. Тот же вес и цель ещё раз (осталось {1} из {2}).",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "Все подходы чистые. Тот же вес и на {0} с меньше отдыха: {1} с.",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "Чисто на самом коротком отдыхе. На {0} {1} меньше помощи, отдых снова {2} с.",
+diff --git a/frontend/src/locales/sv.js b/frontend/src/locales/sv.js
+index ef8600ed..2387d62a 100644
+--- a/frontend/src/locales/sv.js
++++ b/frontend/src/locales/sv.js
+@@ -5105,6 +5105,7 @@ export default {
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "Samma vikt, lite mindre vila varje gång alla set är rena. Vid din kortaste vila ökar vikten och vilan börjar om.",
+   "Every set hit {0}. Same weight, {1} reps this time.": "Varje set klarade {0}. Samma vikt, {1} reps den här gången.",
+   "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "Alla set nådde {0}, {1} av {2} pass på den här nivån. Samma vikt och reps en gång till.",
++  "Top of the rep range in every set, {0} of {1} sessions at this weight. Same weight once more.": "Toppen av repintervallet i varje set, {0} av {1} pass med den här vikten. Samma vikt en gång till.",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "Inte alla set har nått {0} än. Samma vikt och mål igen ({1} av {2} kvar).",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "Alla set rena. Samma vikt med {0} s kortare vila: {1} s.",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "Rent på din kortaste vila. {0} {1} mindre hjälp, vilan tillbaka till {2} s.",
+diff --git a/frontend/src/locales/th.js b/frontend/src/locales/th.js
+index 588dd8af..a38ab0f8 100644
+--- a/frontend/src/locales/th.js
++++ b/frontend/src/locales/th.js
+@@ -5069,6 +5069,7 @@ export default {
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "น้ำหนักเท่าเดิม พักน้อยลงนิดหน่อยทุกครั้งที่ทุกเซ็ตผ่านสะอาด เมื่อถึงเวลาพักสั้นที่สุด น้ำหนักจะเพิ่มและเวลาพักเริ่มใหม่",
+   "Every set hit {0}. Same weight, {1} reps this time.": "ทุกเซ็ตทำได้ {0} น้ำหนักเท่าเดิม ครั้งนี้ {1} ครั้ง",
+   "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "ทุกเซ็ตทำได้ {0} ครั้ง {1} จาก {2} เซสชันในระดับนี้ ใช้น้ำหนักและจำนวนครั้งเดิมอีกหนึ่งครั้ง",
++  "Top of the rep range in every set, {0} of {1} sessions at this weight. Same weight once more.": "ถึงจุดสูงสุดของช่วงจำนวนครั้งในทุกเซ็ต {0} จาก {1} ครั้งที่น้ำหนักนี้ ใช้น้ำหนักเดิมอีกครั้ง",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "ยังไม่ใช่ทุกเซ็ตที่ถึง {0} น้ำหนักและเป้าเดิมอีกครั้ง (เหลือ {1} จาก {2})",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "ทุกเซ็ตสะอาด น้ำหนักเท่าเดิม พักน้อยลง {0} วินาที: {1} วินาที",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "สะอาดที่เวลาพักสั้นที่สุด ช่วยน้อยลง {0} {1} พักกลับเป็น {2} วินาที",
+diff --git a/frontend/src/locales/tr.js b/frontend/src/locales/tr.js
+index c3b265b0..d09ebec3 100644
+--- a/frontend/src/locales/tr.js
++++ b/frontend/src/locales/tr.js
+@@ -5058,6 +5058,7 @@ export default {
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "Aynı ağırlık, her set temiz olduğunda biraz daha az dinlenme. En kısa dinlenmede ağırlık artar ve dinlenme baştan başlar.",
+   "Every set hit {0}. Same weight, {1} reps this time.": "Her set {0} yaptı. Aynı ağırlık, bu sefer {1} tekrar.",
+   "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "Her set {0} tekrara ulaştı, bu seviyede {2} antrenmandan {1}. Bir kez daha aynı ağırlık ve tekrar.",
++  "Top of the rep range in every set, {0} of {1} sessions at this weight. Same weight once more.": "Her sette tekrar aralığının üst sınırı, bu ağırlıkta {1} seansın {0}. seansı. Bir kez daha aynı ağırlık.",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "Henüz her set {0} yapmadı. Aynı ağırlık ve hedef yine ({2} seansın {1} tanesi kaldı).",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "Bütün setler temiz. Aynı ağırlık, {0} sn daha az dinlenme: {1} sn.",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "En kısa dinlenmede temiz. {0} {1} daha az destek, dinlenme yeniden {2} sn.",
+diff --git a/frontend/src/locales/uk.js b/frontend/src/locales/uk.js
+index 6e7724ea..1c4dc2da 100644
+--- a/frontend/src/locales/uk.js
++++ b/frontend/src/locales/uk.js
+@@ -5055,6 +5055,7 @@ export default {
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "Та сама вага, трохи менше відпочинку щоразу, коли всі підходи чисті. На найкоротшому відпочинку вага росте, а відпочинок починається знову.",
+   "Every set hit {0}. Same weight, {1} reps this time.": "Кожен підхід взяв {0}. Та сама вага, цього разу {1} повторень.",
+   "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "Усі підходи дійшли до {0}, {1} з {2} тренувань на цьому рівні. Ще раз та сама вага й повторення.",
++  "Top of the rep range in every set, {0} of {1} sessions at this weight. Same weight once more.": "Верх діапазону повторень у кожному підході, {0} з {1} тренувань із цією вагою. Ще раз та сама вага.",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "Ще не кожен підхід взяв {0}. Та сама вага й ціль ще раз (залишилось {1} з {2}).",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "Усі підходи чисті. Та сама вага й на {0} с менше відпочинку: {1} с.",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "Чисто на найкоротшому відпочинку. На {0} {1} менше допомоги, відпочинок знову {2} с.",
+diff --git a/frontend/src/locales/vi.js b/frontend/src/locales/vi.js
+index e6775112..d0d35a65 100644
+--- a/frontend/src/locales/vi.js
++++ b/frontend/src/locales/vi.js
+@@ -5024,6 +5024,7 @@ export default {
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "Cùng mức tạ, nghỉ ít hơn một chút mỗi khi mọi hiệp đều sạch. Ở mức nghỉ ngắn nhất thì tăng tạ và thời gian nghỉ bắt đầu lại.",
+   "Every set hit {0}. Same weight, {1} reps this time.": "Mọi hiệp đều đạt {0}. Cùng mức tạ, lần này {1} rep.",
+   "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "Mọi hiệp đều đạt {0}, đã {1}/{2} buổi ở mức này. Giữ nguyên tạ và rep thêm một buổi.",
++  "Top of the rep range in every set, {0} of {1} sessions at this weight. Same weight once more.": "Mọi hiệp đều chạm đỉnh khoảng rep, đã {0}/{1} buổi ở mức tạ này. Giữ nguyên tạ thêm một buổi.",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "Chưa phải hiệp nào cũng đạt {0}. Cùng mức tạ và mục tiêu lần nữa (còn {1}/{2}).",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "Mọi hiệp đều sạch. Cùng mức tạ, nghỉ ít hơn {0} giây: {1} giây.",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "Sạch ở mức nghỉ ngắn nhất. Bớt {0} {1} trợ lực, nghỉ trở lại {2} giây.",
+diff --git a/frontend/src/locales/zh-TW.js b/frontend/src/locales/zh-TW.js
+index 855a9127..e3433720 100644
+--- a/frontend/src/locales/zh-TW.js
++++ b/frontend/src/locales/zh-TW.js
+@@ -5051,6 +5051,7 @@ export default {
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "重量不變，每次所有組都完成乾淨時休息稍微縮短。到最短休息時加重量，休息重新開始。",
+   "Every set hit {0}. Same weight, {1} reps this time.": "每組都完成了 {0} 次。重量不變，這次 {1} 次。",
+   "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "每組都完成了 {0} 次，此水準已 {1}/{2} 次訓練。再維持一次相同重量和次數。",
++  "Top of the rep range in every set, {0} of {1} sessions at this weight. Same weight once more.": "每組都達到次數區間上限，此重量已 {0}/{1} 次訓練。再用相同重量練一次。",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "還不是每組都達到 {0} 次。重量和目標不變再來一次（還剩 {1}/{2}）。",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "所有組都乾淨。重量不變，休息少 {0} 秒：{1} 秒。",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "在最短休息下完成乾淨。輔助減少 {0} {1}，休息回到 {2} 秒。",
+diff --git a/frontend/src/locales/zh.js b/frontend/src/locales/zh.js
+index f7a264cc..3e07441f 100644
+--- a/frontend/src/locales/zh.js
++++ b/frontend/src/locales/zh.js
+@@ -5058,6 +5058,7 @@ export default {
+   "Same weight, a bit less rest each time every set is clean. At your shortest rest the weight goes up and the rest starts over.": "重量不变，每次所有组都完成干净时休息稍微缩短。到最短休息时加重量，休息重新开始。",
+   "Every set hit {0}. Same weight, {1} reps this time.": "每组都完成了 {0} 次。重量不变，这次 {1} 次。",
+   "Every set hit {0}, {1} of {2} sessions at this level. Same weight and reps once more.": "每组都完成了 {0} 次，此水平已 {1}/{2} 次训练。再保持一次相同重量和次数。",
++  "Top of the rep range in every set, {0} of {1} sessions at this weight. Same weight once more.": "每组都达到次数区间上限，此重量已 {0}/{1} 次训练。再用相同重量练一次。",
+   "Not every set reached {0} yet. Same weight and target again ({1} of {2} to go).": "还不是每组都达到 {0} 次。重量和目标不变再来一次（还剩 {1}/{2}）。",
+   "Every set clean. Same weight with {0}s less rest: {1}s.": "所有组都干净。重量不变，休息少 {0} 秒：{1} 秒。",
+   "Clean at your shortest rest. {0} {1} less help, rest back to {2}s.": "在最短休息下完成干净。辅助减少 {0} {1}，休息回到 {2} 秒。",
+diff --git a/frontend/src/views/Settings.jsx b/frontend/src/views/Settings.jsx
+index fa5e043d..b7286cb7 100644
+--- a/frontend/src/views/Settings.jsx
++++ b/frontend/src/views/Settings.jsx
+@@ -799,11 +799,11 @@ export default function Settings({ page = null, find = null, via = null, entryKe
+             value={profileRule(S)} onChange={v => update(s => { s.progDefault = v })}
+             options={ROUTINE_POLICIES.map(p => ({ value: p, label: t(POLICY_NAME[p]), subtitle: t(POLICY_DESC[p]) }))} />
+           {/* wrupni.ls: how long steady double progression holds each level (lib/progression.ts steadyHoldOf). */}
+-          {PERSONAL && <SelectRow icon="repeat" iconTint="var(--teal)" title="Giữ mỗi mức (kép đều đặn)" sheetTitle="Giữ mỗi mức bao nhiêu buổi"
++          {PERSONAL && <SelectRow icon="repeat" iconTint="var(--teal)" title="Giữ mức trước khi tăng" sheetTitle="Đạt mục tiêu bao nhiêu buổi liền"
+             value={String(steadyHoldOf(S))} onChange={v => update(s => { s.steadyHold = Number(v) })}
+-            options={[1, 2, 3, 4].map(n => ({ value: String(n), label: n === 1 ? '1 buổi (nhích ngay khi đạt)' : n + ' buổi',
+-              subtitle: n === 1 ? 'Mọi hiệp đạt mục tiêu là buổi sau +1 rep, tới đỉnh khoảng thì tăng tạ.'
+-                : 'Phải đạt mục tiêu ' + n + ' buổi liền ở cùng mức tạ và rep thì mới +1 rep; ở đỉnh khoảng thì mới tăng tạ. Áp dụng cho bài dùng "Tăng tiến kép đều đặn".' }))} />}
++            options={[1, 2, 3, 4].map(n => ({ value: String(n), label: n === 1 ? '1 buổi (tăng ngay khi đạt)' : n + ' buổi liên tiếp',
++              subtitle: n === 1 ? 'Tăng tiến kép: mọi hiệp chạm đỉnh khoảng rep là buổi sau tăng tạ. Kép đều đặn: đạt mục tiêu là buổi sau +1 rep.'
++                : 'Tăng tiến kép: rep tăng tự do, nhưng mọi hiệp phải chạm đỉnh khoảng rep ' + n + ' buổi liền ở cùng mức tạ thì mới tăng tạ. Kép đều đặn: mỗi mức rep giữ ' + n + ' buổi liền.' }))} />}
+           {/* A deload week every N weeks without a programme, and the suggestion (lib/deload-cycle.js). */}
+           <DeloadRows />
+           {/* Whose reps a planned session opens with (lib/session-start.js). The plan's by default:
 -- 
 2.43.0
 
