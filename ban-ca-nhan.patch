@@ -1,7 +1,7 @@
 From 92eb51501b89951eee0f26803ac469648077144d Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 13:47:58 +0700
-Subject: [PATCH 01/47] =?UTF-8?q?B=E1=BA=A3n=20c=C3=A1=20nh=C3=A2n=20ch?=
+Subject: [PATCH 01/48] =?UTF-8?q?B=E1=BA=A3n=20c=C3=A1=20nh=C3=A2n=20ch?=
  =?UTF-8?q?=E1=BA=A1y=20trong=20tr=C3=ACnh=20duy=E1=BB=87t:=20theme=20theo?=
  =?UTF-8?q?=20h=E1=BB=87=20th=E1=BB=91ng,=20m=C3=A0u=20nh=E1=BA=A5n=20?=
  =?UTF-8?q?=C4=91=E1=BB=8F=20neon,=20ti=E1=BA=BFng=20Vi=E1=BB=87t?=
@@ -431,7 +431,7 @@ index f939a8d4..baee96da 100644
 From 07671d6313a76dcadfa9c8fd9e94b13ac4068c43 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 14:42:40 +0700
-Subject: [PATCH 02/47] =?UTF-8?q?B=C3=A1nh=20xe=20m=C3=A0u,=20ki=E1=BB=83u?=
+Subject: [PATCH 02/48] =?UTF-8?q?B=C3=A1nh=20xe=20m=C3=A0u,=20ki=E1=BB=83u?=
  =?UTF-8?q?=20Neon,=20theme=20N=C4=83m=20m=E1=BB=9Bi,=20T=E1=BA=BFt=20v?=
  =?UTF-8?q?=C3=A0=20b=E1=BB=91n=20m=C3=B9a?=
 MIME-Version: 1.0
@@ -1691,7 +1691,7 @@ index baee96da..8dd5b26c 100644
 From 03e934711079e67d41144964c67405b93e353614 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 15:35:25 +0700
-Subject: [PATCH 03/47] =?UTF-8?q?wrupni.ls:=20t=C3=AAn=20v=C3=A0=20logo=20?=
+Subject: [PATCH 03/48] =?UTF-8?q?wrupni.ls:=20t=C3=AAn=20v=C3=A0=20logo=20?=
  =?UTF-8?q?m=E1=BB=9Bi,=20intro=20m=E1=BB=9F=20app=20v=C3=A0=20c=E1=BA=A3n?=
  =?UTF-8?q?h=20n=E1=BB=81n=20theo=20ng=C3=A0y=20l=E1=BB=85,=20m=C3=B9a?=
 MIME-Version: 1.0
@@ -6885,7 +6885,7 @@ index 8dd5b26c..bd94a417 100644
 From 645dcb05faa5eceb7189dbd4c8a3a744b5ef9fea Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 15:48:38 +0700
-Subject: [PATCH 04/47] =?UTF-8?q?V=E1=BA=BD=20l=E1=BA=A1i=208=20c=E1=BA=A3?=
+Subject: [PATCH 04/48] =?UTF-8?q?V=E1=BA=BD=20l=E1=BA=A1i=208=20c=E1=BA=A3?=
  =?UTF-8?q?nh=20theo=20=C3=BD=20t=C6=B0=E1=BB=9Fng=20ri=C3=AAng:=20v=C6=B0?=
  =?UTF-8?q?=E1=BB=9Dn=20th=C6=B0=E1=BB=A3ng,=20bi=E1=BB=83n=20Vi=E1=BB=87t?=
  =?UTF-8?q?,=20H=E1=BB=93=20T=C3=A2y,=20Sa=20Pa,=20dinh=20th=E1=BB=B1=20ma?=
@@ -7856,7 +7856,7 @@ index 547fa02c..31995f24 100644
 From 0e081f65c71e06b062b9bb311357c2f9b180c10f Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 15:51:19 +0700
-Subject: [PATCH 05/47] =?UTF-8?q?B=E1=BB=8F=20d=C3=B2ng=20ch=E1=BB=AF=20nh?=
+Subject: [PATCH 05/48] =?UTF-8?q?B=E1=BB=8F=20d=C3=B2ng=20ch=E1=BB=AF=20nh?=
  =?UTF-8?q?=E1=BB=8F=20d=C6=B0=E1=BB=9Bi=20logo=20trong=20intro?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -7894,7 +7894,7 @@ index 88c9c45c..18832c3b 100644
 From bdc482b908729d0a387390ee13da661ace4b4a2c Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 15:54:23 +0700
-Subject: [PATCH 06/47] =?UTF-8?q?Theme=2020/10=20Ng=C3=A0y=20Ph=E1=BB=A5?=
+Subject: [PATCH 06/48] =?UTF-8?q?Theme=2020/10=20Ng=C3=A0y=20Ph=E1=BB=A5?=
  =?UTF-8?q?=20n=E1=BB=AF=20Vi=E1=BB=87t=20Nam=20v=C3=A0=2020/11=20Ng=C3=A0?=
  =?UTF-8?q?y=20Nh=C3=A0=20gi=C3=A1o=20Vi=E1=BB=87t=20Nam?=
 MIME-Version: 1.0
@@ -8273,7 +8273,7 @@ index 00000000..87124076
 From 0e10045f28cba51426b6c7d8f9283b80eacd5a8e Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 15:59:34 +0700
-Subject: [PATCH 07/47] =?UTF-8?q?M=C3=B9a=20xu=C3=A2n=20d=C3=B9ng=20?=
+Subject: [PATCH 07/48] =?UTF-8?q?M=C3=B9a=20xu=C3=A2n=20d=C3=B9ng=20?=
  =?UTF-8?q?=E1=BA=A3nh=20Nano=20Banana=20v=E1=BB=9Bi=20l=E1=BB=9Bp=20neon:?=
  =?UTF-8?q?=20gi=C3=A0n=20t=E1=BA=A1,=20b=C3=A1nh=20t=E1=BA=A1,=20bi?=
  =?UTF-8?q?=E1=BB=83n=20hoa=20=C4=91=C3=A0o,=20di=E1=BB=81u,=20d=C3=A2y=20?=
@@ -11415,7 +11415,7 @@ index 3e042427..cd0ca707 100644
 From 5fe4e616197abbf19ccee5a40381886bf68adc2b Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:00:42 +0700
-Subject: [PATCH 08/47] =?UTF-8?q?Revert=20"M=C3=B9a=20xu=C3=A2n=20d=C3=B9n?=
+Subject: [PATCH 08/48] =?UTF-8?q?Revert=20"M=C3=B9a=20xu=C3=A2n=20d=C3=B9n?=
  =?UTF-8?q?g=20=E1=BA=A3nh=20Nano=20Banana=20v=E1=BB=9Bi=20l=E1=BB=9Bp=20n?=
  =?UTF-8?q?eon:=20gi=C3=A0n=20t=E1=BA=A1,=20b=C3=A1nh=20t=E1=BA=A1,=20bi?=
  =?UTF-8?q?=E1=BB=83n=20hoa=20=C4=91=C3=A0o,=20di=E1=BB=81u,=20d=C3=A2y=20?=
@@ -14559,7 +14559,7 @@ index cd0ca707..3e042427 100644
 From 9dca5dc3643fbff89be0869aa01d0385ce50b5fa Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:03:45 +0700
-Subject: [PATCH 09/47] =?UTF-8?q?Ph=C3=A1o=20hoa=20b=E1=BA=AFn=20t?=
+Subject: [PATCH 09/48] =?UTF-8?q?Ph=C3=A1o=20hoa=20b=E1=BA=AFn=20t?=
  =?UTF-8?q?=E1=BB=AB=20d=C6=B0=E1=BB=9Bi=20l=C3=AAn=20r=E1=BB=93i=20m?=
  =?UTF-8?q?=E1=BB=9Bi=20n=E1=BB=95,=20c=C3=B3=20ch=E1=BB=9Bp=20s=C3=A1ng?=
 MIME-Version: 1.0
@@ -14647,7 +14647,7 @@ index 3e042427..974eea86 100644
 From 2fb4dc0e555c2840cd6660511b77100a80849fe4 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:27:32 +0700
-Subject: [PATCH 10/47] =?UTF-8?q?C=E1=BA=A3nh=20s=E1=BB=91ng=20=C4=91?=
+Subject: [PATCH 10/48] =?UTF-8?q?C=E1=BA=A3nh=20s=E1=BB=91ng=20=C4=91?=
  =?UTF-8?q?=E1=BB=99ng:=20nh=C3=A2n=20v=E1=BA=ADt,=20th=C3=BA,=20gi=C3=B3,?=
  =?UTF-8?q?=20c=E1=BB=B1c=20quang,=20=C4=91=C3=B2=20s=C3=B4ng=20H=C6=B0?=
  =?UTF-8?q?=C6=A1ng,=20thu=20Hu=E1=BA=BF/H=C3=A0=20N=E1=BB=99i=20lu=C3=A2n?=
@@ -16175,7 +16175,7 @@ index 974eea86..43de8075 100644
 From 7e1b897a8c54c831f5a7d2ac04f719ee1dbfb194 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:40:20 +0700
-Subject: [PATCH 11/47] =?UTF-8?q?C=E1=BA=ADp=20nh=E1=BA=ADt=20ki=E1=BB=83m?=
+Subject: [PATCH 11/48] =?UTF-8?q?C=E1=BA=ADp=20nh=E1=BA=ADt=20ki=E1=BB=83m?=
  =?UTF-8?q?=20tra=20theo=20t=C3=AAn=20wrupni.ls?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -16237,7 +16237,7 @@ index af0385dd..1f0cb6f3 100644
 From e43c620445b336584841bfffb8180f4e63ac209a Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:41:55 +0700
-Subject: [PATCH 12/47] =?UTF-8?q?Halloween:=20ph=C3=B9=20th=E1=BB=A7y=20ba?=
+Subject: [PATCH 12/48] =?UTF-8?q?Halloween:=20ph=C3=B9=20th=E1=BB=A7y=20ba?=
  =?UTF-8?q?y=20=C4=91=C3=BAng=20chi=E1=BB=81u,=20v=E1=BB=87t=20kh=C3=B3i?=
  =?UTF-8?q?=20sau=20ch=E1=BB=95i,=20kh=C3=B3i=20m=E1=BB=8Fng=20tr=C3=B4i?=
  =?UTF-8?q?=20v=C3=A0=20cu=E1=BB=99n=20l=C3=AAn?=
@@ -16314,7 +16314,7 @@ index 43de8075..208b84ca 100644
 From 56d30504d4f4c73eae480eb2a230322fcb4146ed Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:42:29 +0700
-Subject: [PATCH 13/47] =?UTF-8?q?Ruy=20b=C4=83ng=20m=C3=B9a=20thu=20ch?=
+Subject: [PATCH 13/48] =?UTF-8?q?Ruy=20b=C4=83ng=20m=C3=B9a=20thu=20ch?=
  =?UTF-8?q?=E1=BB=89=20ghi=20M=C3=99A=20THU?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -16351,7 +16351,7 @@ index 6484295b..d8bad691 100644
 From 6eb1a9fd19248d855e355eef9dec0c7e332ff231 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:45:42 +0700
-Subject: [PATCH 14/47] =?UTF-8?q?Halloween:=20kh=C3=B3i=20xanh=20l=C3=A1,?=
+Subject: [PATCH 14/48] =?UTF-8?q?Halloween:=20kh=C3=B3i=20xanh=20l=C3=A1,?=
  =?UTF-8?q?=20d=C3=A0y,=20bay=20s=C3=A1t=20m=E1=BA=B7t=20=C4=91=E1=BA=A5t?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -16431,7 +16431,7 @@ index d0fd4bea..8b505ee7 100644
 From f8fcf9f48e5d8e690fd03dc1cf462fcf70a931cb Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 16:56:22 +0700
-Subject: [PATCH 15/47] =?UTF-8?q?20/11:=20l=E1=BB=9Bp=20h=E1=BB=8Dc=20nh?=
+Subject: [PATCH 15/48] =?UTF-8?q?20/11:=20l=E1=BB=9Bp=20h=E1=BB=8Dc=20nh?=
  =?UTF-8?q?=C3=ACn=20t=E1=BB=AB=20cu=E1=BB=91i=20l=E1=BB=9Bp,=20c=C3=B4=20?=
  =?UTF-8?q?gi=C3=A1o=20tr=C3=AAn=20b=E1=BB=A5c=20ch=E1=BB=89=20b=E1=BA=A3n?=
  =?UTF-8?q?g,=20h=E1=BB=8Dc=20sinh=20qu=C3=A0ng=20kh=C4=83n=20=C4=91?=
@@ -16623,7 +16623,7 @@ index 208b84ca..111da838 100644
 From 2485abf7c719398c37cf856103bd5a44545984e0 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 17:21:45 +0700
-Subject: [PATCH 16/47] =?UTF-8?q?Ng=C3=A0y=20l=E1=BB=85=20ch=E1=BB=89=20hi?=
+Subject: [PATCH 16/48] =?UTF-8?q?Ng=C3=A0y=20l=E1=BB=85=20ch=E1=BB=89=20hi?=
  =?UTF-8?q?=E1=BB=87n=20t=E1=BB=AB=201=20ng=C3=A0y=20tr=C6=B0=E1=BB=9Bc=20?=
  =?UTF-8?q?=C4=91=E1=BA=BFn=201=20ng=C3=A0y=20sau?=
 MIME-Version: 1.0
@@ -16755,7 +16755,7 @@ index 68e4c1fc..a50a2cae 100644
 From 76611528797b85ae0ef71eff6806eacc7e587cad Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 17:25:31 +0700
-Subject: [PATCH 17/47] =?UTF-8?q?T=E1=BB=B1=20t=E1=BA=A3i=20l=E1=BA=A1i=20?=
+Subject: [PATCH 17/48] =?UTF-8?q?T=E1=BB=B1=20t=E1=BA=A3i=20l=E1=BA=A1i=20?=
  =?UTF-8?q?m=E1=BB=99t=20l=E1=BA=A7n=20khi=20c=C3=B3=20b=E1=BA=A3n=20m?=
  =?UTF-8?q?=E1=BB=9Bi=20l=C3=BAc=20v=E1=BB=ABa=20m=E1=BB=9F=20app?=
 MIME-Version: 1.0
@@ -16800,7 +16800,7 @@ index 1f045141..75a41e50 100644
 From aadfbb251dba8580f1f866201db6261542ea3da0 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 17:26:19 +0700
-Subject: [PATCH 18/47] =?UTF-8?q?Ng=C3=A0y=20l=E1=BB=85=20hi=E1=BB=87n=20t?=
+Subject: [PATCH 18/48] =?UTF-8?q?Ng=C3=A0y=20l=E1=BB=85=20hi=E1=BB=87n=20t?=
  =?UTF-8?q?=E1=BB=AB=203=20ng=C3=A0y=20tr=C6=B0=E1=BB=9Bc=20=C4=91?=
  =?UTF-8?q?=E1=BA=BFn=203=20ng=C3=A0y=20sau?=
 MIME-Version: 1.0
@@ -16924,7 +16924,7 @@ index a50a2cae..33aa673d 100644
 From 9d95e66d78fc54e7d7f8519877a95e64c4ac4f5a Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 18:28:41 +0700
-Subject: [PATCH 19/47] =?UTF-8?q?Dinh=20d=C6=B0=E1=BB=A1ng:=20kcal=20v?=
+Subject: [PATCH 19/48] =?UTF-8?q?Dinh=20d=C6=B0=E1=BB=A1ng:=20kcal=20v?=
  =?UTF-8?q?=C3=A0=20macro=20theo=20b=E1=BB=AFa,=20m=C3=B3n=20Vi=E1=BB=87t,?=
  =?UTF-8?q?=20m=C3=B3n=20c=E1=BB=A7a=20t=C3=B4i,=20m=E1=BB=A5c=20ti=C3=AAu?=
 MIME-Version: 1.0
@@ -17705,7 +17705,7 @@ index 00000000..adb2280d
 From 159ffc19de269bb2e51ffdd7c72b0aafbebe6fde Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 18:40:07 +0700
-Subject: [PATCH 20/47] =?UTF-8?q?T=C4=83ng=20ti=E1=BA=BFn=20k=C3=A9p=20?=
+Subject: [PATCH 20/48] =?UTF-8?q?T=C4=83ng=20ti=E1=BA=BFn=20k=C3=A9p=20?=
  =?UTF-8?q?=C4=91=E1=BB=81u=20=C4=91=E1=BA=B7n:=20gi=E1=BB=AF=20m=E1=BB=97?=
  =?UTF-8?q?i=20m=E1=BB=A9c=20N=20bu=E1=BB=95i?=
 MIME-Version: 1.0
@@ -18239,7 +18239,7 @@ index bd94a417..487d0cb3 100644
 From 440df77de547010a451be6599fecf0421c64e23d Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 19:34:48 +0700
-Subject: [PATCH 21/47] =?UTF-8?q?Dinh=20d=C6=B0=E1=BB=A1ng:=20ch=E1=BB=A5p?=
+Subject: [PATCH 21/48] =?UTF-8?q?Dinh=20d=C6=B0=E1=BB=A1ng:=20ch=E1=BB=A5p?=
  =?UTF-8?q?=20b=E1=BA=A3ng=20dinh=20d=C6=B0=E1=BB=A1ng,=20AI=20=C4=91?=
  =?UTF-8?q?=E1=BB=8Dc=20nh=C3=A3n=20(Gemini=20ho=E1=BA=B7c=20Claude,=20kh?=
  =?UTF-8?q?=C3=B3a=20c=E1=BB=A7a=20ng=C6=B0=E1=BB=9Di=20d=C3=B9ng)?=
@@ -18697,7 +18697,7 @@ index adb2280d..10874b82 100644
 From a133523ff43236d41aaf3344bad001add8605981 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 19:50:53 +0700
-Subject: [PATCH 22/47] =?UTF-8?q?N=C3=BAt=20ch=E1=BB=A5p=20nh=C3=A3n=20tr?=
+Subject: [PATCH 22/48] =?UTF-8?q?N=C3=BAt=20ch=E1=BB=A5p=20nh=C3=A3n=20tr?=
  =?UTF-8?q?=C3=AAn=20trang=20Dinh=20d=C6=B0=E1=BB=A1ng;=20m=E1=BB=9F=20?=
  =?UTF-8?q?=E1=BA=A3nh=20ch=E1=BA=AFc=20ch=E1=BA=AFn=20h=C6=A1n=20tr=C3=AA?=
  =?UTF-8?q?n=20iPhone?=
@@ -18752,7 +18752,7 @@ index 10874b82..e7abf739 100644
 From 99e106a97cc6b8bd3549a9955df2ac89e66b31e5 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 19:55:46 +0700
-Subject: [PATCH 23/47] =?UTF-8?q?AI=20=C4=91=E1=BB=8Dc=20nh=C3=A3n:=20hi?=
+Subject: [PATCH 23/48] =?UTF-8?q?AI=20=C4=91=E1=BB=8Dc=20nh=C3=A3n:=20hi?=
  =?UTF-8?q?=E1=BB=87n=20l=C3=BD=20do=20l=E1=BB=97i=20th=E1=BA=ADt,=20n?=
  =?UTF-8?q?=C3=BAt=20ki=E1=BB=83m=20tra=20kh=C3=B3a?=
 MIME-Version: 1.0
@@ -18896,7 +18896,7 @@ index e7abf739..499957ff 100644
 From cf81c4eb880e5ef79c5041e624cc23b2268e61e8 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 20:08:54 +0700
-Subject: [PATCH 24/47] =?UTF-8?q?Dinh=20d=C6=B0=E1=BB=A1ng:=20qu=C3=A9t=20?=
+Subject: [PATCH 24/48] =?UTF-8?q?Dinh=20d=C6=B0=E1=BB=A1ng:=20qu=C3=A9t=20?=
  =?UTF-8?q?m=C3=A3=20v=E1=BA=A1ch=20(m=C3=B3n=20c=E1=BB=A7a=20t=C3=B4i,=20?=
  =?UTF-8?q?r=E1=BB=93i=20Open=20Food=20Facts)?=
 MIME-Version: 1.0
@@ -19159,7 +19159,7 @@ index 499957ff..49a71513 100644
 From bfe1f7d5a8cede1b891730548e9f5897f23ba68a Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 20:11:18 +0700
-Subject: [PATCH 25/47] =?UTF-8?q?Bi=E1=BB=83u=20t=C6=B0=E1=BB=A3ng=20m?=
+Subject: [PATCH 25/48] =?UTF-8?q?Bi=E1=BB=83u=20t=C6=B0=E1=BB=A3ng=20m?=
  =?UTF-8?q?=C3=A3=20v=E1=BA=A1ch=20cho=20n=C3=BAt=20qu=C3=A9t?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -19212,7 +19212,7 @@ index 49a71513..cf7cf624 100644
 From c0cf4c6d2e46c5706a64ba06972e5cfde0bd4580 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 20:21:09 +0700
-Subject: [PATCH 26/47] =?UTF-8?q?Nh=E1=BA=ADp=20s=E1=BB=91=20m=C3=A3=20v?=
+Subject: [PATCH 26/48] =?UTF-8?q?Nh=E1=BA=ADp=20s=E1=BB=91=20m=C3=A3=20v?=
  =?UTF-8?q?=E1=BA=A1ch=20b=E1=BA=B1ng=20tay,=20ki=E1=BB=83m=20tra=20ch?=
  =?UTF-8?q?=E1=BB=AF=20s=E1=BB=91=20cu=E1=BB=91i?=
 MIME-Version: 1.0
@@ -19341,7 +19341,7 @@ index cf7cf624..041a743c 100644
 From 5df694c2e27e4e8b8a462122f6a45c6f504f04f4 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 20:58:11 +0700
-Subject: [PATCH 27/47] =?UTF-8?q?InBody;=20=C4=91=E1=BB=8Dc=20nh=C3=A3n=20?=
+Subject: [PATCH 27/48] =?UTF-8?q?InBody;=20=C4=91=E1=BB=8Dc=20nh=C3=A3n=20?=
  =?UTF-8?q?d=C3=B9ng=20chung=20askVision;=20d=E1=BB=8Bch=20m=C3=B4=20t?=
  =?UTF-8?q?=E1=BA=A3=20b=C3=A0i=20t=E1=BA=ADp=20(ti=E1=BA=BFng=20Vi?=
  =?UTF-8?q?=E1=BB=87t,=20=C4=91=E1=BB=A3t=201)?=
@@ -21254,7 +21254,7 @@ index 86c12d82..18523e5b 100644
 From d8348486acab5939349026ce2a8124527f66e8d3 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 21:11:58 +0700
-Subject: [PATCH 28/47] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
+Subject: [PATCH 28/48] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
  =?UTF-8?q?=C3=A0i=20t=E1=BA=ADp:=20t=E1=BA=A1=20=C4=91=C3=B2n,=20t?=
  =?UTF-8?q?=E1=BA=A1=20=C4=91=C6=A1n,=20c=C3=A1p,=20m=C3=A1y,=20smith,=20t?=
  =?UTF-8?q?=E1=BA=A1=20=E1=BA=A5m=20(=C4=91=E1=BB=A3t=201)?=
@@ -29008,7 +29008,7 @@ index 04fb728d..7a513b23 100644
 From fe635229f2adbfea487e47f2b78d93448158cb70 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 21:16:23 +0700
-Subject: [PATCH 29/47] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
+Subject: [PATCH 29/48] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
  =?UTF-8?q?=C3=A0i=20t=E1=BA=ADp=20(=C4=91=E1=BB=A3t=202)?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -31271,7 +31271,7 @@ index 7a513b23..39d94974 100644
 From b44c068b07d0ee64ba4fb85732982556e8007a68 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 21:21:17 +0700
-Subject: [PATCH 30/47] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
+Subject: [PATCH 30/48] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
  =?UTF-8?q?=C3=A0i=20t=E1=BA=ADp=20(=C4=91=E1=BB=A3t=203)?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -34309,7 +34309,7 @@ index 39d94974..09a9e0cb 100644
 From 5d40df264bff2dcfd198f7ce3bdacbeba8e988b8 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 21:25:21 +0700
-Subject: [PATCH 31/47] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
+Subject: [PATCH 31/48] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
  =?UTF-8?q?=C3=A0i=20t=E1=BA=ADp=20(=C4=91=E1=BB=A3t=204)?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -36686,7 +36686,7 @@ index 09a9e0cb..67e628d2 100644
 From 062172e2255fd8fd04a5f1c6f7aa6893012b3a1f Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 21:28:35 +0700
-Subject: [PATCH 32/47] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
+Subject: [PATCH 32/48] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
  =?UTF-8?q?=C3=A0i=20t=E1=BA=ADp=20(=C4=91=E1=BB=A3t=205)?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -38560,7 +38560,7 @@ index 67e628d2..5c129249 100644
 From c221e0d49e007b7b238a391f064bb4ad49dddd48 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 21:31:54 +0700
-Subject: [PATCH 33/47] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
+Subject: [PATCH 33/48] =?UTF-8?q?D=E1=BB=8Bch=20m=C3=B4=20t=E1=BA=A3=20b?=
  =?UTF-8?q?=C3=A0i=20t=E1=BA=ADp=20(=C4=91=E1=BB=A3t=206)?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -40458,7 +40458,7 @@ index 5c129249..381730fd 100644
 From 21f56070c550c78e631be4bc3689e5a71e09035d Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 21:34:09 +0700
-Subject: [PATCH 34/47] =?UTF-8?q?D=E1=BB=8Bch=20xong=20to=C3=A0n=20b?=
+Subject: [PATCH 34/48] =?UTF-8?q?D=E1=BB=8Bch=20xong=20to=C3=A0n=20b?=
  =?UTF-8?q?=E1=BB=99=20m=C3=B4=20t=E1=BA=A3=20b=C3=A0i=20t=E1=BA=ADp=20san?=
  =?UTF-8?q?g=20ti=E1=BA=BFng=20Vi=E1=BB=87t?=
 MIME-Version: 1.0
@@ -41524,7 +41524,7 @@ index 381730fd..e40d857a 100644
 From 990413b6e5a4acdcd49e13cecc48709b8eb7ed01 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 19 Dec 2026 22:04:50 +0700
-Subject: [PATCH 35/47] =?UTF-8?q?Giao=20di=E1=BB=87n=20m=E1=BB=9Bi:=20th?=
+Subject: [PATCH 35/48] =?UTF-8?q?Giao=20di=E1=BB=87n=20m=E1=BB=9Bi:=20th?=
  =?UTF-8?q?=E1=BA=BB=20k=C3=ADnh=20m=E1=BB=9D,=20ch=E1=BB=AF=20th=E1=BB=83?=
  =?UTF-8?q?=20thao,=20th=E1=BA=BB=20bu=E1=BB=95i=20t=E1=BA=ADp=20h=C3=B4m?=
  =?UTF-8?q?=20nay=20n=E1=BB=95i=20b=E1=BA=ADt?=
@@ -44532,7 +44532,7 @@ index 00000000..dc912841
 From 0609eceec56dd0bfd7225ebc0fb5ec2e03dced34 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sun, 20 Dec 2026 07:03:54 +0700
-Subject: [PATCH 36/47] =?UTF-8?q?S=E1=BB=ADa=20n=C3=BAt=20B=E1=BA=AFt=20?=
+Subject: [PATCH 36/48] =?UTF-8?q?S=E1=BB=ADa=20n=C3=BAt=20B=E1=BA=AFt=20?=
  =?UTF-8?q?=C4=91=E1=BA=A7u=20b=E1=BB=8B=20l=E1=BB=9Bp=20tuy=E1=BA=BFt=20c?=
  =?UTF-8?q?he,=20n=C3=BAt=20T=C3=B9y=20ch=E1=BB=89nh=20d=E1=BB=85=20=C4=91?=
  =?UTF-8?q?=E1=BB=8Dc=20h=C6=A1n?=
@@ -44589,7 +44589,7 @@ index dc912841..76bb195b 100644
 From 535c360925fc359b0c25329f2c2abe1466887d6f Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sun, 20 Dec 2026 23:05:53 +0700
-Subject: [PATCH 37/47] =?UTF-8?q?Nh=E1=BA=ADp=20t=E1=BB=87p=20k=E1=BA=BF?=
+Subject: [PATCH 37/48] =?UTF-8?q?Nh=E1=BA=ADp=20t=E1=BB=87p=20k=E1=BA=BF?=
  =?UTF-8?q?=20ho=E1=BA=A1ch:=20d=C3=B9ng=20lu=C3=B4n=20chu=20k=E1=BB=B3=20?=
  =?UTF-8?q?lu=C3=A2n=20phi=C3=AAn=20trong=20t=E1=BB=87p?=
 MIME-Version: 1.0
@@ -44772,7 +44772,7 @@ index f3c4f818..ca235359 100644
 From 4d0330f754d02c3b5faca911876ae19f80fafc40 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Mon, 21 Dec 2026 00:57:08 +0700
-Subject: [PATCH 38/47] =?UTF-8?q?Dinh=20d=C6=B0=E1=BB=A1ng:=20m=E1=BB=A5c?=
+Subject: [PATCH 38/48] =?UTF-8?q?Dinh=20d=C6=B0=E1=BB=A1ng:=20m=E1=BB=A5c?=
  =?UTF-8?q?=20ti=C3=AAu=20theo=20gi=C3=A1o=20=C3=A1n=20Foundation,=20theo?=
  =?UTF-8?q?=20d=C3=B5i=20c=C3=A2n=20n=E1=BA=B7ng=20tu=E1=BA=A7n,=20th?=
  =?UTF-8?q?=E1=BB=B1c=20=C4=91=C6=A1n=20t=E1=BB=B1=20l=E1=BA=ADp?=
@@ -45747,7 +45747,7 @@ index cc5d23bb..2c85d4e3 100644
 From 586eb21b60fd0c6dcdc1c2d66469aa805fea97b7 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Mon, 21 Dec 2026 01:08:56 +0700
-Subject: [PATCH 39/47] =?UTF-8?q?Th=E1=BB=B1c=20=C4=91=C6=A1n:=20ch?=
+Subject: [PATCH 39/48] =?UTF-8?q?Th=E1=BB=B1c=20=C4=91=C6=A1n:=20ch?=
  =?UTF-8?q?=E1=BB=8Dn=20th=E1=BB=B1c=20ph=E1=BA=A9m=20kh=C3=B4ng=20=C4=83n?=
  =?UTF-8?q?=20ho=E1=BA=B7c=20kh=C3=B4ng=20c=C3=B3?=
 MIME-Version: 1.0
@@ -45961,7 +45961,7 @@ index 2c85d4e3..5b6c168f 100644
 From 57b2825af8dc57dc1b5d4f23252909c058f7d228 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Mon, 21 Dec 2026 01:15:43 +0700
-Subject: [PATCH 40/47] =?UTF-8?q?Th=E1=BB=B1c=20=C4=91=C6=A1n:=20gi?=
+Subject: [PATCH 40/48] =?UTF-8?q?Th=E1=BB=B1c=20=C4=91=C6=A1n:=20gi?=
  =?UTF-8?q?=E1=BB=9D=20=C4=83n=20g=E1=BB=A3i=20=C3=BD=20theo=20gi=E1=BB=9D?=
  =?UTF-8?q?=20d=E1=BA=ADy,=20gi=E1=BB=9D=20t=E1=BA=ADp,=20gi=E1=BB=9D=20ng?=
  =?UTF-8?q?=E1=BB=A7?=
@@ -46193,7 +46193,7 @@ index 5b6c168f..00433cf2 100644
 From 02b4ea79a85722d6022c4a54ec0c89587aaa323b Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Mon, 21 Dec 2026 01:19:21 +0700
-Subject: [PATCH 41/47] =?UTF-8?q?Th=E1=BB=B1c=20=C4=91=C6=A1n:=20n=C3=BAt?=
+Subject: [PATCH 41/48] =?UTF-8?q?Th=E1=BB=B1c=20=C4=91=C6=A1n:=20n=C3=BAt?=
  =?UTF-8?q?=20ch=E1=BB=8Dn=20nhanh=20gi=E1=BB=9D=20t=E1=BA=ADp=207:00,=201?=
  =?UTF-8?q?4:00,=2017:00;=20gi=E1=BB=9D=20=C4=83n=20t=E1=BB=B1=20t=C3=ADnh?=
  =?UTF-8?q?=20l=E1=BA=A1i?=
@@ -46451,7 +46451,7 @@ index 00433cf2..ac3bb8e4 100644
 From da51b82398856be0f2d66761aebb2f1e256af2f1 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Mon, 21 Dec 2026 01:30:57 +0700
-Subject: [PATCH 42/47] =?UTF-8?q?Th=E1=BB=B1c=20=C4=91=C6=A1n:=20m=C3=B3n?=
+Subject: [PATCH 42/48] =?UTF-8?q?Th=E1=BB=B1c=20=C4=91=C6=A1n:=20m=C3=B3n?=
  =?UTF-8?q?=20=C4=83n=20Vi=E1=BB=87t=20k=C3=A8m=20c=C3=A1ch=20n=E1=BA=A5u,?=
  =?UTF-8?q?=20d=E1=BA=A7u=20v=C3=A0=20nguy=C3=AAn=20li=E1=BB=87u=20ph?=
  =?UTF-8?q?=E1=BB=A5=20t=C3=ADnh=20v=C3=A0o=20macro,=20th=C3=AAm=20=C4=91?=
@@ -47035,7 +47035,7 @@ index ac3bb8e4..c0348d82 100644
 From 15b038ef83505f1c4d3b22e1cd35b1ce7bd97938 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Mon, 21 Dec 2026 01:31:24 +0700
-Subject: [PATCH 43/47] =?UTF-8?q?S=E1=BB=ADa=20m=E1=BA=B9o=20s=E1=BB=AFa?=
+Subject: [PATCH 43/48] =?UTF-8?q?S=E1=BB=ADa=20m=E1=BA=B9o=20s=E1=BB=AFa?=
  =?UTF-8?q?=20chua=20tr=C6=B0=E1=BB=9Bc=20ng=E1=BB=A7?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -47065,7 +47065,7 @@ index 1b851e38..32b3dd11 100644
 From 76c3854c3c1b05b71b51a3293251a4a8b533f102 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Mon, 21 Dec 2026 01:36:14 +0700
-Subject: [PATCH 44/47] =?UTF-8?q?Th=E1=BB=B1c=20=C4=91=C6=A1n:=20danh=20s?=
+Subject: [PATCH 44/48] =?UTF-8?q?Th=E1=BB=B1c=20=C4=91=C6=A1n:=20danh=20s?=
  =?UTF-8?q?=C3=A1ch=20c=E1=BA=A7n=20mua=20trong=20ng=C3=A0y;=20gi=E1=BB=AF?=
  =?UTF-8?q?=20th=E1=BB=B1c=20=C4=91=C6=A1n=20khi=20=C4=91=E1=BB=95i=20ng?=
  =?UTF-8?q?=C3=A0y=20t=E1=BA=ADp=20hay=20=C4=91=C3=A1nh=20d=E1=BA=A5u?=
@@ -47292,7 +47292,7 @@ index c0348d82..7056ba37 100644
 From 768902b6cc11b3c84aa25ce4e54210741284adff Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Mon, 21 Dec 2026 09:56:34 +0700
-Subject: [PATCH 45/47] =?UTF-8?q?=C4=90i=20ch=E1=BB=A3=20cho=20nhi?=
+Subject: [PATCH 45/48] =?UTF-8?q?=C4=90i=20ch=E1=BB=A3=20cho=20nhi?=
  =?UTF-8?q?=E1=BB=81u=20ng=C3=A0y:=20ch=E1=BB=8Dn=20ng=C3=A0y=20b=E1=BA=AF?=
  =?UTF-8?q?t=20=C4=91=E1=BA=A7u,=20s=E1=BB=91=20ng=C3=A0y,=20b=E1=BB=8F=20?=
  =?UTF-8?q?b=E1=BB=9Bt=20ng=C3=A0y;=20ng=C3=A0y=20t=E1=BA=ADp/ngh=E1=BB=89?=
@@ -47547,7 +47547,7 @@ index 7056ba37..916c29da 100644
 From bd84631572d6d4c0cf80ea7e9e102c4fc441b74b Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Mon, 21 Dec 2026 10:07:11 +0700
-Subject: [PATCH 46/47] =?UTF-8?q?Th=C3=AAm=20kho=E1=BA=A3ng=2040=20nguy?=
+Subject: [PATCH 46/48] =?UTF-8?q?Th=C3=AAm=20kho=E1=BA=A3ng=2040=20nguy?=
  =?UTF-8?q?=C3=AAn=20li=E1=BB=87u=20Vi=E1=BB=87t=20(c=C3=A1=20basa,=20c?=
  =?UTF-8?q?=C3=A1=20l=C3=B3c,=20ngh=C3=AAu,=20v=E1=BB=8Bt,=20b=C3=BAn,=20p?=
  =?UTF-8?q?h=E1=BB=9F,=20khoai=20m=C3=B4n,=20b=E1=BA=AFp,=20=C4=91?=
@@ -47956,7 +47956,7 @@ index 916c29da..a5822946 100644
 From b97587ee7bdace555748da2e4c83af5ebc5a51ba Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Mon, 21 Dec 2026 10:14:49 +0700
-Subject: [PATCH 47/47] =?UTF-8?q?Ch=E1=BB=8Dn=20th=E1=BB=B1c=20ph=E1=BA=A9?=
+Subject: [PATCH 47/48] =?UTF-8?q?Ch=E1=BB=8Dn=20th=E1=BB=B1c=20ph=E1=BA=A9?=
  =?UTF-8?q?m:=20th=C3=AAm=20m=E1=BB=A9c=20=C3=8Dt=20=C4=83n=20(th=C6=B0a?=
  =?UTF-8?q?=20h=C6=A1n,=20t=E1=BB=91i=20=C4=91a=201=20l=E1=BA=A7n=20m?=
  =?UTF-8?q?=E1=BB=97i=20ng=C3=A0y)?=
@@ -48161,6 +48161,651 @@ index a5822946..e2326905 100644
    </>
  }
  export const foodPrefsSheet = day => ui().openSheet(close => <FoodPrefs day={day} close={close} />)
+-- 
+2.43.0
+
+
+From 13bfad1f64e004019e9674df561785df01fa00d1 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Mon, 21 Dec 2026 11:44:02 +0700
+Subject: [PATCH 48/48] =?UTF-8?q?InBody=20t=E1=BB=B1=20=C4=91=E1=BA=B7t=20?=
+ =?UTF-8?q?m=E1=BB=A5c=20ti=C3=AAu=20dinh=20d=C6=B0=E1=BB=A1ng=20theo=20ng?=
+ =?UTF-8?q?hi=C3=AAn=20c=E1=BB=A9u:=20recomp,=20cut=20ch=E1=BA=ADm,=20lean?=
+ =?UTF-8?q?=20bulk=20theo=20tr=C3=ACnh=20=C4=91=E1=BB=99;=20so=20s=C3=A1nh?=
+ =?UTF-8?q?=20v=E1=BB=9Bi=20l=E1=BA=A7n=20=C4=91o=20tr=C6=B0=E1=BB=9Bc?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+---
+ frontend/src/lib/body-goal.js           | 152 +++++++++++++++++++++++
+ frontend/src/lib/body-goal.test.js      |  93 ++++++++++++++
+ frontend/src/lib/nutrition-plan.js      |  13 +-
+ frontend/src/lib/nutrition-plan.test.js |   5 +-
+ frontend/src/views/BodyGoal.jsx         | 158 ++++++++++++++++++++++++
+ frontend/src/views/InBody.jsx           |   5 +
+ frontend/src/views/Nutrition.css        |  11 ++
+ frontend/src/views/Nutrition.jsx        |  25 +++-
+ 8 files changed, 451 insertions(+), 11 deletions(-)
+ create mode 100644 frontend/src/lib/body-goal.js
+ create mode 100644 frontend/src/lib/body-goal.test.js
+ create mode 100644 frontend/src/views/BodyGoal.jsx
+
+diff --git a/frontend/src/lib/body-goal.js b/frontend/src/lib/body-goal.js
+new file mode 100644
+index 00000000..4eaeaf69
+--- /dev/null
++++ b/frontend/src/lib/body-goal.js
+@@ -0,0 +1,152 @@
++// The nutrition goal an InBody reading points to (wrupni.ls, personal build). Photograph the sheet
++// and the app sets the aim, kcal and macros itself, by the rules below, and says why.
++//
++// What the rules rest on:
++//   - Recomposition (building muscle while losing fat) works best for newer lifters, people
++//     coming back, and anyone with fat to spare, at maintenance or a small deficit with high
++//     protein (Barakat 2020 review; a 2026 RCT: maintenance and a moderate deficit both
++//     recomposed at 2.5 g/kg protein).
++//   - Deficits near 500 kcal a day stop lean-mass gains altogether (Murphy & Koehler 2022
++//     meta-analysis): never deeper than that, and smaller while muscle is the point.
++//   - A bigger surplus mostly adds fat, not more muscle (Garthe 2013; Helms 2023): lean bulking
++//     at a small surplus, 0.25–0.5 % of body weight a week for novice and intermediate lifters,
++//     0.1–0.25 % once advanced (Iraki 2019).
++//   - Protein 1.6–2.2 g/kg, more on a deficit; in a surplus it decides how much of the gain is
++//     lean (Bray 2012).
++//   - Bioimpedance scales move with water and food: changes under about 0.5 kg of muscle or
++//     1 kg of fat between two readings are within the noise.
++//   - Body-fat bands: the Foundation plan's (men: 12–15 % best for gaining), women about
++//     9 points higher, since essential fat is.
++import { planGoal } from './nutrition-plan.js'
++
++const MONTH_MS = 30.44 * 86400000
++const monthsBetween = (a, b) => Math.max(0, (new Date(b + 'T12:00:00') - new Date(a + 'T12:00:00')) / MONTH_MS)
++
++/** Training age from the month they started ('YYYY-MM'), in months at `today`. Null if unknown. */
++export function trainingMonths(start, today) {
++  if (!/^\d{4}-\d{2}$/.test(String(start || ''))) return null
++  return Math.floor(monthsBetween(start + '-01', today))
++}
++/** novice under a year, intermediate to three, then advanced. Unknown reads as novice. */
++export const levelOf = months => (months == null || months < 12 ? 'novice' : months < 36 ? 'intermediate' : 'advanced')
++export const LEVEL_NAME = { novice: 'mới tập', intermediate: 'trung cấp', advanced: 'tập lâu năm' }
++
++// Lean-bulk surplus and the weekly gain it aims at, % of body weight.
++const BULK = { novice: { delta: 300, rate: [0.25, 0.5] }, intermediate: { delta: 250, rate: [0.25, 0.5] }, advanced: { delta: 150, rate: [0.1, 0.25] } }
++
++/** Height from the sheet's weight and BMI when the profile has none. */
++export const heightFrom = rec => (rec?.weight > 0 && rec?.bmi > 0 ? Math.round(Math.sqrt(rec.weight / rec.bmi) * 100) : null)
++
++/**
++ * How body composition moved between two readings: kg of muscle (SMM) and fat (BFM), per month,
++ * and a verdict. Null without both.
++ *   kind: 'recomp' (muscle up, fat down) | 'lean-gain' (muscle up more than fat) | 'fat-gain'
++ *         | 'cut' (fat down, muscle kept) | 'muscle-loss' | 'flat' (within the noise)
++ */
++export function progressBetween(prev, rec) {
++  if (!prev || !rec || prev.smm == null || rec.smm == null || prev.bfm == null || rec.bfm == null) return null
++  const months = Math.max(0.25, monthsBetween(prev.d, rec.d))
++  const dm = round1(rec.smm - prev.smm), df = round1(rec.bfm - prev.bfm)
++  const muscle = Math.abs(dm) >= 0.5 ? Math.sign(dm) : 0
++  const fat = Math.abs(df) >= 1 ? Math.sign(df) : 0
++  let kind = 'flat'
++  if (muscle < 0) kind = 'muscle-loss'
++  else if (muscle > 0 && fat < 0) kind = 'recomp'
++  else if (muscle > 0 && df <= dm * 1.5) kind = 'lean-gain'
++  else if (fat > 0) kind = 'fat-gain'
++  else if (fat < 0) kind = 'cut'
++  return { months: round1(months), dm, df, dw: rec.weight != null && prev.weight != null ? round1(rec.weight - prev.weight) : null, kind }
++}
++const round1 = v => Math.round(v * 10) / 10
++export const PROGRESS_TEXT = {
++  recomp: 'Vừa tăng cơ vừa giảm mỡ: đang recomp tốt.',
++  'lean-gain': 'Cơ tăng nhiều hơn mỡ: tăng cân chất lượng.',
++  'fat-gain': 'Mỡ tăng nhiều hơn cơ: phần ăn dư đang thành mỡ.',
++  cut: 'Mỡ giảm, cơ giữ được.',
++  'muscle-loss': 'Cơ giảm: thâm hụt quá sâu hoặc thiếu đạm, tập chưa đủ nặng.',
++  flat: 'Thay đổi nằm trong sai số của máy.',
++}
++
++/**
++ * The goal for a reading. `rec` the InBody record, `prev` the one before (or null), `who`
++ * { sex, age, cm, steps, trainStart }, `today` ISO. Returns null without a body-fat figure.
++ * { phase, delta, ppk, fpk, level, months, rate: [lo, hi] (kg/week), why: [text], progress, goal }
++ *   `goal` is planGoal()'s result for it (kcal and macros), null without weight/height/age.
++ */
++export function recommendGoal(rec, prev, who = {}, today) {
++  if (!rec || rec.pbf == null) return null
++  const sex = who.sex === 'female' ? 'female' : 'male'
++  const off = sex === 'female' ? 9 : 0
++  const kg = rec.weight
++  const cm = who.cm || heightFrom(rec)
++  const bmi = rec.bmi || (kg && cm ? kg / (cm / 100) ** 2 : null)
++  const months = trainingMonths(who.trainStart, today)
++  const level = levelOf(months)
++  const pbf = rec.pbf
++  const why = []
++  let phase, delta, ppk, fpk = 0.8
++  if (bmi && bmi < 18.5 && pbf < 15 + off) {
++    phase = 'bulk'; delta = 400; ppk = 1.8
++    why.push(`BMI ${f1(bmi)}, dưới 18,5: đang gầy, ăn dư rõ hơn để lên cân. Không quá 500 kcal vì dư nhiều chủ yếu thành mỡ.`)
++  } else if (pbf >= 25 + off) {
++    phase = 'cut-fast'; delta = -500; ppk = 2.2; fpk = 0.7
++    why.push(`Mỡ ${f1(pbf)}%, khá cao: giảm mỡ trước. Thâm hụt 500 kcal là mức sâu nhất nên dùng, sâu hơn thì cơ không tăng được nữa.`)
++  } else if (pbf >= 18 + off) {
++    phase = 'cut-slow'; delta = -200; ppk = 2.2; fpk = 0.7
++    why.push(`Mỡ ${f1(pbf)}%, trên khoảng 12–15% tối ưu để tăng cơ: cut chậm để vẫn tăng được cơ trong lúc giảm mỡ.`)
++  } else if (pbf >= 15 + off) {
++    if (level === 'novice') {
++      phase = 'keep'; delta = 0; ppk = 2.2
++      why.push(`Mỡ ${f1(pbf)}% và mới tập: ăn bằng TDEE với nhiều đạm là đủ để vừa tăng cơ vừa giảm mỡ (recomp).`)
++    } else {
++      phase = 'cut-slow'; delta = -150; ppk = 2.2; fpk = 0.7
++      why.push(`Mỡ ${f1(pbf)}%: cut nhẹ về khoảng 15% trước khi lean bulk.`)
++    }
++  } else {
++    const b = BULK[level]
++    phase = 'lean'; delta = b.delta; ppk = 1.8
++    why.push(`Mỡ ${f1(pbf)}%, trong khoảng tốt để tăng cơ: lean bulk với mức dư nhỏ (${LEVEL_NAME[level]}: +${b.delta} kcal, tăng ${f2(b.rate[0])}–${f2(b.rate[1])}% cân nặng/tuần). Dư nhiều hơn chủ yếu thành mỡ.`)
++  }
++  if (who.age && who.age < 18 && delta < 0) {
++    phase = 'keep'; delta = 0
++    why.push('Dưới 18 tuổi, cơ thể còn phát triển: ăn bằng TDEE thay vì thâm hụt.')
++  }
++  // What the last two readings say about the aim that was running.
++  const progress = progressBetween(prev, rec)
++  if (progress) {
++    if (phase === 'lean' && progress.kind === 'fat-gain' && progress.df >= 1.5) {
++      delta = Math.max(100, delta - 100)
++      why.push(`Lần trước tăng ${f1(progress.df)} kg mỡ mà cơ chỉ ${progress.dm > 0 ? '+' : ''}${f1(progress.dm)} kg: bớt 100 kcal.`)
++    }
++    if (delta < 0 && progress.kind === 'muscle-loss') {
++      delta = Math.min(0, delta + 100)
++      why.push(`Cơ giảm ${f1(-progress.dm)} kg so với lần trước: thâm hụt nhẹ lại 100 kcal và giữ đạm cao.`)
++    }
++  }
++  const rate = phase === 'lean' && kg ? BULK[level].rate.map(p => Math.round(kg * p) / 100) : null
++  const goal = kg && cm && who.age ? planGoal({ sex, kg, cm, age: who.age, steps: who.steps, phase, delta, ppk, fpk }) : null
++  if (goal) why.push(`Đạm ${f1(ppk)} g/kg (${goal.p} g), béo ${f1(fpk)} g/kg (${goal.f} g), phần còn lại là tinh bột.`)
++  return { phase, delta, ppk, fpk, level, months, rate, why, progress, goal, cm }
++}
++const f1 = v => String(Math.round(v * 10) / 10).replace('.', ',')
++const f2 = v => String(Math.round(v * 100) / 100).replace('.', ',')
++
++/**
++ * Puts a recommendation in force on the state (S.nutri): the goal, the aim behind it, and what
++ * it replaced (`prevGoal`, for undo). Moving from a cut to a bulk starts two weeks of settling:
++ * the first gain is glycogen and water, so the weekly check waits (lib/nutrition-plan.js).
++ */
++export function applyRecommendation(nu, r, rec, today) {
++  if (!r?.goal) return false
++  const was = nu.prof?.phase
++  const wasCut = was && (was === 'cut-fast' || was === 'cut-slow')
++  nu.prevGoal = { goal: nu.goal || null, prof: nu.prof || null }
++  nu.goal = { kcal: r.goal.kcal, p: r.goal.p, c: r.goal.c, f: r.goal.f }
++  nu.prof = {
++    ...(nu.prof || {}), phase: r.phase, delta: r.goal.delta, ppk: r.goal.ppk, fpk: r.goal.fpk,
++    setOn: today, adjustedOn: null, fromInbody: rec?.id || null,
++    settleUntil: wasCut && r.phase !== 'cut-fast' && r.phase !== 'cut-slow' ? shift(today, 14) : null,
++  }
++  return true
++}
++const shift = (iso, days) => { const d = new Date(iso + 'T12:00:00'); d.setDate(d.getDate() + days); return d.toISOString().slice(0, 10) }
+diff --git a/frontend/src/lib/body-goal.test.js b/frontend/src/lib/body-goal.test.js
+new file mode 100644
+index 00000000..739a4431
+--- /dev/null
++++ b/frontend/src/lib/body-goal.test.js
+@@ -0,0 +1,93 @@
++import { describe, it, expect } from 'vitest'
++import { recommendGoal, progressBetween, trainingMonths, levelOf, heightFrom, applyRecommendation } from './body-goal.js'
++import { weeklyCheck } from './nutrition-plan.js'
++
++const today = '2026-12-21'
++const who = { sex: 'male', age: 18, cm: 175, steps: 9000, trainStart: '2026-03' }
++// The person's July sheet: 67.6 kg, SMM 31.0, BFM 12.3, PBF 18.2, BMI 22.1.
++const july = { id: 'a', d: '2026-07-15', weight: 67.6, smm: 31.0, bfm: 12.3, pbf: 18.2, bmi: 22.1 }
++
++describe('recommendGoal', () => {
++  it('training age and level', () => {
++    expect(trainingMonths('2026-03', today)).toBe(9)
++    expect(trainingMonths('bad', today)).toBeNull()
++    expect(levelOf(9)).toBe('novice')
++    expect(levelOf(20)).toBe('intermediate')
++    expect(levelOf(48)).toBe('advanced')
++    expect(heightFrom(july)).toBe(175)
++  })
++  it('18 % fat: a slow cut of 200 with high protein', () => {
++    const r = recommendGoal(july, null, who, today)
++    expect(r).toMatchObject({ phase: 'cut-slow', delta: -200, ppk: 2.2, fpk: 0.7, level: 'novice' })
++    expect(r.goal.kcal).toBe(r.goal.tdee - 200 + ((r.goal.kcal - r.goal.tdee + 200)))
++    expect(r.goal.p).toBe(Math.round(67.6 * 2.2))
++    expect(r.why.length).toBeGreaterThan(1)
++  })
++  it('15–18 %: a novice recomposes at maintenance, others cut lightly', () => {
++    const rec = { ...july, pbf: 16.5 }
++    expect(recommendGoal(rec, null, who, today)).toMatchObject({ phase: 'keep', delta: 0 })
++    expect(recommendGoal(rec, null, { ...who, trainStart: '2024-01' }, today)).toMatchObject({ phase: 'cut-slow', delta: -150 })
++  })
++  it('lean enough: a small surplus by training age, and the weekly gain it aims at', () => {
++    const rec = { ...july, pbf: 13 }
++    const n = recommendGoal(rec, null, who, today)
++    expect(n).toMatchObject({ phase: 'lean', delta: 300 })
++    expect(n.rate).toEqual([0.17, 0.34])
++    expect(recommendGoal(rec, null, { ...who, trainStart: '2020-01' }, today)).toMatchObject({ phase: 'lean', delta: 150 })
++  })
++  it('very lean and light: a clearer surplus, never past 500', () => {
++    const r = recommendGoal({ weight: 52, pbf: 10, bmi: 17.5, d: today }, null, { ...who, cm: 172 }, today)
++    expect(r.phase).toBe('bulk')
++    expect(r.delta).toBeLessThanOrEqual(500)
++  })
++  it('a lot of fat: the deepest deficit is 500', () => {
++    expect(recommendGoal({ ...july, pbf: 27 }, null, who, today)).toMatchObject({ phase: 'cut-fast', delta: -500 })
++  })
++  it('women get bands about nine points higher', () => {
++    expect(recommendGoal({ ...july, pbf: 22 }, null, { ...who, sex: 'female' }, today).phase).toBe('lean')
++    expect(recommendGoal({ ...july, pbf: 28 }, null, { ...who, sex: 'female' }, today).phase).toBe('cut-slow')
++  })
++  it('under 18: no deficit', () => {
++    expect(recommendGoal(july, null, { ...who, age: 17 }, today)).toMatchObject({ phase: 'keep', delta: 0 })
++  })
++  it('without age, still an aim but no kcal', () => {
++    const r = recommendGoal(july, null, { ...who, age: null }, today)
++    expect(r.phase).toBe('cut-slow')
++    expect(r.goal).toBeNull()
++  })
++})
++
++describe('progress between readings', () => {
++  it('reads recomposition, quality gain, fat gain and noise', () => {
++    expect(progressBetween(july, { ...july, d: '2026-12-21', smm: 32.5, bfm: 10.5 }).kind).toBe('recomp')
++    expect(progressBetween(july, { ...july, d: '2026-12-21', smm: 32.5, bfm: 13.0 }).kind).toBe('lean-gain')
++    expect(progressBetween(july, { ...july, d: '2026-12-21', smm: 31.6, bfm: 14.5 }).kind).toBe('fat-gain')
++    expect(progressBetween(july, { ...july, d: '2026-12-21', smm: 31.2, bfm: 12.8 }).kind).toBe('flat')
++    expect(progressBetween(july, { ...july, d: '2026-12-21', smm: 30.2, bfm: 11 }).kind).toBe('muscle-loss')
++    expect(progressBetween(july, { ...july, smm: null })).toBeNull()
++  })
++  it('a lean bulk that mostly added fat trims 100 kcal', () => {
++    const prev = { ...july, pbf: 12.5, bfm: 8.5 }
++    const rec = { ...july, d: '2026-11-15', pbf: 14, bfm: 10.2, smm: 31.3 }
++    const r = recommendGoal(rec, prev, who, today)
++    expect(r.phase).toBe('lean')
++    expect(r.delta).toBe(200)
++  })
++  it('a cut that cost muscle eases off by 100', () => {
++    const rec = { ...july, d: '2026-11-15', smm: 30.2, bfm: 11.5, pbf: 18.5 }
++    expect(recommendGoal(rec, july, who, today).delta).toBe(-100)
++  })
++})
++
++describe('applying', () => {
++  it('sets the goal, keeps the old one for undo, and settles after a cut', () => {
++    const nu = { goal: { kcal: 2000, p: 150, c: 200, f: 50 }, prof: { phase: 'cut-slow', age: 18 } }
++    const r = recommendGoal({ ...july, pbf: 13 }, null, who, today)
++    expect(applyRecommendation(nu, r, { id: 'x' }, today)).toBe(true)
++    expect(nu.goal.kcal).toBe(r.goal.kcal)
++    expect(nu.prevGoal.goal.kcal).toBe(2000)
++    expect(nu.prof).toMatchObject({ phase: 'lean', fromInbody: 'x', settleUntil: '2027-01-04', age: 18 })
++    const c = weeklyCheck([], '2026-12-28', nu.prof)
++    expect(c.settling).toBe('2027-01-04')
++  })
++})
+diff --git a/frontend/src/lib/nutrition-plan.js b/frontend/src/lib/nutrition-plan.js
+index b921b513..51dd4254 100644
+--- a/frontend/src/lib/nutrition-plan.js
++++ b/frontend/src/lib/nutrition-plan.js
+@@ -24,7 +24,8 @@ export const PHASES = [
+   { id: 'cut-fast', kind: 'cut', name: 'Cut nhanh', sub: 'Giảm mỡ', delta: -500, min: -500, max: -500 },
+   { id: 'cut-slow', kind: 'cut', name: 'Cut chậm', sub: 'Giảm mỡ an toàn', delta: -150, min: -200, max: -100 },
+   { id: 'keep', kind: 'keep', name: 'Giữ cân', sub: 'Duy trì', delta: 0, min: 0, max: 0 },
+-  { id: 'lean', kind: 'bulk', name: 'Lean bulk', sub: 'Tăng cơ nạc', delta: 50, min: 50, max: 50 },
++  // The plan's +50, widened to the small surpluses the research supports (lib/body-goal.js).
++  { id: 'lean', kind: 'bulk', name: 'Lean bulk', sub: 'Tăng cơ nạc', delta: 200, min: 50, max: 300 },
+   { id: 'bulk', kind: 'bulk', name: 'Bulk mạnh', sub: 'Chỉ khi đang rất gầy', delta: 500, min: 250, max: 750 },
+ ]
+ export const phaseOf = id => PHASES.find(p => p.id === id) || PHASES[2]
+@@ -38,7 +39,8 @@ export const rateOf = delta => Math.round(delta) / 1000
+ // g per kg of body weight: [low, high, default]. Cut asks for more protein and a little less fat.
+ export const MACRO_RANGES = {
+   cut: { p: [1.8, 2.4, 2.2], f: [0.6, 0.8, 0.7] },
+-  keep: { p: [1.6, 2, 1.8], f: [0.6, 1, 0.8] },
++  // Keeping weight to recompose: protein as high as on a cut.
++  keep: { p: [1.6, 2.4, 2], f: [0.6, 1, 0.8] },
+   bulk: { p: [1.6, 2, 1.8], f: [0.6, 1, 0.8] },
+ }
+ const inRange = ([lo, hi, def], v) => (Number.isFinite(+v) && +v > 0 ? Math.min(hi, Math.max(lo, +v)) : def)
+@@ -105,7 +107,7 @@ const ACTION = { cut: { slow: -100, fast: 200 }, bulk: { slow: 100, fast: -150 }
+  * Returns { ready, span, need, have, cur, prev, change, target, tol, status, adjust }.
+  *   status: 'ok' | 'slow' (losing or gaining too little) | 'fast' (too much); keeping: 'up' | 'down'
+  */
+-export function weeklyCheck(bodyweight, today, { phase: phaseId = 'keep', delta = 0 } = {}, toKg = w => +w) {
++export function weeklyCheck(bodyweight, today, { phase: phaseId = 'keep', delta = 0, settleUntil = null } = {}, toKg = w => +w) {
+   const phase = phaseOf(phaseId)
+   const span = phase.id === 'lean' || phase.id === 'keep' ? 14 : 7
+   const need = span === 7 ? 3 : 5
+@@ -114,8 +116,11 @@ export function weeklyCheck(bodyweight, today, { phase: phaseId = 'keep', delta
+   const cur = win(shift(today, 1 - span), today)
+   const prev = win(shift(today, 1 - 2 * span), shift(today, -span))
+   const target = rateOf(clampDelta(phase, delta))
+-  const tol = TOLERANCE[phase.id]
++  // A lean bulk's band grows with its rate: 0.05 for the plan's +50, 0.1 at +250.
++  const tol = phase.id === 'lean' ? Math.max(TOLERANCE.lean, Math.round(Math.abs(target) * 40) / 100) : TOLERANCE[phase.id]
+   const base = { span, need, have: [prev.length, cur.length], target, tol }
++  // Just off a cut: the first two weeks' gain is glycogen and water, not tissue.
++  if (settleUntil && today < settleUntil) return { ...base, ready: false, settling: settleUntil }
+   if (cur.length < need || prev.length < need) return { ...base, ready: false }
+   const mean = a => a.reduce((s, v) => s + v, 0) / a.length
+   const change = (mean(cur) - mean(prev)) / (span / 7)
+diff --git a/frontend/src/lib/nutrition-plan.test.js b/frontend/src/lib/nutrition-plan.test.js
+index e0fe0c43..729fd3b1 100644
+--- a/frontend/src/lib/nutrition-plan.test.js
++++ b/frontend/src/lib/nutrition-plan.test.js
+@@ -31,12 +31,13 @@ describe('the Foundation goal', () => {
+     expect(clampDelta(slow, -300)).toBe(-200)
+     expect(clampDelta(slow, -120)).toBe(-100)
+     expect(clampDelta(phaseOf('bulk'), 1000)).toBe(750)
+-    expect(clampDelta(phaseOf('lean'), 400)).toBe(50)
++    expect(clampDelta(phaseOf('lean'), 400)).toBe(300)
++    expect(clampDelta(phaseOf('lean'), 10)).toBe(50)
+     const g = planGoal({ ...body, steps: 9000, phase: 'lean', ppk: 3, fpk: 0.1 })
+     expect(g.ppk).toBe(2)
+     expect(g.fpk).toBe(0.6)
+     expect(g.kcal - g.tdee).toBeGreaterThanOrEqual(45)
+-    expect(g.rate).toBe(0.05)
++    expect(g.rate).toBe(0.2) // lean bulk now defaults to +200
+   })
+   it('needs weight, height and age', () => {
+     expect(planGoal({ kg: 70, cm: 175 })).toBeNull()
+diff --git a/frontend/src/views/BodyGoal.jsx b/frontend/src/views/BodyGoal.jsx
+new file mode 100644
+index 00000000..435a918c
+--- /dev/null
++++ b/frontend/src/views/BodyGoal.jsx
+@@ -0,0 +1,158 @@
++// The nutrition goal an InBody reading points to (wrupni.ls, personal build): after a sheet is
++// photographed the app works out the aim, kcal and macros by lib/body-goal.js, puts them in force
++// (unless the person turned that off) and shows why, with an undo.
++import { useState } from 'react'
++import { useStore } from '../store/useStore.js'
++import { useUI } from '../store/useUI.js'
++import { todayISO, fmtDate } from '../lib/format.ts'
++import { sexOf, ageOf } from '../lib/strength-level.js'
++import { nutriOf, goalOf } from '../lib/nutrition.js'
++import { phaseOf } from '../lib/nutrition-plan.js'
++import { inbodyOf, latestInbody, previousInbody } from '../lib/inbody.js'
++import { recommendGoal, applyRecommendation, PROGRESS_TEXT, LEVEL_NAME, trainingMonths } from '../lib/body-goal.js'
++import Icon from '../components/Icon.jsx'
++import { Button, NumberField, Segmented, Switch } from '../components/ui.jsx'
++import './Nutrition.css'
++
++const ui = () => useUI.getState()
++const S = () => useStore.getState().S
++const update = fn => useStore.getState().update(fn)
++const toast = m => ui().toast(m)
++const nf = v => Math.round(v).toLocaleString('vi-VN')
++const f1 = v => String(Math.round(v * 10) / 10).replace('.', ',')
++const sgn = v => (v > 0 ? '+' : v < 0 ? '−' : '±') + f1(Math.abs(v))
++function withNutri(s) {
++  s.nutri = { goal: null, log: {}, foods: [], recent: [], ...(s.nutri || {}) }
++  s.nutri.log = { ...(s.nutri.log || {}) }
++  return s.nutri
++}
++
++/** Who the goal is for: the nutrition profile first, then the app's own profile. */
++export function whoOf(st) {
++  const prof = nutriOf(st).prof || {}
++  return {
++    sex: sexOf(st) || prof.sex || 'male',
++    age: prof.age || ageOf(st) || null,
++    cm: Number(st.heightCm) > 0 ? Number(st.heightCm) : null,
++    steps: prof.steps ?? null,
++    trainStart: prof.trainStart || null,
++  }
++}
++export function recommendFor(st, rec = latestInbody(st)) {
++  if (!rec) return null
++  return recommendGoal(rec, previousInbody(st, rec), whoOf(st), todayISO())
++}
++
++/**
++ * After a new reading is saved: put its goal in force when the app may (the switch is on and it
++ * knows age and training start), then show the sheet either way.
++ */
++export function goalAfterScan(recId) {
++  const st = S()
++  const rec = inbodyOf(st).find(r => r.id === recId)
++  if (!rec) return
++  const prof = nutriOf(st).prof || {}
++  const who = whoOf(st)
++  const r = recommendFor(st, rec)
++  if (prof.autoGoal !== false && r?.goal && who.age && who.trainStart) {
++    update(s => {
++      applyRecommendation(withNutri(s), r, rec, todayISO())
++      if (!(Number(s.heightCm) > 0) && r.cm) s.heightCm = r.cm
++    })
++  }
++  bodyGoalSheet(recId)
++}
++
++function BodyGoal({ recId, close }) {
++  const st = useStore(s => s.S)
++  const rec = inbodyOf(st).find(r => r.id === recId) || latestInbody(st)
++  const prof = nutriOf(st).prof || {}
++  const who = whoOf(st)
++  const [edit, setEdit] = useState(!who.age || !who.trainStart)
++  if (!rec) return <div className="small dim">Chưa có lần đo InBody nào.</div>
++  const prev = previousInbody(st, rec)
++  const r = recommendGoal(rec, prev, who, todayISO())
++  if (!r) return <><h3>Mục tiêu từ InBody</h3><div className="small dim">Lần đo này không có tỉ lệ mỡ (PBF), nên chưa tính được.</div></>
++  const ph = phaseOf(r.phase)
++  const goal = goalOf(st)
++  const inForce = prof.fromInbody === rec.id && goal && r.goal && goal.kcal === r.goal.kcal && prof.phase === r.phase
++  const setProf = patch => update(s => { const nu = withNutri(s); nu.prof = { ...(nu.prof || {}), ...patch } })
++  const apply = () => {
++    if (!r.goal) { setEdit(true); toast('Nhập tuổi để tính calo'); return }
++    update(s => { applyRecommendation(withNutri(s), r, rec, todayISO()); if (!(Number(s.heightCm) > 0) && r.cm) s.heightCm = r.cm })
++    toast('Đã đặt mục tiêu ' + nf(r.goal.kcal) + ' kcal')
++  }
++  const undo = () => {
++    update(s => { const nu = withNutri(s); if (nu.prevGoal) { nu.goal = nu.prevGoal.goal; nu.prof = nu.prevGoal.prof; nu.prevGoal = null } })
++    toast('Đã trả lại mục tiêu cũ')
++  }
++  const months = trainingMonths(who.trainStart, todayISO())
++  const pg = r.progress
++  return <>
++    <h3>Mục tiêu từ InBody</h3>
++    <div className="muted small">Lần đo {fmtDate(rec.d, true)}: {rec.weight != null ? f1(rec.weight) + ' kg · ' : ''}mỡ {f1(rec.pbf)}%{rec.smm != null ? ' · cơ xương ' + f1(rec.smm) + ' kg' : ''}</div>
++
++    {pg && <div className={'bg-prog ' + pg.kind}>
++      <div className="small dim">So với lần đo {fmtDate(prev.d, true)} ({f1(pg.months)} tháng)</div>
++      <div className="bg-prog-row">
++        <span>Cơ <b className={pg.dm >= 0.5 ? 'good' : pg.dm <= -0.5 ? 'bad' : ''}>{sgn(pg.dm)} kg</b></span>
++        <span>Mỡ <b className={pg.df <= -1 ? 'good' : pg.df >= 1 ? 'bad' : ''}>{sgn(pg.df)} kg</b></span>
++        {pg.dw != null && <span>Cân <b>{sgn(pg.dw)} kg</b></span>}
++      </div>
++      <div className="small">{PROGRESS_TEXT[pg.kind]}</div>
++    </div>}
++
++    <div className="np-result bg-card">
++      <div className="bg-phase"><Icon name="target" size={18} /><b>{ph.name}</b><span className="small dim">{r.delta === 0 ? 'ăn bằng TDEE' : 'TDEE ' + (r.delta > 0 ? '+' : '−') + nf(Math.abs(r.delta)) + ' kcal'}</span></div>
++      {r.goal ? <>
++        <div className="np-kcal"><b>{nf(r.goal.kcal)}</b> kcal / ngày <span className="small dim">(TDEE khoảng {nf(r.goal.tdee)})</span></div>
++        <div className="nutri-preview">
++          <div><b>{r.goal.p}</b><span>Đạm (g)</span></div>
++          <div><b>{r.goal.c}</b><span>Tinh bột (g)</span></div>
++          <div><b>{r.goal.f}</b><span>Béo (g)</span></div>
++          <div><b>{r.rate ? f1(r.rate[0] * 4) + '–' + f1(r.rate[1] * 4) : r.delta < 0 ? '−' + f1(Math.abs(r.goal.rate) * 4) : '0'}</b><span>kg / tháng</span></div>
++        </div>
++      </> : <div className="small" style={{ color: 'var(--orange)', margin: '8px 0' }}>Nhập tuổi bên dưới để tính calo và macro.</div>}
++      <ul className="np-tips small">{r.why.map((w, i) => <li key={i}>{w}</li>)}</ul>
++    </div>
++
++    {inForce
++      ? <div className="bg-on small"><Icon name="checkCircle" size={16} /> Đang dùng mục tiêu này cho Dinh dưỡng và thực đơn.
++        {nutriOf(st).prevGoal && <button className="np-link" onClick={undo}>Hoàn tác</button>}</div>
++      : <Button variant="primary" onClick={apply}>Dùng mục tiêu này</Button>}
++    {prof.settleUntil && prof.settleUntil > todayISO() && inForce && <div className="small dim" style={{ marginTop: 8 }}>Vừa kết thúc giai đoạn cut: 2 tuần đầu cân lên chủ yếu là nước và glycogen, app chưa đánh giá tốc độ thay đổi cân nặng đến {fmtDate(prof.settleUntil, true)}.</div>}
++
++    <button className="np-fold" style={{ marginTop: 14 }} onClick={() => setEdit(!edit)} aria-expanded={edit}>
++      <span>Thông tin để tính{months != null ? ' · tập ' + months + ' tháng, ' + LEVEL_NAME[r.level] : ''}</span><Icon name={edit ? 'chevronUp' : 'chevronDown'} size={16} /></button>
++    {edit && <>
++      <div className="nutri-grid">
++        <label className="nutri-field"><span>Tuổi</span><NumberField className="field" value={who.age} nullable decimal={false} inputMode="numeric" onChange={v => setProf({ age: v })} /></label>
++        <label className="nutri-field"><span>Bắt đầu tập (tháng/năm)</span><input type="month" className="field" value={who.trainStart || ''} max={todayISO().slice(0, 7)} onChange={e => setProf({ trainStart: e.target.value || null })} /></label>
++        <label className="nutri-field"><span>Bước chân / ngày</span><NumberField className="field" value={who.steps} nullable decimal={false} inputMode="numeric" placeholder="trung bình" onChange={v => setProf({ steps: v })} /></label>
++        <label className="nutri-field"><span>Chiều cao (cm)</span><NumberField className="field" value={who.cm || r.cm} nullable inputMode="decimal" onChange={v => update(s => { s.heightCm = v })} /></label>
++      </div>
++      <Segmented options={[{ value: 'male', label: 'Nam' }, { value: 'female', label: 'Nữ' }]} value={who.sex} onChange={v => setProf({ sex: v })} />
++    </>}
++    <div className="ib-switches"><label className="row between"><span className="small">Tự đặt mục tiêu sau mỗi lần chụp InBody</span>
++      <Switch checked={prof.autoGoal !== false} onChange={v => setProf({ autoGoal: v })} aria-label="Tự đặt mục tiêu" /></label></div>
++    <div className="small dim" style={{ marginTop: 10, lineHeight: 1.45 }}>Quy tắc theo các nghiên cứu đã tổng hợp: recomp cho người mới tập còn mỡ, thâm hụt không quá 500 kcal, lean bulk dư nhỏ theo trình độ, đạm 1,8–2,2 g/kg. Máy InBody có sai số theo nước và bữa ăn; chỉ để tham khảo, không thay lời khuyên của PT hay bác sĩ.</div>
++    <div style={{ height: 12 }} />
++    <Button variant="ghost" onClick={close}>Xong</Button>
++  </>
++}
++export const bodyGoalSheet = recId => ui().openSheet(close => <BodyGoal recId={recId} close={close} />)
++
++/** A small card for the InBody screen: what the latest reading points to. */
++export function BodyGoalCard({ st }) {
++  const rec = latestInbody(st)
++  const r = rec ? recommendFor(st, rec) : null
++  if (!r) return null
++  const prof = nutriOf(st).prof || {}
++  const on = prof.fromInbody === rec.id
++  return <div className="card tap-host bg-mini" role="button" onClick={() => bodyGoalSheet(rec.id)}>
++    <div className="nutri-meal-head"><div>
++      <div className="nutri-meal-t">Mục tiêu dinh dưỡng theo lần đo này</div>
++      <div className="small dim">{phaseOf(r.phase).name}{r.goal ? ' · ' + nf(r.goal.kcal) + ' kcal · Đ ' + r.goal.p + ' · TB ' + r.goal.c + ' · B ' + r.goal.f : ' · cần nhập tuổi'}{on ? ' · đang dùng' : ''}</div>
++    </div><Icon name="chevronRight" /></div>
++  </div>
++}
+diff --git a/frontend/src/views/InBody.jsx b/frontend/src/views/InBody.jsx
+index 62651971..f8b735e8 100644
+--- a/frontend/src/views/InBody.jsx
++++ b/frontend/src/views/InBody.jsx
+@@ -14,6 +14,7 @@ import LineChart from '../components/LineChart.jsx'
+ import Icon from '../components/Icon.jsx'
+ import { Button, NumberField, Switch, TextField } from '../components/ui.jsx'
+ import { aiSheet, pickPhoto } from './Nutrition.jsx'
++import { BodyGoalCard, goalAfterScan } from './BodyGoal.jsx'
+ import './Nutrition.css'
+ 
+ const ui = () => useUI.getState()
+@@ -65,6 +66,8 @@ export default function InBody() {
+       </div>}
+     </div> : <div className="card small muted">Chưa có lần đo nào. Chụp tờ kết quả InBody, app đọc số và lưu lại để theo dõi cơ, mỡ qua thời gian.</div>}
+ 
++    <BodyGoalCard st={st} />
++
+     {charts.map(c => <div className="card" key={c.k}>
+       <div className="ib-head"><b>{field(c.k).label}</b><span className="small dim">{c.pts.length} lần đo</span></div>
+       <div className="chart" style={{ marginTop: 6 }}><LineChart points={c.pts} h={120} unit={field(c.k).unit} ariaLabel={field(c.k).label}
+@@ -122,6 +125,8 @@ function InbodyForm({ existing, read, close }) {
+       }
+     })
+     close(); toast('Đã lưu kết quả InBody')
++    // A new reading sets the nutrition goal it points to (views/BodyGoal.jsx).
++    if (!existing) goalAfterScan(rec.id)
+   }
+   return <>
+     <h3>{existing ? 'Kết quả InBody' : read ? 'Đọc từ ảnh' : 'Nhập kết quả InBody'}</h3>
+diff --git a/frontend/src/views/Nutrition.css b/frontend/src/views/Nutrition.css
+index d26f6c4b..0f9b261c 100644
+--- a/frontend/src/views/Nutrition.css
++++ b/frontend/src/views/Nutrition.css
+@@ -154,3 +154,14 @@
+ .np-less-t { margin-inline-start: 2px; padding: 0 6px; border-radius: 999px; background: var(--orange, #ff9f0a); color: #000; font-size: 11px; font-weight: 700 }
+ .np-legend { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 2px }
+ .np-legend .np-chip { padding: 4px 10px; font-size: var(--fs-caption, 12px) }
++.bg-prog { margin: 12px 0; padding: 10px 12px; border-radius: 12px; background: rgba(127,127,127,.12); display: grid; gap: 4px }
++.bg-prog.recomp, .bg-prog.lean-gain, .bg-prog.cut { box-shadow: inset 3px 0 0 var(--green) }
++.bg-prog.fat-gain, .bg-prog.muscle-loss { box-shadow: inset 3px 0 0 var(--orange) }
++.bg-prog-row { display: flex; gap: 16px; flex-wrap: wrap }
++.bg-prog b.good { color: var(--green) } .bg-prog b.bad { color: var(--orange) }
++.bg-card { margin-top: 12px }
++.bg-phase { display: flex; align-items: center; gap: 8px; margin-bottom: 6px }
++.bg-phase b { font-size: var(--fs-headline) }
++.bg-on { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; color: var(--green) }
++.bg-on .np-link { margin-inline-start: auto }
++.np-fold > span:first-child { text-align: start }
+diff --git a/frontend/src/views/Nutrition.jsx b/frontend/src/views/Nutrition.jsx
+index e2326905..54ee1541 100644
+--- a/frontend/src/views/Nutrition.jsx
++++ b/frontend/src/views/Nutrition.jsx
+@@ -19,7 +19,9 @@ import { cleanCode, ownFoodFor, lookupOff, validGtin } from '../lib/barcode-food
+ import { FOOD_GROUPS, PHASES, MACRO_RANGES, phaseOf, planGoal, levelForSteps, clampDelta, rateOf, phaseAdvice, weeklyCheck, adjustGoal, buildMenu, menuQty, mealTimes, mealLabel, DEFAULT_TIMES, seedIndex } from '../lib/nutrition-plan.js'
+ import { methodsFor } from '../lib/dishes.js'
+ import { shoppingList, shoppingFor } from '../lib/shopping.js'
+-import { latestInbody } from '../lib/inbody.js'
++import { latestInbody, previousInbody } from '../lib/inbody.js'
++import { recommendGoal } from '../lib/body-goal.js'
++import { bodyGoalSheet } from './BodyGoal.jsx'
+ import { addWeighIn, timeOf } from '../lib/weigh-ins.js'
+ import CameraScan from '../components/CameraScan.jsx'
+ import './Nutrition.css'
+@@ -456,6 +458,7 @@ function Goal({ close }) {
+   const [age, setAge] = useState(prof0.age || ageOf(st) || null)
+   const [sex, setSex] = useState(sexOf(st) || prof0.sex || 'male')
+   const [steps, setSteps] = useState(prof0.steps ?? null)
++  const [trainStart, setTrainStart] = useState(prof0.trainStart || '')
+   const [phase, setPhaseRaw] = useState(prof0.phase || 'keep')
+   const ph = phaseOf(phase)
+   const [delta, setDelta] = useState(prof0.phase === phase ? prof0.delta ?? ph.delta : ph.delta)
+@@ -471,7 +474,10 @@ function Goal({ close }) {
+   const goal = planGoal({ sex, kg: w, cm, age, steps, phase, delta, ppk, fpk })
+   const level = levelForSteps(steps)
+   const ib = latestInbody(st)
+-  const advice = phaseAdvice({ sex, pbf: ib?.pbf, kg: w, cm })
++  // With an InBody reading, the same rules the InBody screen uses (lib/body-goal.js); without
++  // one, the plan's BMI hint.
++  const fromIb = ib ? recommendGoal(ib, previousInbody(st, ib), { sex, age, cm, steps, trainStart }, todayISO()) : null
++  const advice = fromIb ? { phase: fromIb.phase, text: 'Theo InBody ' + fmtDate(ib.d, true) + ': ' + fromIb.why[0], rec: fromIb } : phaseAdvice({ sex, pbf: ib?.pbf, kg: w, cm })
+ 
+   // Their own numbers, from a PT or anywhere else.
+   const [own, setOwn] = useState(false)
+@@ -485,8 +491,11 @@ function Goal({ close }) {
+     if (!goal) { toast('Nhập cân nặng, chiều cao và tuổi'); return }
+     update(s => {
+       const nu = withNutri(s)
++      const wasCut = /^cut/.test(nu.prof?.phase || '')
++      nu.prevGoal = { goal: nu.goal || null, prof: nu.prof || null }
+       nu.goal = { kcal: goal.kcal, p: goal.p, c: goal.c, f: goal.f }
+-      nu.prof = { ...(nu.prof || {}), age, sex, steps, phase, delta: goal.delta, ppk: goal.ppk, fpk: goal.fpk, setOn: todayISO(), adjustedOn: null }
++      nu.prof = { ...(nu.prof || {}), age, sex, steps, trainStart: trainStart || null, phase, delta: goal.delta, ppk: goal.ppk, fpk: goal.fpk, setOn: todayISO(), adjustedOn: null, fromInbody: null,
++        settleUntil: wasCut && phaseOf(phase).kind !== 'cut' ? shiftISO(todayISO(), 14) : null }
+       if (cm > 0) s.heightCm = cm
+     })
+     close(); toast('Đã lưu mục tiêu ' + nf(goal.kcal) + ' kcal')
+@@ -514,6 +523,7 @@ function Goal({ close }) {
+       {num('Chiều cao (cm)', cm, setCm, '')}
+       {num('Tuổi', age, setAge, '')}
+       {num('Bước chân / ngày', steps, setSteps, 'trung bình')}
++      <label className="nutri-field"><span>Bắt đầu tập (tháng/năm)</span><input type="month" className="field" value={trainStart} max={todayISO().slice(0, 7)} onChange={e => setTrainStart(e.target.value)} /></label>
+     </div>
+     <Segmented options={[{ value: 'male', label: 'Nam' }, { value: 'female', label: 'Nữ' }]} value={sex} onChange={setSex} />
+     <div className="np-level small">
+@@ -524,7 +534,11 @@ function Goal({ close }) {
+ 
+     <h4 className="sec np-step">Bước 2 · Mục tiêu</h4>
+     {advice && <div className="rule-note small np-advice"><Icon name="info" size={16} /><span>{advice.text}
+-      {advice.phase !== phase && <> <button className="np-link" onClick={() => setPhase(advice.phase)}>Chọn {phaseOf(advice.phase).name}</button></>}</span></div>}
++      {(advice.phase !== phase || (advice.rec && advice.rec.delta !== clampDelta(ph, delta))) && <> <button className="np-link" onClick={() => {
++        setPhase(advice.phase)
++        if (advice.rec) { setDelta(advice.rec.delta); setPpk(advice.rec.ppk); setFpk(advice.rec.fpk) }
++      }}>Dùng {phaseOf(advice.phase).name}{advice.rec ? ' ' + (advice.rec.delta > 0 ? '+' : advice.rec.delta < 0 ? '−' : '') + (advice.rec.delta ? Math.abs(advice.rec.delta) + ' kcal' : '') : ''}</button></>}
++      {ib && <> · <button className="np-link" onClick={() => { close(); bodyGoalSheet(ib.id) }}>Chi tiết</button></>}</span></div>}
+     <div className="rule-opts">
+       {PHASES.map(x => {
+         const d = x.id === phase ? clampDelta(x, delta) : x.delta
+@@ -619,7 +633,8 @@ function WeekCheck({ st }) {
+         <NumberField className="field" value={w} onChange={setW} nullable placeholder={'Cân sáng nay (' + st.unit + ')'} inputMode="decimal" />
+         <Button size="sm" onClick={weighIn}>Ghi</Button>
+       </div>}
+-    {!c.ready
++    {c.settling ? <div className="small dim np-wait">Vừa kết thúc giai đoạn cut: 2 tuần đầu cân lên chủ yếu là nước và glycogen. App bắt đầu đánh giá từ {fmtDate(c.settling, true)}.</div>
++      : !c.ready
+       ? <div className="small dim np-wait">Cần ít nhất {c.need} lần cân trong {days} gần nhất và {c.need} lần trong {days} trước đó để so trung bình. Đang có {c.have[1]} và {c.have[0]}.</div>
+       : <>
+         <div className="np-avg">
 -- 
 2.43.0
 
