@@ -1,1 +1,0 @@
-import{t as e}from"./scenes-CPgHhVig.js";var t=e(`tet`),n=t.Layer,r=t.Deco;export{r as Deco,n as Layer};
